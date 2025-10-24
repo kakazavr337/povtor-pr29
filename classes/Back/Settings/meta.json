@@ -1,0 +1,6 @@
+{
+	"title": "Настройки",
+	"icon": "icons/settings_icon.svg",
+	"system": true,
+	"dependencies": ["Users", "Journal"]
+}

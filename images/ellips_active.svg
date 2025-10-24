@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 13 13">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #f66b20;
+        stroke: #fff;
+        stroke-width: 1px;
+      }
+    </style>
+  </defs>
+  <circle id="отмеч_круг.svg" data-name="отмеч круг.svg" class="cls-1" cx="6.5" cy="6.5" r="6"/>
+</svg>

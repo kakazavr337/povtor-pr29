@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75" height="75" viewBox="0 0 75 75">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+        fill-rule: evenodd;
+      }
+    </style>
+  </defs>
+  <path id="икнока_наши_проекты.svg" class="cls-1" d="M683,1745h37.5v-75H683v75Zm23.437-65.63h9.375v9.38h-9.375v-9.38Zm0,18.75h9.375v9.38h-9.375v-9.38Zm0,18.75h9.375v9.38h-9.375v-9.38Zm-18.75-37.5h9.375v9.38h-9.375v-9.38Zm0,18.75h9.375v9.38h-9.375v-9.38Zm0,18.75h9.375v9.38h-9.375v-9.38Zm37.5-23.43H758v4.68H725.187v-4.68Zm0,51.56h9.375v-18.75h14.063V1745H758v-42.19H725.187V1745Z" transform="translate(-683 -1670)"/>
+</svg>

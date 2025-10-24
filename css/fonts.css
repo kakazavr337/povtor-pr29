@@ -1,0 +1,27 @@
+@font-face{
+	font-family: "RobotoBold";
+	src:url("../fonts/Roboto-Bold.woff");
+	font-weight: normal;
+	font-style:normal;
+}
+
+@font-face{
+	font-family: "Roboto";
+	src:url("../fonts/Roboto-Regular.woff");
+	font-weight: normal;
+	font-style:normal;
+}
+
+@font-face{
+	font-family: "RobotoSlabBold";
+	src:url("../fontsRobotoSlab-Bold.woff");
+	font-weight: normal;
+	font-style:normal;
+}
+
+@font-face{
+	font-family: "RobotoSlab";
+	src:url("../fonts/RobotoSlab-Regular.woff");
+	font-weight: normal;
+	font-style:normal;
+}

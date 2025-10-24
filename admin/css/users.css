@@ -1,0 +1,137 @@
+.add-form {
+	color: #5D5D62;
+	margin-right: 80px;
+}
+
+.table .td {
+	min-width: 170px;
+	padding: 0;
+	padding-bottom: 10px;
+	text-align: left;
+	font-size: 0;
+}
+
+.table .td:first-child {
+	padding-right: 20px;
+}
+
+.table .td .text-text {
+	width: 200px;
+	padding: 8px 10px;
+}
+
+.table .td .text-text.phone {
+	width: 160px;
+	border-top-left-radius: 0;
+	border-bottom-left-radius: 0;
+}
+
+.table .td .text-text.phone.pre {
+	width: 40px;
+	border-radius: 5px;
+	border-right: none;
+	border-top-right-radius: 0;
+	border-bottom-right-radius: 0;
+}
+
+.table .td .row {
+	margin: 3px 0;
+}
+
+.table .td .row .check-label {
+	cursor: pointer;
+	font-size: 0;
+}
+
+.table .td .row .check-label .check-icon {
+	width: 15px;
+	height: 15px;
+	background-image: url(../icons/checkbox.svg);
+	background-position: 0 center;
+	background-repeat: no-repeat;
+	background-size: 100%;
+	background-color: rgba(0, 0, 0, 0);
+}
+
+.table .td .row .hidden:checked + .check-label .check-icon {
+	background-image: url(../icons/checkbox_inv.svg);
+}
+
+.table .td .row .check-label .label-title {
+	padding-left: 5px;
+}
+
+.table .td .goodBtn {
+	border: none;
+	padding: 10px;
+	padding-left: 40px;
+	background-image: url(../icons/add.svg);
+	background-position: 10px center;
+	background-repeat: no-repeat;
+	background-size: 20px;
+	font-size: 14px;
+	margin: 20px 0;
+}
+
+.current .user {
+	width: 390px;
+	padding: 5px 20px;
+	margin-bottom: 10px;
+	text-align: center;
+}
+
+.current .user > * {
+	margin-right: 30px;
+}
+
+.current .user .user-name,
+.current .user .user-phone {
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+	text-align: left;
+}
+
+.current .user .user-name {
+	width: 90px;
+}
+
+.current .user .user-phone {
+	width: 130px;
+}
+
+.current .user .actions,
+.current .user .del-form {
+	width: 68px;
+	margin-right: 0;
+	text-align: center;
+}
+
+.current .editing {
+	width: 390px;
+	margin-bottom: 10px;
+}
+
+.current .editing .text-text {
+	width: 198px;
+}
+
+.current .editing .text-text.phone {
+	width: 158px;
+}
+
+.current .editing .td {
+	min-width: 150px;
+}
+
+.current .editing .td[colspan] {
+	text-align: right;
+	padding-right: 0;
+	padding-bottom: 0;
+}
+
+.current .editing .td[colspan] .goodBtn {
+	margin-bottom: 0;
+	background-image: none;
+	padding: 10px 20px !important;
+}

@@ -1,0 +1,1894 @@
+!_TAG_FILE_FORMAT	2	/extended format; --format=1 will not append ;" to lines/
+!_TAG_FILE_SORTED	1	/0=unsorted, 1=sorted, 2=foldcase/
+!_TAG_PROGRAM_AUTHOR	Darren Hiebert	/dhiebert@users.sourceforge.net/
+!_TAG_PROGRAM_NAME	Exuberant Ctags	//
+!_TAG_PROGRAM_URL	http://ctags.sourceforge.net	/official site/
+!_TAG_PROGRAM_VERSION	5.8	//
+ActiveRecord	classes/Core/Db/ActiveRecord.php	/^	class ActiveRecord extends \\Core\\Misc\\Validator{$/;"	c
+Answer	classes/Back/Feedback/Answer.php	/^	class Answer extends ActiveRecord {$/;"	c
+Auth	classes/Back/Auth/Auth.php	/^	class Auth extends \\Core\\Response {$/;"	c
+AuthModel	classes/Back/Auth/AuthModel.php	/^	class AuthModel{$/;"	c
+CATS	classes/Back/-Catalog/Parsers/CeramicParser.php	/^			$CATS = [];$/;"	v
+CATS	classes/Back/-Catalog/Parsers/EmbroideryParser.php	/^			$CATS = [];$/;"	v
+CATS	classes/Back/-Catalog/Parsers/KnitwearParser.php	/^			$CATS = [];$/;"	v
+CATS	classes/Back/-Catalog/Parsers/TreeParser.php	/^			$CATS = [];$/;"	v
+Cart	classes/Components/Cart/Cart.php	/^	class Cart{$/;"	c
+Cart	classes/Components/Cart/js/cart.js	/^var Cart = function(){}$/;"	c
+Cart	classes/Components/Cart/js/cart.js	/^var Cart = function(){}$/;"	f
+Cart	classes/Front/Cart/Cart.php	/^	class Cart extends \\Core\\Response {$/;"	c
+Cart	classes/Front/Cart/js/cart.js	/^var Cart = function(){}$/;"	c
+Cart	classes/Front/Cart/js/cart.js	/^var Cart = function(){}$/;"	f
+Cart.add	classes/Components/Cart/js/cart.js	/^Cart.prototype.add = function(id){$/;"	m
+Cart.add	classes/Front/Cart/js/cart.js	/^Cart.prototype.add = function(id){$/;"	m
+Cart.rm	classes/Components/Cart/js/cart.js	/^Cart.prototype.rm = function(id){$/;"	m
+Cart.rm	classes/Front/Cart/js/cart.js	/^Cart.prototype.rm = function(id){$/;"	m
+Cart.setCount	classes/Components/Cart/js/cart.js	/^Cart.prototype.setCount = function(id, count){$/;"	m
+Cart.setCount	classes/Front/Cart/js/cart.js	/^Cart.prototype.setCount = function(id, count){$/;"	m
+CartForm	classes/Front/Cart/Forms/CartForm.php	/^	class CartForm extends Misc\\Form {$/;"	c
+CartModel	classes/Front/Cart/CartModel.php	/^	class CartModel {$/;"	c
+CartPublic	classes/Components/Cart/CartPublic.php	/^	class CartPublic extends \\Core\\Response{$/;"	c
+Catalog	classes/Back/-Catalog/Catalog.php	/^	class Catalog extends Response implements Module  {$/;"	c
+CatalogCats	classes/Back/-Catalog/Models/CatalogCats.php	/^	class CatalogCats extends ActiveRecord{$/;"	c
+CatalogForm	classes/Back/-Catalog/Forms/CatalogForm.php	/^	class CatalogForm extends Misc\\Form {$/;"	c
+CatalogModel	classes/Back/-Catalog/CatalogModel.php	/^	class CatalogModel{$/;"	c
+CatalogProducts	classes/Back/-Catalog/Models/CatalogProducts.php	/^	class CatalogProducts extends ActiveRecord{$/;"	c
+CeramicParser	classes/Back/-Catalog/Parsers/CeramicParser.php	/^	class CeramicParser {$/;"	c
+Chpu	classes/Core/Misc/Chpu.php	/^	class Chpu{$/;"	c
+CodeValidationManager	classes/Core/Misc/CodeValidatorManager.php	/^	class CodeValidationManager {$/;"	c
+Config	classes/Back/Files/Config.php	/^	class Config{$/;"	c
+Config	classes/Core/Config.php	/^	class Config{$/;"	c
+Connection	classes/Back/Files/Connection.php	/^	class Connection extends \\Core\\Db\\Connection{$/;"	c
+Connection	classes/Core/Db/Connection.php	/^	class Connection extends \\PDO{$/;"	c
+Cyr2Lat	classes/Core/Misc/Cyr2Lat.php	/^	class Cyr2Lat{$/;"	c
+DATA	classes/Back/-Catalog/Parsers/CeramicParser.php	/^			$DATA = [];$/;"	v
+DATA	classes/Back/-Catalog/Parsers/EmbroideryParser.php	/^			$DATA = [];$/;"	v
+DATA	classes/Back/-Catalog/Parsers/KnitwearParser.php	/^			$DATA = [];$/;"	v
+DATA	classes/Back/-Catalog/Parsers/TreeParser.php	/^			$DATA = [];$/;"	v
+EHLO	classes/Core/Misc/SMail.php	/^						$EHLO=$this->socketSend($socket,'EHLO SMail');$/;"	v
+EHLO	classes/Core/Misc/SMail.php	/^					$EHLO=$this->socketSend($socket,'EHLO SMail');$/;"	v
+EmbroideryParser	classes/Back/-Catalog/Parsers/EmbroideryParser.php	/^	class EmbroideryParser{$/;"	c
+Feedback	classes/Back/Feedback/Feedback.php	/^	class Feedback extends Response implements Module {$/;"	c
+Feedback	classes/Front/Feedback/Feedback.php	/^	class Feedback extends Response{$/;"	c
+File	classes/Back/Files/File.php	/^	class File extends ActiveRecord{$/;"	c
+Files	classes/Back/Files/Files.php	/^	class Files extends Response implements \\Core\\Module {$/;"	c
+FilesForm	classes/Back/Files/Forms/FilesForm.php	/^	class FilesForm extends Misc\\Form {$/;"	c
+FilesMin	classes/Back/FilesMin/FilesMin.php	/^	class FilesMin extends Response implements Module {$/;"	c
+FilesMin	classes/Back/FilesMin/OldFilesMin.php	/^	class FilesMin extends Response implements Module {$/;"	c
+FilesModel	classes/Back/Files/FilesModel.php	/^	class FilesModel extends \\SQLite3{$/;"	c
+Folder	classes/Back/Files/Folder.php	/^	class Folder extends ActiveRecord{$/;"	c
+Form	classes/Core/Misc/Form.php	/^	class Form{$/;"	c
+ImgResize	classes/Core/Misc/ImgResize.php	/^	class ImgResize{$/;"	c
+Journal	classes/Back/Journal/Journal.php	/^	class Journal extends \\Core\\Response implements \\Core\\Module {$/;"	c
+JournalModel	classes/Back/Journal/JournalModel.php	/^	class JournalModel {$/;"	c
+KnitwearParser	classes/Back/-Catalog/Parsers/KnitwearParser.php	/^	class KnitwearParser{$/;"	c
+Layout	classes/Back/Layout/Layout.php	/^	class Layout extends \\Core\\Response {$/;"	c
+Layout	classes/Front/Layout/Layout.php	/^	class Layout extends \\Core\\Response{$/;"	c
+LayoutModel	classes/Back/Layout/LayoutModel.php	/^	class LayoutModel{$/;"	c
+Mail	classes/Core/Misc/Mail.php	/^	class Mail {$/;"	c
+Main	classes/Front/Main/Main.php	/^	class Main extends Response{$/;"	c
+MainMenu	classes/Components/MainMenu/MainMenu.php	/^	class MainMenu extends \\Core\\Response {$/;"	c
+Menu	classes/Core/Misc/Menu/Menu.php	/^	class Menu extends Response{$/;"	c
+Module	classes/Core/Module.php	/^	interface Module{$/;"	i
+MySQLDump	classes/Core/Misc/MySQLDump.php	/^class MySQLDump$/;"	c
+NewCatalogModel	classes/Back/-Catalog/NewCatalogModel.php	/^	class NewCatalogModel extends ActiveRecord{$/;"	c
+NewChpu	classes/Core/Misc/NewChpu.php	/^	class NewChpu{$/;"	c
+NewPath	classes/Core/Misc/NewPath/NewPath.php	/^	class NewPath extends Response {$/;"	c
+NewSort	classes/Core/Misc/NewSort.php	/^	class NewSort{$/;"	c
+Notify	classes/Core/Misc/Notify.php	/^	class Notify{$/;"	c
+Options	classes/Back/FilesMin/Options.php	/^	class Options extends Validator{$/;"	c
+Orders	classes/Back/Orders/Orders.php	/^	class Orders extends \\Core\\Response implements \\Core\\Module {$/;"	c
+OrdersModel	classes/Back/Orders/OrdersModel.php	/^	class OrdersModel extends ActiveRecord {$/;"	c
+PRODUCTS	classes/Back/-Catalog/Parsers/CeramicParser.php	/^			$PRODUCTS = [];$/;"	v
+PRODUCTS	classes/Back/-Catalog/Parsers/EmbroideryParser.php	/^			$PRODUCTS = [];$/;"	v
+PRODUCTS	classes/Back/-Catalog/Parsers/KnitwearParser.php	/^			$PRODUCTS = [];$/;"	v
+PRODUCTS	classes/Back/-Catalog/Parsers/TreeParser.php	/^			$PRODUCTS = [];$/;"	v
+PageForm	classes/Back/Pages/Forms/PageForm.php	/^	class PageForm extends Misc\\Form {$/;"	c
+Pager	classes/Core/Misc/Pager/Pager.php	/^	class Pager extends Response{$/;"	c
+Pages	classes/Back/Pages/Pages.php	/^	class Pages extends \\Core\\Response implements \\Core\\Module {$/;"	c
+Pages	classes/Front/Pages/Pages.php	/^	class Pages extends Response{$/;"	c
+PagesMin	classes/Back/PagesMin/PagesMin.php	/^	class PagesMin extends Response implements \\Core\\Module{$/;"	c
+PagesModel	classes/Back/Pages/PagesModel.php	/^	class PagesModel extends ActiveRecord {$/;"	c
+PagesModel	classes/Front/Pages/PagesModel.php	/^	class PagesModel extends \\Back\\Pages\\PagesModel{$/;"	c
+Path	classes/Core/Misc/Path.php	/^	class Path{$/;"	c
+Pattern	classes/Core/Router/Pattern.php	/^	class Pattern {$/;"	c
+Picture	classes/Back/Files/Picture.php	/^	class Picture {$/;"	c
+Psr4AutoloaderClass	classes/Core/Psr4AutoloaderClass.php	/^class Psr4AutoloaderClass$/;"	c
+Qb	classes/Core/Db/Qb.php	/^	class Qb {$/;"	c
+Question	classes/Back/Feedback/Question.php	/^	class Question extends ActiveRecord{$/;"	c
+Question	classes/Front/Feedback/Question.php	/^	class Question extends \\Back\\Feedback\\Question{$/;"	c
+ResizeAll	classes/Core/Misc/ResizeAll.php	/^	class ResizeAll {$/;"	c
+Response	classes/Core/Response.php	/^	class Response{$/;"	c
+Route	classes/Core/Router/Route.php	/^	class Route extends Router{$/;"	c
+Router	classes/Core/Router.php	/^	class Router{$/;"	c
+Router	classes/Core/Router/Router.php	/^	class Router {$/;"	c
+SMail	classes/Core/Misc/SMail.php	/^	class SMail{$/;"	c
+Search	classes/Front/Search/Search.php	/^	class Search extends Response {$/;"	c
+Settings	classes/Back/Settings/Settings.php	/^	class Settings extends \\Core\\Response implements \\Core\\Module {$/;"	c
+Sms	classes/Core/Misc/Sms.php	/^	class Sms{$/;"	c
+Sort	classes/Core/Misc/Sort.php	/^	class Sort{$/;"	c
+StringF	classes/Core/Misc/StringF.php	/^	class StringF{$/;"	c
+Temp	classes/Core/Temp.php	/^	class Temp{$/;"	c
+TreeParser	classes/Back/-Catalog/Parsers/TreeParser.php	/^	class TreeParser{$/;"	c
+User	classes/Core/User.php	/^	class User{$/;"	c
+UserForm	classes/Back/Users/Forms/UserForm.php	/^	class UserForm extends Misc\\Form {$/;"	c
+Users	classes/Back/Users/Users.php	/^	class Users extends \\Core\\Response implements \\Core\\Module {$/;"	c
+Users	classes/Core/Users.php	/^	class Users{$/;"	c
+UsersModel	classes/Back/Users/UsersModel.php	/^	class UsersModel {$/;"	c
+Validator	classes/Core/Misc/Validator.php	/^	class Validator{$/;"	c
+_USER	classes/Core/Users.php	/^		private static $_USER;$/;"	v
+_USERS	classes/Core/Users.php	/^		public static $_USERS = [];$/;"	v
+__construct	classes/Back/-Catalog/Catalog.php	/^		public function __construct(\\Mysqli $_link, &$props = []) {$/;"	f
+__construct	classes/Back/-Catalog/CatalogModel.php	/^		public function __construct(\\Mysqli $_link){$/;"	f
+__construct	classes/Back/Auth/Auth.php	/^		public function __construct(\\Mysqli $_link){$/;"	f
+__construct	classes/Back/Auth/AuthModel.php	/^		public function __construct(\\Mysqli &$_link){$/;"	f
+__construct	classes/Back/Feedback/Feedback.php	/^		public function __construct(\\Mysqli $_link, &$props=[]) { }$/;"	f
+__construct	classes/Back/Files/Connection.php	/^		public function __construct($params){$/;"	f
+__construct	classes/Back/Files/Files.php	/^		public function __construct(\\Mysqli $_link, &$props=[]) {$/;"	f
+__construct	classes/Back/Files/FilesModel.php	/^		public function __construct($db = 'files.db'){$/;"	f
+__construct	classes/Back/FilesMin/FilesMin.php	/^		public function __construct(\\Mysqli $_link, &$props =[]) {$/;"	f
+__construct	classes/Back/FilesMin/OldFilesMin.php	/^		public function __construct(\\Mysqli $_link, &$props =[]) {$/;"	f
+__construct	classes/Back/Journal/Journal.php	/^		public function __construct(\\Mysqli $_link, &$props = []) {$/;"	f
+__construct	classes/Back/Journal/JournalModel.php	/^		public function __construct(\\Mysqli $_link) { $this->link=$_link; }$/;"	f
+__construct	classes/Back/Layout/Layout.php	/^		public function __construct(\\Mysqli $_link){$/;"	f
+__construct	classes/Back/Orders/Orders.php	/^		public function __construct(\\Mysqli $_link, &$props = []) {}$/;"	f
+__construct	classes/Back/Pages/Pages.php	/^		public function __construct(\\Mysqli $_link, &$props = []) {}$/;"	f
+__construct	classes/Back/PagesMin/PagesMin.php	/^		public function __construct(\\Mysqli $_link, &$props = []){$/;"	f
+__construct	classes/Back/Settings/Settings.php	/^		public function __construct(\\Mysqli $_link, &$props = []) {$/;"	f
+__construct	classes/Back/Users/Users.php	/^		public function __construct(\\Mysqli $_link, &$props = []) {$/;"	f
+__construct	classes/Components/Cart/CartPublic.php	/^		public function __construct(\\Mysqli $_link){$/;"	f
+__construct	classes/Components/MainMenu/MainMenu.php	/^		public function __construct($page_id) {$/;"	f
+__construct	classes/Core/Db/Connection.php	/^		public function __construct($params){$/;"	f
+__construct	classes/Core/Misc/Chpu.php	/^		public function __construct(\\Mysqli $_link, $title = ''){$/;"	f
+__construct	classes/Core/Misc/Cyr2Lat.php	/^		public function __construct($str = ''){ $this->_str = $str; }$/;"	f
+__construct	classes/Core/Misc/Form.php	/^		public function __construct($scenario = ''){$/;"	f
+__construct	classes/Core/Misc/MySQLDump.php	/^	public function __construct(\\mysqli $connection, $charset = 'utf8')$/;"	f
+__construct	classes/Core/Misc/NewChpu.php	/^		private final function __construct(){}$/;"	f
+__construct	classes/Core/Misc/NewSort.php	/^		private final function __construct() { }$/;"	f
+__construct	classes/Core/Misc/Path.php	/^		public function __construct(\\Mysqli $_link, $table, $id){$/;"	f
+__construct	classes/Core/Misc/SMail.php	/^		public function __construct($to='',$subject='',$msg='',$params=array()){$/;"	f
+__construct	classes/Core/Misc/Sort.php	/^		public function __construct(\\Mysqli $link, $table = ""){$/;"	f
+__construct	classes/Core/Misc/Validator.php	/^		public function __construct($scenario = 'default'){$/;"	f
+__construct	classes/Core/Module.php	/^		 * 	public function __construct(\\Mysqli $_link, &$props=[]){}$/;"	f
+__construct	classes/Core/Module.php	/^		public function __construct(\\Mysqli $_link, &$props=[]);$/;"	f
+__construct	classes/Core/Router/Pattern.php	/^		public function __construct($pattern = '\/', Array $options = []) {$/;"	f
+__construct	classes/Core/User.php	/^		public function __construct(Array $prop){$/;"	f
+__construct	classes/Front/Cart/Cart.php	/^		public function __construct(){$/;"	f
+__construct	classes/Front/Feedback/Feedback.php	/^		public function __construct(){$/;"	f
+__construct	classes/Front/Main/Main.php	/^		public function __construct() {$/;"	f
+__construct	classes/Front/Pages/Pages.php	/^		public function __construct(\\Mysqli $_db){$/;"	f
+__construct	classes/Front/Search/Search.php	/^		public function __construct() {$/;"	f
+__get	classes/Core/Db/ActiveRecord.php	/^		public function __get($field){$/;"	f
+__get	classes/Core/Misc/Form.php	/^		public function __get($key){$/;"	f
+__get	classes/Core/Misc/Validator.php	/^		public function __get($key){$/;"	f
+__get	classes/Core/Response.php	/^		public function &__get($key){ return self::$responseData[$key]; }$/;"	f
+__get	classes/Core/User.php	/^		public function __get($name){return false;}$/;"	f
+__set	classes/Core/Db/ActiveRecord.php	/^		public function __set($field, $value){$/;"	f
+__set	classes/Core/Response.php	/^		public function __set($key, $data){ self::$responseData[$key] = $data; }$/;"	f
+__set_state	classes/Core/User.php	/^		public static function __set_state(Array $prop){$/;"	f
+__toString	classes/Core/Db/Qb.php	/^		public function __toString(){ return $this->createCommand(); }$/;"	f
+__toString	classes/Core/Misc/Chpu.php	/^		public function __toString(){ return $this->get(); }$/;"	f
+__toString	classes/Core/Misc/Cyr2Lat.php	/^		public function __toString(){$/;"	f
+__toString	classes/Core/Misc/Menu/Menu.php	/^		public function __toString() {$/;"	f
+__toString	classes/Core/Misc/NewPath/NewPath.php	/^		public function __toString(){$/;"	f
+__toString	classes/Core/Router/Pattern.php	/^		public function __toString() {$/;"	f
+_active	classes/Core/Misc/Pager/Pager.php	/^			$this->_active = $active;$/;"	v
+_active	classes/Core/Misc/Pager/Pager.php	/^			$this->_active = (int)$active;$/;"	v
+_active	classes/Core/Misc/Pager/Pager.php	/^		protected $_active = 6; \/**< Активная. *\/$/;"	v
+_aliases	classes/Core/Misc/NewChpu.php	/^		protected static $_aliases = [$/;"	v
+_aliases	classes/Core/Misc/NewPath/NewPath.php	/^			$this->_aliases = array_merge($this->_aliases, $aliases);$/;"	v
+_aliases	classes/Core/Misc/NewPath/NewPath.php	/^		protected $_aliases = [$/;"	v
+_allowed	classes/Core/Router/Route.php	/^				$this->_allowed = !!preg_match('\/^('.$method.')$\/i', $request);$/;"	v
+_allowed	classes/Core/Router/Route.php	/^				$this->_allowed = isset($_SERVER['HTTP_X_REQUESTED_WITH']) and$/;"	v
+_allowed	classes/Core/Router/Router.php	/^		protected $_allowed = false;$/;"	v
+_ar	classes/Core/Misc/NewPath/NewPath.php	/^			$this->_ar = $ar;$/;"	v
+_ar	classes/Core/Misc/NewPath/NewPath.php	/^		protected $_ar;$/;"	v
+_ar	classes/Core/Misc/NewSort.php	/^		protected $_ar;$/;"	v
+_cache	classes/Core/Misc/Pager/Pager.php	/^			$this->_cache = $this->getPager($this->getRawPager(), $template, $arrow);$/;"	v
+_cache	classes/Core/Misc/Pager/Pager.php	/^		protected $_cache = ''; \/**< Для кеширования. *\/$/;"	v
+_call	classes/Core/Router/Router.php	/^		protected $_call;$/;"	v
+_cidField	classes/Core/Misc/NewSort.php	/^		protected $_cidField = 'cid';$/;"	v
+_class	classes/Core/Db/Qb.php	/^			$this->_class = $class;$/;"	v
+_class	classes/Core/Db/Qb.php	/^		protected $_class;$/;"	v
+_command	classes/Core/Db/Qb.php	/^			$this->_command = 'DELETE';$/;"	v
+_command	classes/Core/Db/Qb.php	/^			$this->_command = 'INSERT INTO';$/;"	v
+_command	classes/Core/Db/Qb.php	/^			$this->_command = 'SELECT';$/;"	v
+_command	classes/Core/Db/Qb.php	/^			$this->_command = 'UPDATE';$/;"	v
+_command	classes/Core/Db/Qb.php	/^		protected $_command;$/;"	v
+_compileRoute	classes/Core/Router.php	/^		public function _compileRoute($route){$/;"	f
+_current	classes/Core/Router/Router.php	/^		protected static $_current;$/;"	v
+_data	classes/Core/Misc/NewPath/NewPath.php	/^			$this->_data = $data;$/;"	v
+_data	classes/Core/Misc/NewPath/NewPath.php	/^		protected $_data;$/;"	v
+_db	classes/Components/Cart/Cart.php	/^		private static $_db;$/;"	v
+_db	classes/Core/Db/Qb.php	/^			$this->_db = $_db;$/;"	v
+_db	classes/Core/Db/Qb.php	/^		protected $_db;$/;"	v
+_db	classes/Front/Pages/Pages.php	/^			$this->_db = $_db;$/;"	v
+_db	classes/Front/Pages/Pages.php	/^		protected $_db; \/**< Объект Mysqli*\/$/;"	v
+_deep	classes/Core/Misc/Menu/Menu.php	/^		protected $_deep = null;$/;"	v
+_deleted	classes/Core/Db/ActiveRecord.php	/^				$this->_deleted = true;$/;"	v
+_deleted	classes/Core/Db/ActiveRecord.php	/^		protected $_deleted = false;$/;"	v
+_error	classes/Core/Db/ActiveRecord.php	/^			$this->_error = &$query->_error;$/;"	v
+_error	classes/Core/Db/ActiveRecord.php	/^			$this->_error = &$query->error;$/;"	v
+_error	classes/Core/Db/ActiveRecord.php	/^		public $_error = [];$/;"	v
+_error	classes/Core/Db/Qb.php	/^			$this->_error = $query->errorInfo();$/;"	v
+_errorMsg	classes/Core/Misc/Form.php	/^		protected $_errorMsg = 'Проверьте правильность заполнения поля.';$/;"	v
+_errorMsg	classes/Core/Misc/Validator.php	/^		protected $_errorMsg = 'Проверьте правильность заполнения поля "${field}".';$/;"	v
+_errors	classes/Back/Files/Folder.php	/^				$this->_errors = $file->_errors;$/;"	v
+_errors	classes/Core/Misc/Form.php	/^		protected $_errors = [];$/;"	v
+_errors	classes/Core/Misc/Validator.php	/^		protected $_errors = [];$/;"	v
+_expForKeys	classes/Core/Router/Pattern.php	/^			$this->_expForKeys = $data;$/;"	v
+_expForKeys	classes/Core/Router/Pattern.php	/^		protected $_expForKeys = [];$/;"	v
+_group	classes/Core/Db/Qb.php	/^			$this->_group = $columns;$/;"	v
+_group	classes/Core/Db/Qb.php	/^		protected $_group;$/;"	v
+_handler	classes/Core/Misc/Menu/Menu.php	/^		protected $_handler;$/;"	v
+_hidden	classes/Core/Misc/Menu/Menu.php	/^		protected $_hidden = true; $/;"	v
+_href	classes/Core/Misc/Pager/Pager.php	/^			$this->_href = $href;$/;"	v
+_href	classes/Core/Misc/Pager/Pager.php	/^		protected $_href = ''; \/**< Для кеширования. *\/$/;"	v
+_in	classes/Core/Misc/NewSort.php	/^			$this->_in = is_array($in) ? $in : [ $this->_cidField => $in ];$/;"	v
+_in	classes/Core/Misc/NewSort.php	/^		protected $_in = [];$/;"	v
+_insert	classes/Core/Db/Qb.php	/^			$this->_insert = '(`'.implode('`, `', array_keys($columns)).'`)';$/;"	v
+_insert	classes/Core/Db/Qb.php	/^		protected $_insert;$/;"	v
+_limit	classes/Core/Db/Qb.php	/^			isset($limit[0]) && $this->_limit = (int)$limit[0];$/;"	v
+_limit	classes/Core/Db/Qb.php	/^		protected $_limit;$/;"	v
+_link	classes/Core/Misc/Sort.php	/^			$this->_link = $link;$/;"	v
+_link	classes/Core/Misc/Sort.php	/^		protected $_link;$/;"	v
+_matches	classes/Core/Router/Pattern.php	/^		protected $_matches = [];$/;"	v
+_meta	classes/Core/Db/ActiveRecord.php	/^		protected $_meta = [];$/;"	v
+_named	classes/Core/Router/Router.php	/^		protected static $_named = [];$/;"	v
+_new	classes/Core/Db/ActiveRecord.php	/^				$this->_new = true;$/;"	v
+_new	classes/Core/Db/ActiveRecord.php	/^			$this->_new = !!$status;$/;"	v
+_new	classes/Core/Db/ActiveRecord.php	/^		protected $_new = true;$/;"	v
+_options	classes/Core/Router/Pattern.php	/^			$this->_options = array_merge($this->_options, $options);$/;"	v
+_options	classes/Core/Router/Pattern.php	/^		protected $_options = [$/;"	v
+_order	classes/Core/Db/Qb.php	/^			$this->_order = $columns;$/;"	v
+_order	classes/Core/Db/Qb.php	/^		protected $_order;$/;"	v
+_pages	classes/Core/Misc/Pager/Pager.php	/^			$this->_pages = (int)$pages;$/;"	v
+_pages	classes/Core/Misc/Pager/Pager.php	/^			$this->_pages = ceil($count\/$items);$/;"	v
+_pages	classes/Core/Misc/Pager/Pager.php	/^		protected $_pages = null; \/**< Хранит общее количество страниц. *\/$/;"	v
+_params	classes/Core/Db/Qb.php	/^				$this->_params = $params;$/;"	v
+_params	classes/Core/Db/Qb.php	/^			$this->_params = array_merge($this->_params, $params);$/;"	v
+_params	classes/Core/Db/Qb.php	/^		protected $_params = [];$/;"	v
+_parent	classes/Core/Router/Router.php	/^		protected $_parent;$/;"	v
+_pattern	classes/Core/Router/Pattern.php	/^			$this->_pattern = $pattern;$/;"	v
+_pattern	classes/Core/Router/Pattern.php	/^		protected $_pattern = '\/';$/;"	v
+_pattern	classes/Core/Router/Router.php	/^		protected $_pattern;$/;"	v
+_pk	classes/Core/Db/ActiveRecord.php	/^		protected $_pk = [];$/;"	v
+_qb	classes/Core/Misc/Menu/Menu.php	/^		protected $_qb;$/;"	v
+_query	classes/Core/Db/Qb.php	/^		protected $_query = '';$/;"	v
+_queue	classes/Core/Router/Router.php	/^		protected $_queue = [];$/;"	v
+_regExp	classes/Core/Router/Pattern.php	/^			$this->_regExp = $pattern;$/;"	v
+_regExp	classes/Core/Router/Pattern.php	/^		protected $_regExp = '\/\/';$/;"	v
+_ruleSchema	classes/Core/Misc/Form.php	/^		protected $_ruleSchema = ['field', 'validator' , 'on' => '', 'message' => ''];$/;"	v
+_ruleSchema	classes/Core/Misc/Validator.php	/^		protected $_ruleSchema = ['field', 'validator' , 'on' => '', 'message' => ''];$/;"	v
+_scenario	classes/Core/Misc/Form.php	/^			$this->_scenario = $scenario;$/;"	v
+_scenario	classes/Core/Misc/Form.php	/^		protected $_scenario = 'default';$/;"	v
+_scenario	classes/Core/Misc/NewSort.php	/^		protected $_scenario = 'sort';$/;"	v
+_scenario	classes/Core/Misc/Validator.php	/^			$this->_scenario = $scenario; $/;"	v
+_scenario	classes/Core/Misc/Validator.php	/^			$this->_scenario = $scenario;$/;"	v
+_scenario	classes/Core/Misc/Validator.php	/^		protected $_scenario = 'default';$/;"	v
+_scenarios	classes/Core/Misc/Form.php	/^		protected $_scenarios = [];$/;"	v
+_scenarios	classes/Core/Misc/Validator.php	/^		protected $_scenarios = [];$/;"	v
+_schema	classes/Core/Db/Connection.php	/^		protected $_schema = [$/;"	v
+_select	classes/Core/Db/Qb.php	/^			$this->_select = $columns;$/;"	v
+_select	classes/Core/Db/Qb.php	/^		protected $_select = '*';$/;"	v
+_sortField	classes/Core/Misc/NewSort.php	/^		protected $_sortField = 'sort';$/;"	v
+_str	classes/Core/Misc/Cyr2Lat.php	/^		protected $_str = ''; \/**< Строка для конвертирования.*\/$/;"	v
+_str	classes/Core/Misc/Cyr2Lat.php	/^		public function __construct($str = ''){ $this->_str = $str; }$/;"	v
+_strict	classes/Core/Db/ActiveRecord.php	/^			$this->_strict = $state;$/;"	v
+_strict	classes/Core/Db/ActiveRecord.php	/^		protected $_strict = true;$/;"	v
+_table	classes/Core/Db/Qb.php	/^				$table && $this->_table = $table;$/;"	v
+_table	classes/Core/Db/Qb.php	/^		protected $_table;$/;"	v
+_table	classes/Core/Misc/Sort.php	/^			$this->_table = $table;$/;"	v
+_table	classes/Core/Misc/Sort.php	/^		protected $_table;$/;"	v
+_templates	classes/Core/Misc/Menu/Menu.php	/^			$this->_templates = $templates;$/;"	v
+_templates	classes/Core/Misc/Menu/Menu.php	/^		protected $_templates = [$/;"	v
+_templates	classes/Core/Misc/NewPath/NewPath.php	/^			$this->_templates = array_merge($this->_templates, $templates);$/;"	v
+_templates	classes/Core/Misc/NewPath/NewPath.php	/^		protected $_templates = [$/;"	v
+_templates	classes/Core/Misc/Pager/Pager.php	/^		protected $_templates = [$/;"	v
+_type	classes/Core/Db/Connection.php	/^				$this->_type = $matches['type'];$/;"	v
+_type	classes/Core/Db/Connection.php	/^		protected $_type = 'mysql';$/;"	v
+_update	classes/Core/Db/Qb.php	/^				$this->_update = [$columns];$/;"	v
+_update	classes/Core/Db/Qb.php	/^		protected $_update = [];$/;"	v
+_url	classes/Core/Router/Router.php	/^			$this->_url = self::normalizeUrl($url);$/;"	v
+_url	classes/Core/Router/Router.php	/^		protected $_url = '';$/;"	v
+_where	classes/Core/Db/Qb.php	/^			$this->_where = $condition;$/;"	v
+_where	classes/Core/Db/Qb.php	/^			$this->_where = '('.$this->_where.') AND ('.$condition.')';$/;"	v
+_where	classes/Core/Db/Qb.php	/^			$this->_where = '('.$this->_where.') OR ('.$condition.')';$/;"	v
+_where	classes/Core/Db/Qb.php	/^		protected $_where;$/;"	v
+aSheet	classes/Back/-Catalog/Parsers/CeramicParser.php	/^			$aSheet = $objPHPExcel->getSheetByName(self::SHEET_NAME);$/;"	v
+aSheet	classes/Back/-Catalog/Parsers/EmbroideryParser.php	/^			$aSheet = $objPHPExcel->getSheetByName(self::SHEET_NAME);$/;"	v
+aSheet	classes/Back/-Catalog/Parsers/KnitwearParser.php	/^			$aSheet = $objPHPExcel->getSheetByName(self::SHEET_NAME);$/;"	v
+aSheet	classes/Back/-Catalog/Parsers/TreeParser.php	/^			$aSheet = $objPHPExcel->getSheetByName(self::SHEET_NAME);$/;"	v
+about	classes/Back/-Catalog/Forms/CatalogForm.php	/^		public $about = '';$/;"	v
+about	classes/Back/-Catalog/Models/CatalogProducts.php	/^		public $about = '';$/;"	v
+actions	classes/Back/-Catalog/Catalog.php	/^			$actions = $router->addAll('(\/cat-:id)?', function($req) {$/;"	v
+actions	classes/Back/Files/Files.php	/^			$actions = $router->addAll('(\/folder-:id(\/page-:page)?)?', function($req, $res, $next) {$/;"	v
+actions	classes/Back/FilesMin/FilesMin.php	/^			$actions = $router->addAll('\/(:folder)?', function($req, $res, $next) {$/;"	v
+actions	classes/Back/FilesMin/OldFilesMin.php	/^			$actions = $router->addAll('\/(:folder)?', function($req, $res, $next){$/;"	v
+actions	classes/Back/Pages/Pages.php	/^			$actions = $router->addAll('(\/page-:id)?', function($req) {$/;"	v
+active	classes/Back/Layout/Layout.php	/^				$active = &LayoutModel::getModuleByName($req['module']);$/;"	v
+active	classes/Core/Misc/Pager/Pager.php	/^			$active = $active ?: 1;$/;"	v
+active	classes/Core/Misc/Pager/Pager.php	/^		public function active($active = 1){$/;"	f
+add	classes/Back/Journal/JournalModel.php	/^		public function add($status = '', $message = '', $title = 'Undef', $ip = '') {$/;"	f
+add	classes/Components/Cart/Cart.php	/^		public static function add($id){$/;"	f
+add	classes/Core/Misc/Notify.php	/^		public static function add($text = '', $header = ''){ $this->push($text, $header); }$/;"	f
+add	classes/Core/Router.php	/^		public function add($method = 'GET', $route = '', $call, $props = []){$/;"	f
+add	classes/Core/Router/Router.php	/^		public function add($method = 'GET', $pattern = '', $call = null, Array $options = []) {$/;"	f
+add	classes/Front/Cart/CartModel.php	/^		public static function add($id = 0, $data = []) {$/;"	f
+addAjax	classes/Core/Router.php	/^		public function addAjax($route = '', $call, $props = []){$/;"	f
+addAjax	classes/Core/Router/Router.php	/^		public function addAjax($pattern = '', $call = null, Array $options = []) {$/;"	f
+addAll	classes/Core/Router.php	/^		public function addAll($route = '', $call, Array $props = [], $allowed = true){$/;"	f
+addAll	classes/Core/Router/Route.php	/^		public function addAll($pattern, $call = null, Array $options = [], $allowed = true) {$/;"	f
+addAll	classes/Core/Router/Router.php	/^		public function addAll($pattern, $call = null, Array $options = [], $allowed = true) {$/;"	f
+addDelete	classes/Core/Router.php	/^		public function addDelete($route = '', $call, $props = []){$/;"	f
+addDelete	classes/Core/Router/Router.php	/^		public function addDelete($pattern = '', $call = null, Array $options = []) {$/;"	f
+addGet	classes/Core/Router.php	/^		public function addGet($route = '', $call, $props = []){$/;"	f
+addGet	classes/Core/Router/Router.php	/^		public function addGet($pattern = '', $call = null, Array $options = []) {$/;"	f
+addNamespace	classes/Core/Psr4AutoloaderClass.php	/^	public function addNamespace($prefix, $base_dir, $prepend = false)$/;"	f
+addPost	classes/Core/Router.php	/^		public function addPost($route = '', $call, $props = []){$/;"	f
+addPost	classes/Core/Router/Router.php	/^		public function addPost($pattern = '', $call = null, Array $options = []) {$/;"	f
+addPut	classes/Core/Router.php	/^		public function addPut($route = '', $call, $props = []){$/;"	f
+addPut	classes/Core/Router/Router.php	/^		public function addPut($pattern = '', $call = null, Array $options = []) {$/;"	f
+aliases	classes/Core/Misc/NewChpu.php	/^			$aliases = array_merge(self::$_aliases, $aliases);$/;"	v
+aliases	classes/Core/Misc/NewChpu.php	/^		public static function inject($ar, Array $aliases = []){$/;"	v
+all	classes/Front/Cart/CartModel.php	/^				$all = array_merge($cartProduct, self::$schema);$/;"	v
+allModules	classes/Back/Settings/Settings.php	/^			$allModules = \\Back\\Layout\\LayoutModel::getModules();$/;"	v
+allModules	classes/Back/Users/Users.php	/^		protected $allModules = [];$/;"	v
+allUsers	classes/Back/Users/Users.php	/^		protected $allUsers = [];$/;"	v
+alliases	classes/Core/Misc/NewPath/NewPath.php	/^		 * $alliases = [$/;"	v
+allowed	classes/Back/Feedback/Answer.php	/^		public $allowed = true;$/;"	v
+allowed	classes/Back/Feedback/Question.php	/^		public $allowed = true;$/;"	v
+allowed	classes/Core/Router.php	/^				$this->allowed = isset($_SERVER['HTTP_X_REQUESTED_WITH']) and$/;"	v
+allowed	classes/Core/Router.php	/^				$this->allowed = preg_match('\/^('.$method.')$\/i', $request);$/;"	v
+allowed	classes/Core/Router.php	/^			$allowed = isset($_SERVER['HTTP_X_REQUESTED_WITH'])$/;"	v
+allowed	classes/Core/Router.php	/^			$allowed = preg_match('\/^('.$method.')$\/i', $request);$/;"	v
+allowed	classes/Core/Router.php	/^		protected $allowed = false; \/**< Разрешение выполнить в очереди. *\/$/;"	v
+allowed	classes/Core/Router/Router.php	/^			$allowed = !!preg_match('\/^('.$method.')$\/i', $request);$/;"	v
+allowed	classes/Core/Router/Router.php	/^			$allowed = isset($_SERVER['HTTP_X_REQUESTED_WITH'])$/;"	v
+andWhere	classes/Core/Db/Qb.php	/^		public function andWhere($condition = null, Array $params = []){$/;"	f
+anyCss	classes/Core/Temp.php	/^		public static $anyCss = ''; \/**< CSS для вставки в корневой шаблон.*\/$/;"	v
+anyJs	classes/Core/Temp.php	/^		public static $anyJs = ''; \/**< JavaScript для вставки в корневой шаблон.*\/ $/;"	v
+ar	classes/Back/-Catalog/Catalog.php	/^				$ar = CatalogCats::find()$/;"	v
+ar	classes/Back/-Catalog/Catalog.php	/^				$ar = CatalogCats::find(['id' => $req['id']])->get();$/;"	v
+ar	classes/Back/-Catalog/Catalog.php	/^				$ar = CatalogProducts::find()$/;"	v
+ar	classes/Back/-Catalog/Catalog.php	/^				$ar = CatalogProducts::find(['id' => $req['id']])->get();$/;"	v
+ar	classes/Back/-Catalog/Catalog.php	/^				$ar = new CatalogCats('create');$/;"	v
+ar	classes/Back/-Catalog/Catalog.php	/^				$ar = new CatalogProducts('create');$/;"	v
+ar	classes/Back/Feedback/Feedback.php	/^			$ar = Answer::find(['id' => $req['id']])->get();$/;"	v
+ar	classes/Back/Feedback/Feedback.php	/^			$ar = Question::find(['id' => $req['id']])->get();	$/;"	v
+ar	classes/Back/Feedback/Feedback.php	/^			$ar = Question::find(['id' => $req['id']])->get();$/;"	v
+ar	classes/Back/Feedback/Feedback.php	/^			$ar = new Answer('create');$/;"	v
+ar	classes/Back/Feedback/Feedback.php	/^			$ar = new Answer;$/;"	v
+ar	classes/Back/Files/Files.php	/^				$ar = Folder::find(['id' => $req['id']])->get();$/;"	v
+ar	classes/Back/Files/Files.php	/^				$ar = new Folder();$/;"	v
+ar	classes/Back/Pages/Pages.php	/^				$ar = PagesModel::find(['id' => $req['id']])$/;"	v
+ar	classes/Back/Pages/Pages.php	/^				$ar = PagesModel::find(['id' => $req['id']])->get();$/;"	v
+ar	classes/Back/Pages/Pages.php	/^				$ar = new PagesModel();$/;"	v
+ar	classes/Back/Pages/Pages.php	/^			$ar = PagesModel::find(['id' => $this->page])$/;"	v
+ar	classes/Core/Misc/NewChpu.php	/^		 * 	$ar = new ActiveRecord;$/;"	v
+ar	classes/Core/Misc/NewSort.php	/^			$ar = $this->_ar;$/;"	v
+ar	classes/Front/Feedback/Feedback.php	/^			$ar = new Question;$/;"	v
+ar	classes/Front/Pages/Pages.php	/^			$ar = PagesModel::find()$/;"	v
+args	classes/Back/-Catalog/CatalogModel.php	/^					$args = [];$/;"	v
+args	classes/Back/-Catalog/CatalogModel.php	/^				$args = [];$/;"	v
+args	classes/Back/-Catalog/CatalogModel.php	/^			$args = [];$/;"	v
+arr	classes/Front/Cart/Cart.php	/^					$arr = [ '_cart_size' => $form->size, ];$/;"	v
+art	classes/Back/-Catalog/Parsers/CeramicParser.php	/^				$art = $art ? $art : $lastRowData['art'];$/;"	v
+art	classes/Back/-Catalog/Parsers/CeramicParser.php	/^				$art = trim($aSheet->getCellByColumnAndRow(self::ARTICLECOLUMN, $rowIndex)->getValue()); $/;"	v
+art	classes/Back/-Catalog/Parsers/EmbroideryParser.php	/^				$art = trim($aSheet->getCellByColumnAndRow(self::ARTICLE_COLUMN, $rowIndex)->getValue()); $/;"	v
+art	classes/Back/-Catalog/Parsers/KnitwearParser.php	/^				$art = $art ? $art : $lastRowData['art'];$/;"	v
+art	classes/Back/-Catalog/Parsers/KnitwearParser.php	/^				$art = trim($aSheet->getCellByColumnAndRow(self::ARTICLE_COLUMN, $rowIndex)->getValue()); $/;"	v
+art	classes/Back/-Catalog/Parsers/TreeParser.php	/^				$art = $art ? $art : $lastRowData['art'];$/;"	v
+art	classes/Back/-Catalog/Parsers/TreeParser.php	/^				$art = trim($aSheet->getCellByColumnAndRow(self::ARTICLE_COLUMN, $rowIndex)->getValue()); $/;"	v
+back	classes/Core/Response.php	/^		public function back(){$/;"	f
+banTimeEnd	classes/Back/Auth/AuthModel.php	/^			$banTimeEnd=date('U') + $diff * 2;$/;"	v
+banTimeStart	classes/Back/Auth/AuthModel.php	/^			$banTimeStart=date('U');$/;"	v
+base_dir	classes/Core/Psr4AutoloaderClass.php	/^		$base_dir = rtrim($base_dir, DIRECTORY_SEPARATOR) . '\/';$/;"	v
+before	classes/Core/Router.php	/^			$before = self::$named[$before];$/;"	v
+before	classes/Core/Router.php	/^		public function before($name = ''){$/;"	f
+bg	classes/Core/Misc/ImgResize.php	/^				$bg = new Imagick();$/;"	v
+bind	classes/Back/-Catalog/Parsers/EmbroideryParser.php	/^						$bind = [$/;"	v
+bind	classes/Back/-Catalog/Parsers/KnitwearParser.php	/^						$bind = [$/;"	v
+bind	classes/Back/-Catalog/Parsers/TreeParser.php	/^						$bind = [$/;"	v
+bind	classes/Core/Db/ActiveRecord.php	/^		public function bind(Array $data = []){$/;"	f
+bind	classes/Core/Misc/Form.php	/^		public function bind(Array &$data = []){$/;"	f
+bind	classes/Core/Misc/Validator.php	/^		public function bind(Array $data = []){$/;"	f
+bool	classes/Core/Misc/Validator.php	/^			$bool = filter_var($this->$field, FILTER_VALIDATE_BOOLEAN, FILTER_NULL_ON_FAILURE);$/;"	v
+boolean	classes/Core/Misc/Form.php	/^		protected function boolean($field, $params){$/;"	f
+boolean	classes/Core/Misc/Validator.php	/^		protected function boolean($field, $params = []){$/;"	f
+buffer	classes/Core/Misc/NewPath/NewPath.php	/^			$buffer = [];$/;"	v
+build	classes/Core/Misc/NewChpu.php	/^		public static function build($prefix = '', $ending = ''){$/;"	f
+byName	classes/Core/Router.php	/^		public static function byName($name){$/;"	f
+byName	classes/Core/Router/Router.php	/^		public static function byName($name) {$/;"	f
+call	classes/Core/Router.php	/^				&& $this->call = $call;$/;"	v
+call	classes/Core/Router.php	/^		protected $call;$/;"	v
+call	classes/Core/Router/Route.php	/^				$call = $pattern;$/;"	v
+call	classes/Core/Router/Route.php	/^		public function addAll($pattern, $call = null, Array $options = [], $allowed = true) {$/;"	v
+call	classes/Core/Router/Router.php	/^		public function addAjax($pattern = '', $call = null, Array $options = []) {$/;"	v
+call	classes/Core/Router/Router.php	/^		public function addAll($pattern, $call = null, Array $options = [], $allowed = true) {$/;"	v
+call	classes/Core/Router/Router.php	/^		public function addDelete($pattern = '', $call = null, Array $options = []) {$/;"	v
+call	classes/Core/Router/Router.php	/^		public function addGet($pattern = '', $call = null, Array $options = []) {$/;"	v
+call	classes/Core/Router/Router.php	/^		public function addPost($pattern = '', $call = null, Array $options = []) {$/;"	v
+call	classes/Core/Router/Router.php	/^		public function addPut($pattern = '', $call = null, Array $options = []) {$/;"	v
+callback	classes/Back/FilesMin/OldFilesMin.php	/^			\/* 	$this->callback = &$settings['filesCallback']; *\/$/;"	v
+callback	classes/Back/FilesMin/OldFilesMin.php	/^		public $callback = '';$/;"	v
+callback	classes/Core/Response.php	/^			!$callback && $callback = &$_GET['callback'];$/;"	v
+callback	classes/Core/Response.php	/^			$callback = $callback ? $callback : 'var lastResponse = ';$/;"	v
+callback	classes/Core/Response.php	/^		public function jsonp($data = [], $callback = ''){$/;"	v
+cartProduct	classes/Front/Cart/CartModel.php	/^				$cartProduct = array_merge($product, $data);$/;"	v
+cat	classes/Back/-Catalog/Catalog.php	/^				$this->cat = $req['id'];$/;"	v
+cat	classes/Back/-Catalog/Catalog.php	/^		protected $cat = null;$/;"	v
+cat	classes/Back/-Catalog/Parsers/CeramicParser.php	/^				$cat = $cat ? $cat : $lastRowData['cat'];$/;"	v
+cat	classes/Back/-Catalog/Parsers/CeramicParser.php	/^				$cat = trim($aSheet->getCellByColumnAndRow(self::CCOLUMN, $rowIndex)->getValue()); $/;"	v
+cat	classes/Back/-Catalog/Parsers/EmbroideryParser.php	/^						$cat = new CatalogCats('create');$/;"	v
+cat	classes/Back/-Catalog/Parsers/EmbroideryParser.php	/^				$cat = trim($aSheet->getCellByColumnAndRow(self::CCOLUMN, $rowIndex)->getValue()); $/;"	v
+cat	classes/Back/-Catalog/Parsers/KnitwearParser.php	/^						$cat = new CatalogCats('create');$/;"	v
+cat	classes/Back/-Catalog/Parsers/KnitwearParser.php	/^				$cat = $cat ? $cat : $lastRowData['cat'];$/;"	v
+cat	classes/Back/-Catalog/Parsers/KnitwearParser.php	/^				$cat = trim($aSheet->getCellByColumnAndRow(self::CCOLUMN, $rowIndex)->getValue()); $/;"	v
+cat	classes/Back/-Catalog/Parsers/TreeParser.php	/^						$cat = new CatalogCats('create');$/;"	v
+cat	classes/Back/-Catalog/Parsers/TreeParser.php	/^				$cat = $cat ? $cat : $lastRowData['cat'];$/;"	v
+cat	classes/Back/-Catalog/Parsers/TreeParser.php	/^				$cat = trim($aSheet->getCellByColumnAndRow(self::CCOLUMN, $rowIndex)->getValue()); $/;"	v
+catHash	classes/Back/-Catalog/Parsers/CeramicParser.php	/^				$catHash = md5($cat);$/;"	v
+catHash	classes/Back/-Catalog/Parsers/EmbroideryParser.php	/^				$catHash = md5($cat);$/;"	v
+catHash	classes/Back/-Catalog/Parsers/KnitwearParser.php	/^				$catHash = md5($cat);$/;"	v
+catHash	classes/Back/-Catalog/Parsers/TreeParser.php	/^				$catHash = md5($cat);$/;"	v
+catalog	classes/Back/-Catalog/Catalog.php	/^				$this->catalog = CatalogCats::find(['id' => $req['id']])->get();$/;"	v
+catalog	classes/Back/-Catalog/Catalog.php	/^		protected $catalog;$/;"	v
+category	classes/Core/Misc/NewChpu.php	/^			$category = $ar->$cid;$/;"	v
+cats	classes/Back/-Catalog/Catalog.php	/^			\/* $this->cats = $this->catalog->getSubCats(); *\/$/;"	v
+cats	classes/Back/-Catalog/Catalog.php	/^		\/* 	$this->cats = $this->model->genResult($this->model->getCats($this->cat)); *\/$/;"	v
+cats	classes/Back/-Catalog/Catalog.php	/^		protected $cats = [];$/;"	v
+catsTable	classes/Back/-Catalog/CatalogModel.php	/^		public $catsTable = 'catalogCats'; \/**< Имя таблицы содержащей только категории.*\/$/;"	v
+charset	classes/Core/Misc/MySQLDump.php	/^	public function __construct(\\mysqli $connection, $charset = 'utf8')$/;"	v
+checkable	classes/Back/FilesMin/OldFilesMin.php	/^			\/* 	$this->checkable = $settings['filesCheckable'] === 'true'; *\/$/;"	v
+checkable	classes/Back/FilesMin/OldFilesMin.php	/^		public $checkable = false;$/;"	v
+checkable	classes/Back/FilesMin/Options.php	/^		public $checkable = false;$/;"	v
+chpu	classes/Back/-Catalog/Models/CatalogCats.php	/^		public $chpu = '';$/;"	v
+chpu	classes/Back/-Catalog/Models/CatalogProducts.php	/^		public $chpu = '';$/;"	v
+chpu	classes/Core/Misc/Chpu.php	/^		 * $chpu = new Chpu($_link, 'Привет мир!');$/;"	v
+chpu	classes/Core/Misc/NewChpu.php	/^			$chpu = Cyr2Lat::conv(self::concat($prefix, $ending));$/;"	v
+cid	classes/Back/-Catalog/Models/CatalogCats.php	/^		public $cid = null;$/;"	v
+cid	classes/Back/-Catalog/Models/CatalogProducts.php	/^		public $cid = null;$/;"	v
+cid	classes/Back/Files/File.php	/^		public $cid = null;$/;"	v
+cid	classes/Back/Files/FilesModel.php	/^			$cid = $cid ? $cid : 'NULL';$/;"	v
+cid	classes/Back/Files/Folder.php	/^		public $cid = null;$/;"	v
+cid	classes/Back/FilesMin/FilesMin.php	/^		public $cid = '';$/;"	v
+cid	classes/Back/FilesMin/OldFilesMin.php	/^		public $cid = '';$/;"	v
+cidField	classes/Core/Misc/NewSort.php	/^		public static function init($ar, $cidField = 'cid', $sortField = 'sort') {$/;"	v
+cidType	classes/Back/Files/FilesModel.php	/^			$cidType = $cid ? SQLITE3_TEXT : SQLITE3_NULL;$/;"	v
+class	classes/Core/Config.php	/^			$class = &$data['class'];$/;"	v
+class	classes/Core/Db/ActiveRecord.php	/^				$class = preg_replace('\/^.*(\\w+)$\/iuU', '$1', get_called_class());$/;"	v
+clear	classes/Back/FilesMin/OldFilesMin.php	/^		public function clear(&$str) {$/;"	f
+clear	classes/Core/Misc/Notify.php	/^		public static function clear(){ $_SESSION['Notify'] = []; }$/;"	f
+clear	classes/Core/User.php	/^		private function clear ($str) {$/;"	f
+clearSlashes	classes/Core/Router/Pattern.php	/^		protected function clearSlashes(&$pattern) {$/;"	f
+cnt	classes/Components/Cart/Cart.php	/^		public static function setCount($id, $cnt = 1){$/;"	v
+cnt	classes/Front/Cart/CartModel.php	/^		public static function setCount($hash, $cnt = 1){$/;"	v
+code	classes/Back/Orders/OrdersModel.php	/^		public $code = '';$/;"	v
+code	classes/Core/Misc/CodeValidatorManager.php	/^		public static function getCode($phone="", $code="") {$/;"	v
+col	classes/Core/Misc/MySQLDump.php	/^				$col = $row['Field'];$/;"	v
+cols	classes/Core/Misc/MySQLDump.php	/^			$cols = '(' . implode(', ', $cols) . ')';$/;"	v
+cols	classes/Core/Misc/MySQLDump.php	/^			$cols = array();$/;"	v
+column	classes/Core/Db/Qb.php	/^				foreach($columns as $column => $val){$/;"	v
+columns	classes/Core/Db/Qb.php	/^				$columns = '`'.implode('`, `', $columns).'`';$/;"	v
+columns	classes/Core/Db/Qb.php	/^				$columns = implode(', ', $columns);$/;"	v
+columns	classes/Core/Db/Qb.php	/^		public function insert(Array $columns = []){$/;"	v
+compare	classes/Core/Misc/Form.php	/^		protected function compare($field, $params){$/;"	f
+compare	classes/Core/Misc/Validator.php	/^		protected function compare($field, $params = []){$/;"	f
+compare	classes/Core/Router/Route.php	/^		public function compare(self $route) {$/;"	f
+compileRoute	classes/Core/Router.php	/^		public function compileRoute($route){$/;"	f
+concat	classes/Core/Misc/NewChpu.php	/^		public static function concat($prefix = '', $ending = ''){$/;"	f
+condition	classes/Core/Db/ActiveRecord.php	/^			if(!$condition) $condition = $this->_pk;$/;"	v
+condition	classes/Core/Db/Qb.php	/^				$condition = implode(' AND ', $conditions);$/;"	v
+condition	classes/Core/Db/Qb.php	/^			$condition = $this->getCondition($condition, $params);$/;"	v
+conditions	classes/Core/Db/Qb.php	/^				$conditions = [];$/;"	v
+connection	classes/Core/Misc/MySQLDump.php	/^		$this->connection = $connection;$/;"	v
+connection	classes/Core/Misc/MySQLDump.php	/^	private $connection;$/;"	v
+container	classes/Core/Db/Qb.php	/^		public function container($class = null){$/;"	f
+content	classes/Back/Layout/Layout.php	/^				$this->content = $module->getContent();$/;"	v
+content	classes/Back/Layout/Layout.php	/^		public $content = '';$/;"	v
+content	classes/Back/Settings/Settings.php	/^						$this->content = $subModule->getContent();$/;"	v
+content	classes/Back/Settings/Settings.php	/^		protected $content = '';$/;"	v
+content	classes/Components/Cart/CartPublic.php	/^				$this->content = $this->render(__DIR__.'\/temp\/fullCart.tpl');$/;"	v
+content	classes/Front/Cart/Cart.php	/^				$this->content = $this->render(__DIR__.'\/..\/..\/Components\/MiniCart\/temp\/default.tpl');$/;"	v
+content	classes/Front/Cart/Cart.php	/^				$this->content = $this->render(__DIR__.'\/temp\/fullCart.tpl');$/;"	v
+content	classes/Front/Layout/Layout.php	/^		public static $content = '';$/;"	v
+conv	classes/Core/Misc/Cyr2Lat.php	/^		public static function conv($str = ''){$/;"	f
+count	classes/Back/-Catalog/Forms/CatalogForm.php	/^		public $count = 1;$/;"	v
+count	classes/Back/-Catalog/Models/CatalogProducts.php	/^		public $count = 0;$/;"	v
+count	classes/Back/Files/FilesModel.php	/^		public $count=0;$/;"	v
+count	classes/Back/Files/FilesModel.php	/^		public function count(){$this->count++;}$/;"	f
+count	classes/Components/Cart/Cart.php	/^				$count = $count+$value['_cart_count'];$/;"	v
+count	classes/Components/Cart/Cart.php	/^			$count=0;$/;"	v
+count	classes/Core/Db/Qb.php	/^		public function count(){$/;"	f
+count	classes/Core/Misc/Form.php	/^		protected function count($field, $params){$/;"	f
+count	classes/Core/Misc/Pager/Pager.php	/^			$count = $qb->count();$/;"	v
+count	classes/Core/Misc/StringF.php	/^		public static function cut(&$text, $count = 30){$/;"	v
+count	classes/Core/Misc/Validator.php	/^		protected function count($field, $params = []){$/;"	f
+count	classes/Front/Cart/CartModel.php	/^				$count = $count + $value['_cart_count'];$/;"	v
+count	classes/Front/Cart/CartModel.php	/^			$count = 0;$/;"	v
+create	classes/Back/-Catalog/CatalogModel.php	/^		protected function create(Array $struct, $table){$/;"	f
+create	classes/Back/Users/UsersModel.php	/^		public function create($form = [], $static = false) {$/;"	f
+createCats	classes/Back/-Catalog/CatalogModel.php	/^		public function createCats(Array $struct){$/;"	f
+createCommand	classes/Core/Db/Qb.php	/^		public function createCommand(){$/;"	f
+createDir	classes/Back/Files/FilesModel.php	/^		public function createDir($cid = '', $title = ''){$/;"	f
+createFile	classes/Back/Files/FilesModel.php	/^		public function createFile($cid = '', $title = '', $file = ''){$/;"	f
+createFile	classes/Back/Files/Folder.php	/^		public function createFile($src, $title = 'Без имени'){$/;"	f
+createProducts	classes/Back/-Catalog/CatalogModel.php	/^		public function createProducts(Array $struct){$/;"	f
+cropHeight	classes/Core/Misc/ImgResize.php	/^			$cropHeight = $imagick->getImageHeight();$/;"	v
+cropWidth	classes/Core/Misc/ImgResize.php	/^			$cropWidth = $imagick->getImageWidth();$/;"	v
+css	classes/Back/Feedback/Feedback.php	/^			$this->css = [ 'css\/feedback.css' ];$/;"	v
+css	classes/Back/Files/Files.php	/^			$this->css = [$/;"	v
+css	classes/Front/Feedback/Feedback.php	/^			$this->css = [$/;"	v
+css	classes/Front/Search/Search.php	/^			$this->css = ['\/css\/search.css'];$/;"	v
+current	classes/Core/Router.php	/^			$current = array_shift($this->queue);$/;"	v
+current	classes/Core/Router.php	/^		protected static $current;$/;"	v
+currentUser	classes/Back/Users/Users.php	/^		protected $currentUser = [];$/;"	v
+cut	classes/Core/Misc/StringF.php	/^		public static function cut(&$text, $count = 30){$/;"	f
+cyr2lat	classes/Core/Misc/Cyr2Lat.php	/^		 * 	$cyr2lat = new \\Core\\Misc\\Cyr2Lat('Привет мир!');$/;"	v
+data	classes/Back/-Catalog/Catalog.php	/^					$data = [$/;"	v
+data	classes/Back/-Catalog/Catalog.php	/^				$data = [$/;"	v
+data	classes/Back/-Catalog/Catalog.php	/^			$data = [];$/;"	v
+data	classes/Back/-Catalog/CatalogModel.php	/^		 * 	$data = [[$/;"	v
+data	classes/Back/Feedback/Feedback.php	/^			$data = [$/;"	v
+data	classes/Back/Files/Files.php	/^			$data = [];$/;"	v
+data	classes/Back/Files/Files.php	/^			\/* $data = [ *\/$/;"	v
+data	classes/Back/Files/FilesModel.php	/^			$data = array_merge(['id' => '', 'ext' => ''], $data);$/;"	v
+data	classes/Back/Files/FilesModel.php	/^		public function getPicture(Array $data = [], $suffix = '50x50'){$/;"	v
+data	classes/Back/FilesMin/OldFilesMin.php	/^				$data = [];$/;"	v
+data	classes/Back/Journal/Journal.php	/^			$this->data = $this->model->genResult($this->model->get());$/;"	v
+data	classes/Back/Journal/Journal.php	/^		protected $data = [];$/;"	v
+data	classes/Back/Settings/Settings.php	/^						$data = &\\Back\\Layout\\LayoutModel::getModuleByName($this->nameSubModule);$/;"	v
+data	classes/Back/Users/UsersModel.php	/^			$data = [$/;"	v
+data	classes/Core/Config.php	/^			$data = array_merge(self::$schema, self::$data[$key]);$/;"	v
+data	classes/Core/Config.php	/^		protected static $data = [];$/;"	v
+data	classes/Core/Db/ActiveRecord.php	/^		public function bind(Array $data = []){$/;"	v
+data	classes/Core/Db/Qb.php	/^		public function implode($separator, Array $data = []){$/;"	v
+data	classes/Core/Misc/NewPath/NewPath.php	/^				$data = [$/;"	v
+data	classes/Core/Misc/Path.php	/^		protected $data = []; \/**< Для хранения рекурсивной информации о разделах.*\/$/;"	v
+data	classes/Core/Misc/SMail.php	/^				$data='From: '.$title.' <'.$this->login.">\\r\\n";$/;"	v
+data	classes/Core/Misc/Validator.php	/^		public function bind(Array $data = []){$/;"	v
+data	classes/Core/Response.php	/^		public function render($temp = '', Array $data = []){$/;"	v
+data	classes/Core/Router.php	/^		protected static $data = ['response' => []]; \/**< Глобальные переменные маршрутизатора. *\/$/;"	v
+data	classes/Core/Temp.php	/^		final public function render($filename = '', Array $data = []){$/;"	v
+data	classes/Front/Cart/Cart.php	/^			$data = &CartModel::getItem($hash);$/;"	v
+data	classes/Front/Cart/CartModel.php	/^		public static function add($id = 0, $data = []) {$/;"	v
+data	classes/Front/Feedback/Feedback.php	/^			$data = [$/;"	v
+data	classes/Front/Main/Main.php	/^			$data = [];$/;"	v
+data.fallback	classes/Components/Cart/js/cart.js	/^		},$/;"	m
+data.fallback	classes/Front/Cart/js/cart.js	/^		},$/;"	m
+date	classes/Back/Files/FilesModel.php	/^			$date = mktime(0,0,0, date('m'), date('d'), date('Y'));$/;"	v
+date	classes/Core/Misc/Form.php	/^		protected function date($field, $params){}$/;"	f
+date	classes/Core/Misc/Validator.php	/^		protected function date($field, $params = []){$/;"	f
+dateTime	classes/Core/Misc/Validator.php	/^			$dateTime = \\DateTime::createFromFormat($params['from'], $this->$field);$/;"	v
+db	classes/Core/Misc/MySQLDump.php	/^		$db = $this->connection->query('SELECT DATABASE()')->fetch_row();$/;"	v
+deAuth	classes/Back/Auth/AuthModel.php	/^		public function deAuth(){$/;"	f
+decCount	classes/Components/Cart/Cart.php	/^		public static function decCount($id){$/;"	f
+decCount	classes/Front/Cart/CartModel.php	/^		public static function decCount($hash){$/;"	f
+decrTry	classes/Back/Auth/AuthModel.php	/^		public function decrTry(){$/;"	f
+deep	classes/Core/Misc/Menu/Menu.php	/^		protected function genMenu(Array $activeAr, $deep = null, $hidden = true) {$/;"	v
+deep	classes/Core/Misc/Menu/Menu.php	/^		public static function init($qb, $deep = null, $hidden = true) {$/;"	v
+default	classes/Front/Cart/CartModel.php	/^			$default = [];$/;"	v
+defaults	classes/Back/Layout/LayoutModel.php	/^		private static $defaults = [$/;"	v
+delTable	classes/Core/Misc/MySQLDump.php	/^		$delTable = $this->delimite($table);$/;"	v
+delete	classes/Back/-Catalog/CatalogModel.php	/^			$delete = $this->link->prepare('DELETE FROM `'.$table.'` WHERE `id` IN ('.implode(',', array_fill(0, count($ids), '?')).') '.$this->where.' '.$this->orderBy.' '.$this->groupBy.' '.$this->limit);$/;"	v
+delete	classes/Back/-Catalog/CatalogModel.php	/^		protected function delete(Array $ids, $table = ''){$/;"	f
+delete	classes/Back/Files/File.php	/^		public function delete(){$/;"	f
+delete	classes/Back/Files/Folder.php	/^		public function delete(){$/;"	f
+delete	classes/Back/Users/UsersModel.php	/^		public function delete($user = '') {$/;"	f
+delete	classes/Core/Db/ActiveRecord.php	/^		public function delete(){$/;"	f
+delete	classes/Core/Db/Qb.php	/^		public function delete(){$/;"	f
+deleteAnswer	classes/Back/Feedback/Feedback.php	/^		public function deleteAnswer($req) {$/;"	f
+deleteAnswerWithAjax	classes/Back/Feedback/Feedback.php	/^		public function deleteAnswerWithAjax($req) {$/;"	f
+deleteCats	classes/Back/-Catalog/CatalogModel.php	/^		public function deleteCats(Array $ids){$/;"	f
+deleteFiles	classes/Back/Files/FilesModel.php	/^		public function deleteFiles(Array $ids){$/;"	f
+deleteFolders	classes/Back/Files/FilesModel.php	/^		public function deleteFolders(Array $ids){$/;"	f
+deleteProducts	classes/Back/-Catalog/CatalogModel.php	/^		public function deleteProducts(Array $ids){$/;"	f
+deleteQuestion	classes/Back/Feedback/Feedback.php	/^		public function deleteQuestion($req) {$/;"	f
+deleteQuestionWithAjax	classes/Back/Feedback/Feedback.php	/^		public function deleteQuestionWithAjax($req) {$/;"	f
+delimite	classes/Core/Misc/MySQLDump.php	/^	private function delimite($s)$/;"	f
+destroy	classes/Components/Cart/Cart.php	/^		public static function destroy(){$/;"	f
+destroy	classes/Front/Cart/CartModel.php	/^		public static function destroy(){$/;"	f
+details	classes/Front/Layout/Layout.php	/^		private static $details = [];$/;"	v
+diff	classes/Back/Auth/AuthModel.php	/^			$diff = $diff ? $diff+rand(60,300) : 150;$/;"	v
+diff	classes/Back/Auth/AuthModel.php	/^			$diff=(int)$f['banTimeEnd']-(int)$f['banTimeStart'];$/;"	v
+dir	classes/Back/FilesMin/OldFilesMin.php	/^		public $dir = '\/data\/';$/;"	v
+dir	classes/Back/Layout/LayoutModel.php	/^			$dir = _BACK.'\/'.$name;$/;"	v
+draggable	classes/Back/FilesMin/OldFilesMin.php	/^			\/* 	$this->draggable = $settings['filesDraggable'] === 'true'; *\/$/;"	v
+draggable	classes/Back/FilesMin/OldFilesMin.php	/^		public $draggable = false;$/;"	v
+draggable	classes/Back/FilesMin/Options.php	/^		public $draggable = false;$/;"	v
+dstFile	classes/Back/Files/FilesModel.php	/^			$dstFile=_SHARED_DATA.'\/'.$id.'.'.$ext;$/;"	v
+dumpTable	classes/Core/Misc/MySQLDump.php	/^	public function dumpTable($handle, $table)$/;"	f
+email	classes/Back/Users/Forms/UserForm.php	/^		public $email = '';$/;"	v
+email	classes/Core/Misc/Form.php	/^		protected function email($field, $params){$/;"	f
+email	classes/Core/Misc/Validator.php	/^		protected function email($field, $params = []){$/;"	f
+empty	classes/Back/Layout/LayoutModel.php	/^			$empty = [];$/;"	v
+ending	classes/Core/Misc/NewChpu.php	/^			$ending = preg_replace('\/[^\\w\\-]\/u', '', $ending);$/;"	v
+ending	classes/Core/Misc/NewChpu.php	/^			$ending = preg_replace('\/\\s+\/u', '-', $ending);$/;"	v
+ending	classes/Core/Misc/NewChpu.php	/^		public static function build($prefix = '', $ending = ''){$/;"	v
+ending	classes/Core/Misc/NewChpu.php	/^		public static function concat($prefix = '', $ending = ''){$/;"	v
+error	classes/Core/Db/Qb.php	/^		public $error = [];$/;"	v
+execute	classes/Core/Db/Qb.php	/^		public function execute(){$/;"	f
+exist	classes/Core/Db/ActiveRecord.php	/^		public function exist($condition = null, Array $params = []){$/;"	f
+exist	classes/Core/Db/Qb.php	/^		public function exist(){ return !!$this->count(); }$/;"	f
+exists	classes/Core/User.php	/^		public function exists($dir){$/;"	f
+exists	classes/Core/Users.php	/^		public static function exists($login = ''){$/;"	f
+exp	classes/Core/Router.php	/^			$this->exp = $this->compileRoute($route);$/;"	v
+exp	classes/Core/Router.php	/^		protected $exp;$/;"	v
+exp	classes/Core/Router.php	/^		public function where($vars, $exp = null){$/;"	v
+exp	classes/Core/Router/Pattern.php	/^				$exp = $this->expByKey($matches['key']);$/;"	v
+exp	classes/Core/Router/Pattern.php	/^			$exp = &$this->_expForKeys[$key];$/;"	v
+exp	classes/Core/Router/Router.php	/^		public function where($vars, $exp = null) {$/;"	v
+expByKey	classes/Core/Router/Pattern.php	/^		protected function expByKey($key) {$/;"	f
+ext	classes/Back/Files/FilesModel.php	/^			$ext = $match[2];$/;"	v
+f	classes/Back/Auth/AuthModel.php	/^			$f=$q->fetch_assoc();$/;"	v
+f	classes/Back/Files/FilesModel.php	/^				$f = $result->fetchArray(SQLITE3_ASSOC);$/;"	v
+f	classes/Core/Misc/Path.php	/^				$f = $result->fetch_assoc();$/;"	v
+fallBack	classes/Core/Misc/SMail.php	/^		public function fallBack(){$/;"	f
+field	classes/Core/Misc/Form.php	/^			foreach($scenario as $field => $rules)$/;"	v
+field	classes/Core/Misc/NewSort.php	/^			$field = $this->_sortField;$/;"	v
+field	classes/Core/Misc/Validator.php	/^			foreach($scenario as $field => $rules)$/;"	v
+field	classes/Front/Cart/CartModel.php	/^		public static function getSumm($hash = null, $field = 'price'){$/;"	v
+fields	classes/Core/DbTrait.php	/^			$fields = implode(',',$fields);$/;"	v
+fields	classes/Core/DbTrait.php	/^			$this->fields = preg_match('\/^[\\d\\_\\w\\`]+$\/',$fields) ? $fields : '*';$/;"	v
+fields	classes/Core/DbTrait.php	/^		protected $fields = '*';$/;"	v
+file	classes/Back/-Catalog/Models/CatalogCats.php	/^			$file = File::find(['id' => $this->picture])->get();$/;"	v
+file	classes/Back/-Catalog/Models/CatalogProducts.php	/^			$file = File::find(['id' => $this->picture])->get();$/;"	v
+file	classes/Back/Files/File.php	/^			$file = $this->getPictureName($resolution);$/;"	v
+file	classes/Back/Files/Files.php	/^				$file = File::find(['id' => $req['id']])->get();$/;"	v
+file	classes/Back/Files/Files.php	/^		protected $file;$/;"	v
+file	classes/Back/Files/FilesModel.php	/^			$file = $data['id'].'_'.$suffix.'.'.$data['ext'];$/;"	v
+file	classes/Back/Files/Folder.php	/^			$file = new File;$/;"	v
+file	classes/Core/Psr4AutoloaderClass.php	/^			$file = $base_dir$/;"	v
+file	classes/Core/Psr4AutoloaderClass.php	/^	 * Loads the class file for a given class name.$/;"	c
+file	classes/Core/Temp.php	/^			$file = _CSS.'\/'.$file;$/;"	v
+file	classes/Core/Temp.php	/^			$file = _JS.'\/'.$file;$/;"	v
+file	classes/Core/User.php	/^			$file='<?php return class_exists(\\''.__CLASS__.'\\') ? '.$file.' : false; ?>';$/;"	v
+file	classes/Core/User.php	/^			$file=var_export($this, true);$/;"	v
+file	classes/Core/Users.php	/^				if($file == '.' || $file == '..') continue;$/;"	v
+fileExists	classes/Back/Files/FilesModel.php	/^		public function fileExists($id = ''){$/;"	f
+files	classes/Back/Files/Files.php	/^			$files = $this->folder->files();$/;"	v
+files	classes/Back/Files/Files.php	/^			\/* $files = $this->folder->files(); *\/$/;"	v
+files	classes/Back/Files/Files.php	/^		protected $files = [];$/;"	v
+files	classes/Back/Files/FilesModel.php	/^		 * 	$files = new FilesModel;$/;"	v
+files	classes/Back/Files/Folder.php	/^		public function files(){$/;"	f
+files	classes/Back/Files/Picture.php	/^			$files = new FilesModel;$/;"	v
+files	classes/Back/FilesMin/OldFilesMin.php	/^		public $files = '';$/;"	v
+files	classes/Core/Psr4AutoloaderClass.php	/^	 * @param string $base_dir A base directory for class files in the$/;"	c
+files	classes/Core/Psr4AutoloaderClass.php	/^ * ... add the path to the class files for the \\Foo\\Bar\\ namespace prefix$/;"	c
+filesTable	classes/Back/Files/FilesModel.php	/^		public $filesTable='files';$/;"	v
+find	classes/Back/-Catalog/CatalogModel.php	/^			$find = [$find];$/;"	v
+find	classes/Core/Db/ActiveRecord.php	/^		public static function find($condition = null, Array $params = []){$/;"	f
+finfo	classes/Back/Files/FilesModel.php	/^			$finfo = new \\finfo(FILEINFO_MIME_TYPE);$/;"	v
+finfo	classes/Back/Files/Folder.php	/^			$finfo = new \\finfo(FILEINFO_MIME_TYPE);$/;"	v
+folder	classes/Back/Files/Files.php	/^				$folder = $this->folder;$/;"	v
+folder	classes/Back/Files/Files.php	/^				$folder = Folder::find(['id' => $req['id']])->get();$/;"	v
+folder	classes/Back/Files/Files.php	/^				$this->folder = Folder::find(['id' => $req['id']])->get();$/;"	v
+folder	classes/Back/Files/Files.php	/^		protected $folder;$/;"	v
+folder	classes/Back/FilesMin/FilesMin.php	/^				$folder = $this->folder;$/;"	v
+folder	classes/Back/FilesMin/FilesMin.php	/^				$this->folder = Folder::find(['id' => $req['folder']])->get();$/;"	v
+folder	classes/Back/FilesMin/OldFilesMin.php	/^				$this->folder = Folder::find(['id' => $req['folder']])->get();$/;"	v
+folderExists	classes/Back/Files/FilesModel.php	/^		public function folderExists($id = ''){$/;"	f
+folders	classes/Back/Files/Files.php	/^		protected $folders = [];$/;"	v
+folders	classes/Back/Files/Folder.php	/^		public function folders(){$/;"	f
+folders	classes/Back/FilesMin/OldFilesMin.php	/^		public $folders = '';$/;"	v
+foldersTable	classes/Back/Files/FilesModel.php	/^		public $foldersTable='folders';$/;"	v
+footer	classes/Front/Layout/Layout.php	/^		public static $footer = '';$/;"	v
+forBind	classes/Back/-Catalog/CatalogModel.php	/^		protected function forBind(Array &$struct, &$types, Array &$args){$/;"	f
+form	classes/Back/Users/Users.php	/^				$form = new Forms\\UserForm('delete');$/;"	v
+form	classes/Back/Users/Users.php	/^				$form = new Forms\\UserForm('user');$/;"	v
+form	classes/Back/Users/Users.php	/^			\/\/ 	$form = new Forms\\UserForm('user-static');$/;"	v
+form	classes/Core/Misc/Form.php	/^				$form = new $this;$/;"	v
+form	classes/Core/Misc/Form.php	/^		 * 	$form = new Form;$/;"	v
+form	classes/Core/Misc/Form.php	/^		 * $form = new MyForm;$/;"	v
+form	classes/Core/Misc/Validator.php	/^				$form = new $this;$/;"	v
+form	classes/Core/Misc/Validator.php	/^		 * 	$form = new Form;$/;"	v
+form	classes/Core/Misc/Validator.php	/^		 * $form = new MyForm;$/;"	v
+form	classes/Front/Cart/Cart.php	/^				$form = new Forms\\CartForm();$/;"	v
+from	classes/Core/Db/Qb.php	/^		public function from($table = null){$/;"	f
+from	classes/Core/Psr4AutoloaderClass.php	/^ * \\Foo\\Bar\\Qux\\Quux class from \/path\/to\/packages\/foo-bar\/src\/Qux\/Quux.php:$/;"	c
+from	classes/Core/Psr4AutoloaderClass.php	/^ * \\Foo\\Bar\\Qux\\QuuxTest class from \/path\/to\/packages\/foo-bar\/tests\/Qux\/QuuxTest.php:$/;"	c
+gen	classes/Back/-Catalog/Parsers/CeramicParser.php	/^			$gen = catalogProducts::query()$/;"	v
+gen	classes/Back/-Catalog/Parsers/EmbroideryParser.php	/^			$gen = CatalogProducts::query()$/;"	v
+gen	classes/Back/-Catalog/Parsers/KnitwearParser.php	/^			$gen = CatalogProducts::query()$/;"	v
+gen	classes/Back/-Catalog/Parsers/TreeParser.php	/^			$gen = CatalogProducts::query()$/;"	v
+gen	classes/Back/Files/Folder.php	/^			$gen = File::find('`no_del` IS NULL AND `cid` IS NOT NULL')->genAll();$/;"	v
+gen	classes/Back/FilesMin/OldFilesMin.php	/^				$gen = $this->model->genResult($this->model->getFiles($req['folder']));$/;"	v
+gen	classes/Back/FilesMin/OldFilesMin.php	/^				$gen = $this->model->genResult($this->model->getFolders($req['folder']));$/;"	v
+gen	classes/Core/Misc/NewSort.php	/^			$gen = $ar::find($this->_in)$/;"	v
+gen	classes/Core/Misc/Path.php	/^		protected function gen(Array &$data, $id){$/;"	f
+genAll	classes/Core/Db/Qb.php	/^		public function genAll(){$/;"	f
+genContent	classes/Back/-Catalog/Catalog.php	/^		\/* public function genContent() { *\/$/;"	f
+genContent	classes/Back/Journal/Journal.php	/^		public function genContent() {$/;"	f
+genContent	classes/Back/Orders/Orders.php	/^		public function genContent() {$/;"	f
+genContent	classes/Back/Pages/Pages.php	/^		public function genContent() {$/;"	f
+genError	classes/Core/Misc/Form.php	/^		protected function genError($field, $message = '', $type = 'error'){$/;"	f
+genError	classes/Core/Misc/Validator.php	/^		protected function genError($field, $message = '', $type = 'error'){$/;"	f
+genMenu	classes/Core/Misc/Menu/Menu.php	/^		protected function genMenu(Array $activeAr, $deep = null, $hidden = true) {$/;"	f
+genPath	classes/Back/Files/FilesModel.php	/^		public function genPath(Array &$data, &$id = 0){$/;"	f
+genQueue	classes/Core/Misc/NewPath/NewPath.php	/^		protected function genQueue($ar, Array &$buffer) {$/;"	f
+genResult	classes/Back/-Catalog/CatalogModel.php	/^		public function genResult(\\mysqli_result $result){$/;"	f
+genResult	classes/Back/Files/FilesModel.php	/^		public function genResult(\\SQLite3Result $result){$/;"	f
+genResult	classes/Back/Journal/JournalModel.php	/^		public function genResult(\\mysqli_result $result) {$/;"	f
+genSearchForm	classes/Front/Search/Search.php	/^		public static function genSearchForm() {$/;"	f
+get	classes/Back/-Catalog/CatalogModel.php	/^		protected function get($cid = '', $table = ''){$/;"	f
+get	classes/Back/Auth/AuthModel.php	/^		public function &get(){$/;"	f
+get	classes/Back/Files/Picture.php	/^		public static function get($id = '', $size = '150x150', $folder = '\/data\/') {$/;"	f
+get	classes/Back/Journal/JournalModel.php	/^		public function get() {$/;"	f
+get	classes/Core/Config.php	/^		public static function get($key){$/;"	f
+get	classes/Core/Db/Qb.php	/^		public function get($key = null){$/;"	f
+get	classes/Core/Misc/Chpu.php	/^		public function get(){$/;"	f
+get	classes/Core/Misc/Cyr2Lat.php	/^		public function get(){$/;"	f
+get	classes/Core/Misc/Menu/Menu.php	/^		public function get(){$/;"	f
+get	classes/Core/Misc/Notify.php	/^		public static function &get(){ return $_SESSION['Notify']; }$/;"	f
+get	classes/Core/Misc/Pager/Pager.php	/^		public function get(Array $template = [], $arrow = true){$/;"	f
+get	classes/Core/Misc/Path.php	/^		public function get(){$/;"	f
+get	classes/Core/Router.php	/^		public function &get($key){ return self::$data[$key]; }$/;"	f
+get	classes/Core/Users.php	/^		public static function get(){$/;"	f
+getAbsolutePath	classes/Core/Router/Router.php	/^		public function getAbsolutePath(Array $replaces = [], $pretty = false) {$/;"	f
+getAll	classes/Back/-Catalog/Parsers/CeramicParser.php	/^		protected static function getAll($cid, &$data, ActiveRecord $ar){$/;"	f
+getAll	classes/Back/-Catalog/Parsers/EmbroideryParser.php	/^		protected static function getAll($cid, &$data, ActiveRecord $ar){$/;"	f
+getAll	classes/Back/-Catalog/Parsers/KnitwearParser.php	/^		protected static function getAll($cid, &$data, ActiveRecord $ar){$/;"	f
+getAll	classes/Back/-Catalog/Parsers/TreeParser.php	/^		protected static function getAll($cid, &$data, ActiveRecord $ar){$/;"	f
+getAll	classes/Core/Db/Qb.php	/^		public function getAll(){$/;"	f
+getAnswers	classes/Back/Feedback/Question.php	/^		public function getAnswers(){$/;"	f
+getAnswers	classes/Front/Feedback/Question.php	/^		public function getAnswers(){$/;"	f
+getBasePath	classes/Core/Router/Router.php	/^		public function getBasePath(Array $replaces = [], $pretty = false) {$/;"	f
+getBigPicture	classes/Back/Files/File.php	/^		public function getBigPicture(){$/;"	f
+getByChpu	classes/Front/Pages/PagesModel.php	/^		public function getByChpu($chpu){$/;"	f
+getByColumn	classes/Back/-Catalog/CatalogModel.php	/^		protected function getByColumn($find = '', $table = '', $column = 'id'){$/;"	f
+getById	classes/Back/Files/FilesModel.php	/^		private function getById(&$id, &$table){$/;"	f
+getCached	classes/Core/Misc/Pager/Pager.php	/^		public function getCached(){ return $this->_cache; }$/;"	f
+getCart	classes/Components/Cart/Cart.php	/^		public static function getCart(){$/;"	f
+getCart	classes/Front/Cart/CartModel.php	/^		public static function getCart(){$/;"	f
+getCatByChpu	classes/Back/-Catalog/CatalogModel.php	/^		public function getCatByChpu($chpu = ''){$/;"	f
+getCatById	classes/Back/-Catalog/CatalogModel.php	/^		public function getCatById($id = ''){$/;"	f
+getCategory	classes/Back/-Catalog/Models/CatalogProducts.php	/^		public function getCategory(){$/;"	f
+getCats	classes/Back/-Catalog/CatalogModel.php	/^		public function getCats($cid = ''){$/;"	f
+getCode	classes/Core/Misc/CodeValidatorManager.php	/^		public static function getCode($phone="", $code="") {$/;"	f
+getCondition	classes/Core/Db/Qb.php	/^		public function getCondition($condition = null, Array &$params = []){$/;"	f
+getContent	classes/Back/-Catalog/Catalog.php	/^		public function getContent() {$/;"	f
+getContent	classes/Back/Feedback/Feedback.php	/^		public function getContent() {$/;"	f
+getContent	classes/Back/Files/Files.php	/^		public function getContent() {$/;"	f
+getContent	classes/Back/FilesMin/FilesMin.php	/^		public function getContent() {$/;"	f
+getContent	classes/Back/FilesMin/OldFilesMin.php	/^		public function getContent() {$/;"	f
+getContent	classes/Back/Journal/Journal.php	/^		public function getContent(){$/;"	f
+getContent	classes/Back/Orders/Orders.php	/^		public function getContent() {$/;"	f
+getContent	classes/Back/Pages/Pages.php	/^		public function getContent() {$/;"	f
+getContent	classes/Back/PagesMin/PagesMin.php	/^		public function getContent(){$/;"	f
+getContent	classes/Back/Settings/Settings.php	/^		public function getContent() {$/;"	f
+getContent	classes/Back/Users/Users.php	/^		public function getContent() {$/;"	f
+getContent	classes/Core/Module.php	/^		public function getContent();$/;"	f
+getContent	classes/Front/Feedback/Feedback.php	/^		public function getContent(){$/;"	f
+getContent	classes/Front/Main/Main.php	/^		public function getContent() {$/;"	f
+getCount	classes/Back/Files/FilesModel.php	/^		public function getCount(){return $this->count;}$/;"	f
+getCount	classes/Components/Cart/Cart.php	/^		public static function getCount(){$/;"	f
+getCount	classes/Front/Cart/CartModel.php	/^		public static function getCount(){$/;"	f
+getCurrent	classes/Back/Layout/LayoutModel.php	/^		public static function &getCurrent(){$/;"	f
+getData	classes/Core/Misc/Sort.php	/^		protected function getData($id){$/;"	f
+getDb	classes/Back/Files/File.php	/^		public static function getDb(){$/;"	f
+getDb	classes/Back/Files/Folder.php	/^		public static function getDb(){$/;"	f
+getDb	classes/Core/Db/ActiveRecord.php	/^		public static function getDb(){ return Config::get('db'); }$/;"	f
+getDb	classes/Core/Db/Qb.php	/^		public function getDb(){ return $this->_db ?: Config::get('db'); }$/;"	f
+getError	classes/Core/Misc/Validator.php	/^		public function getError(){$/;"	f
+getErrors	classes/Core/Misc/Form.php	/^		public function getErrors(){$/;"	f
+getErrors	classes/Core/Misc/Validator.php	/^		public function getErrors(){$/;"	f
+getExpire	classes/Core/Misc/CodeValidatorManager.php	/^		public static function getExpire() {$/;"	f
+getFields	classes/Core/Db/ActiveRecord.php	/^		public function getFields() {$/;"	f
+getFields	classes/Core/Misc/Form.php	/^		public function getFields() {$/;"	f
+getFields	classes/Core/Misc/Validator.php	/^		public function getFields() {$/;"	f
+getFileById	classes/Back/Files/FilesModel.php	/^		public function getFileById($id = ''){$/;"	f
+getFiles	classes/Back/Files/FilesModel.php	/^		public function getFiles($cid = ''){$/;"	f
+getFiles	classes/Back/Files/Folder.php	/^		public function getFiles(){$/;"	f
+getFolderById	classes/Back/Files/FilesModel.php	/^		public function getFolderById($id = ''){$/;"	f
+getFolders	classes/Back/Files/FilesModel.php	/^		public function getFolders($cid = ''){$/;"	f
+getFolders	classes/Back/Files/Folder.php	/^		public function getFolders(){$/;"	f
+getHref	classes/Back/Files/FilesModel.php	/^		public function getHref($id = '') {$/;"	f
+getHref	classes/Core/Misc/Pager/Pager.php	/^		protected function getHref($page = 1){$/;"	f
+getHtml	classes/Core/Misc/NewPath/NewPath.php	/^		public function getHtml() {$/;"	f
+getIcon	classes/Back/Files/File.php	/^		public function getIcon(){$/;"	f
+getItem	classes/Front/Cart/CartModel.php	/^		public static function &getItem($hash){$/;"	f
+getMaxResolution	classes/Back/Files/File.php	/^		public function getMaxResolution(){$/;"	f
+getMeta	classes/Back/Layout/LayoutModel.php	/^		protected static function getMeta($name, $props = []){$/;"	f
+getMeta	classes/Core/Db/ActiveRecord.php	/^		public function &getMeta(){$/;"	f
+getMimeTypes	classes/Back/Files/Config.php	/^		public static function getMimeTypes(){$/;"	f
+getMinResolution	classes/Back/Files/File.php	/^		public function getMinResolution(){$/;"	f
+getModuleByName	classes/Back/Layout/LayoutModel.php	/^		public static function &getModuleByName($name = ''){$/;"	f
+getModuleName	classes/Back/Layout/LayoutModel.php	/^		public static function getModuleName($moduleObj = []) {$/;"	f
+getModules	classes/Back/Layout/LayoutModel.php	/^		public static function getModules(){$/;"	f
+getPager	classes/Core/Misc/Pager/Pager.php	/^		public function getPager(Array $pages, Array $template = [], $arrow = 1) {$/;"	f
+getParent	classes/Core/Router/Router.php	/^		public function getParent() {$/;"	f
+getPass	classes/Back/Auth/AuthModel.php	/^		public function getPass(){$/;"	f
+getPathElement	classes/Core/Misc/NewPath/NewPath.php	/^		public function getPathElement() {$/;"	f
+getPicture	classes/Back/-Catalog/Models/CatalogCats.php	/^		public function getPicture($resolution = '150x150'){$/;"	f
+getPicture	classes/Back/-Catalog/Models/CatalogProducts.php	/^		public function getPicture($resolution = '150x150'){$/;"	f
+getPicture	classes/Back/Files/File.php	/^		public function getPicture($resolution){$/;"	f
+getPicture	classes/Back/Files/FilesModel.php	/^		public function getPicture(Array $data = [], $suffix = '50x50'){$/;"	f
+getPictureName	classes/Back/Files/File.php	/^		public function getPictureName($suffix = ''){$/;"	f
+getPrefix	classes/Core/Misc/Chpu.php	/^		public function getPrefix($table = '', $id){$/;"	f
+getProductByChpu	classes/Back/-Catalog/CatalogModel.php	/^		public function getProductByChpu($chpu = ''){$/;"	f
+getProductById	classes/Back/-Catalog/CatalogModel.php	/^		public function getProductById($id = ''){$/;"	f
+getProducts	classes/Back/-Catalog/CatalogModel.php	/^		public function getProducts($cid = ''){$/;"	f
+getProducts	classes/Back/-Catalog/Models/CatalogCats.php	/^		public function getProducts(){$/;"	f
+getProductsCount	classes/Back/-Catalog/Models/CatalogCats.php	/^		public function getProductsCount(){$/;"	f
+getQuery	classes/Core/Db/ActiveRecord.php	/^		public function getQuery(){$/;"	f
+getRawPager	classes/Core/Misc/Pager/Pager.php	/^		public function getRawPager(){$/;"	f
+getResult	classes/Front/Search/Search.php	/^		public function getResult(){$/;"	f
+getRoutes	classes/Front/Feedback/Feedback.php	/^		public function getRoutes(){$/;"	f
+getRoutes	classes/Front/Main/Main.php	/^		public function getRoutes() {$/;"	f
+getRoutes	classes/Front/Search/Search.php	/^		public function getRoutes(){$/;"	f
+getRules	classes/Back/-Catalog/Forms/CatalogForm.php	/^		public function getRules(){$/;"	f
+getRules	classes/Back/-Catalog/Models/CatalogCats.php	/^		public function getRules(){$/;"	f
+getRules	classes/Back/-Catalog/Models/CatalogProducts.php	/^		public function getRules(){$/;"	f
+getRules	classes/Back/Feedback/Answer.php	/^		protected function getRules() {$/;"	f
+getRules	classes/Back/Feedback/Question.php	/^		protected function getRules(){$/;"	f
+getRules	classes/Back/Files/File.php	/^		public function getRules(){$/;"	f
+getRules	classes/Back/Files/Folder.php	/^		public function getRules(){$/;"	f
+getRules	classes/Back/Files/Forms/FilesForm.php	/^		public function getRules(){$/;"	f
+getRules	classes/Back/FilesMin/Options.php	/^		public function getRules(){$/;"	f
+getRules	classes/Back/Orders/OrdersModel.php	/^		public function getRules() {$/;"	f
+getRules	classes/Back/Pages/Forms/PageForm.php	/^		public function getRules() {$/;"	f
+getRules	classes/Back/Pages/PagesModel.php	/^		public function getRules(){$/;"	f
+getRules	classes/Back/Users/Forms/UserForm.php	/^		public function getRules() {$/;"	f
+getRules	classes/Core/Misc/Form.php	/^		protected function getRules(){ return []; }$/;"	f
+getRules	classes/Core/Misc/Validator.php	/^		protected function getRules(){ return []; }$/;"	f
+getRules	classes/Front/Cart/Forms/CartForm.php	/^		public function getRules() {$/;"	f
+getSettings	classes/Back/-Catalog/Catalog.php	/^		public function getSettings($name = '', Array $permitions) {}$/;"	f
+getSettings	classes/Back/Feedback/Feedback.php	/^		public function getSettings($name = '', Array $permitions){ }$/;"	f
+getSettings	classes/Back/Files/Files.php	/^		public function getSettings($name = '', Array $permitions) {}$/;"	f
+getSettings	classes/Back/FilesMin/FilesMin.php	/^		public function getSettings($name = '', Array $permitions) {}$/;"	f
+getSettings	classes/Back/FilesMin/OldFilesMin.php	/^		public function getSettings($name = '', Array $permitions) {}$/;"	f
+getSettings	classes/Back/Journal/Journal.php	/^		public function getSettings($name = '', Array $permitions) {}$/;"	f
+getSettings	classes/Back/Orders/Orders.php	/^		public function getSettings($name = '', Array $permitions) {}$/;"	f
+getSettings	classes/Back/Pages/Pages.php	/^		public function getSettings($name = '', Array $permitions) {}$/;"	f
+getSettings	classes/Back/PagesMin/PagesMin.php	/^		public function getSettings($name, array $permitions){}$/;"	f
+getSettings	classes/Back/Settings/Settings.php	/^		public function getSettings($name = '', Array $permitions) {}$/;"	f
+getSettings	classes/Back/Users/Users.php	/^		public function getSettings($name = '', Array $permitions) {}$/;"	f
+getSettings	classes/Core/Module.php	/^		 * 	public function getSettings($name = '', Array $permitions){}$/;"	f
+getSettings	classes/Core/Module.php	/^		public function getSettings($name = '', Array $permitions);$/;"	f
+getSmallPicture	classes/Back/Files/File.php	/^		public function getSmallPicture(){$/;"	f
+getSubCats	classes/Back/-Catalog/Models/CatalogCats.php	/^		public function getSubCats(){$/;"	f
+getSubCatsCount	classes/Back/-Catalog/Models/CatalogCats.php	/^		public function getSubCatsCount(){$/;"	f
+getSumm	classes/Components/Cart/Cart.php	/^		public static function getSumm($id = 0){$/;"	f
+getSumm	classes/Front/Cart/CartModel.php	/^		public static function getSumm($hash = null, $field = 'price'){$/;"	f
+getTable	classes/Core/Db/ActiveRecord.php	/^		public static function getTable(){$/;"	f
+getTemplates	classes/Core/Misc/Menu/Menu.php	/^		protected function getTemplates() {$/;"	f
+getTypes	classes/Back/FilesMin/Options.php	/^		public function getTypes() {$/;"	f
+good	classes/Components/Cart/Cart.php	/^				foreach ($_SESSION['cart'] as $good => $data) {$/;"	v
+good	classes/Front/Cart/CartModel.php	/^				foreach ($_SESSION['cart'] as $good => $data) {$/;"	v
+greedy	classes/Core/Router.php	/^			$this->greedy = !!$state;$/;"	v
+greedy	classes/Core/Router.php	/^		protected $greedy = false;$/;"	v
+greedy	classes/Core/Router.php	/^		public function greedy($state = true){$/;"	f
+group	classes/Core/Db/Qb.php	/^		public function group($columns){$/;"	f
+group	classes/Core/Router.php	/^		public static function group(){ return (new self); }$/;"	f
+group	classes/Core/Router/Router.php	/^		public static function group() {$/;"	f
+group	classes/Front/Main/Main.php	/^			$group = Router::group();$/;"	v
+groupBy	classes/Core/DbTrait.php	/^			$groupBy = implode(',',$groupBy);$/;"	v
+groupBy	classes/Core/DbTrait.php	/^			$this->groupBy = preg_match('\/^[\\d\\_\\w\\`]+$\/',$groupBy) ? 'GROUP BY '.$groupBy : '';$/;"	v
+groupBy	classes/Core/DbTrait.php	/^		protected $groupBy = '';$/;"	v
+handle	classes/Core/Misc/MySQLDump.php	/^			$handle = fopen('php:\/\/output', 'wb');$/;"	v
+handle	classes/Core/Misc/MySQLDump.php	/^		$handle = strcasecmp(substr($file, -3), '.gz') ? fopen($file, 'wb') : gzopen($file, 'wb');$/;"	v
+handler	classes/Core/Router/Pattern.php	/^			$handler = function($matches){$/;"	v
+hash	classes/Back/-Catalog/Models/CatalogCats.php	/^		public $hash = '';$/;"	v
+hash	classes/Back/-Catalog/Parsers/EmbroideryParser.php	/^			foreach($DATA as $hash => &$catData){$/;"	v
+hash	classes/Back/-Catalog/Parsers/KnitwearParser.php	/^			foreach($DATA as $hash => &$catData){$/;"	v
+hash	classes/Back/-Catalog/Parsers/TreeParser.php	/^			foreach($DATA as $hash => &$catData){$/;"	v
+hash	classes/Front/Cart/Cart.php	/^					$hash = CartModel::add($form->id, $arr);$/;"	v
+hash	classes/Front/Cart/CartModel.php	/^				$hash = md5(implode('', $cartProduct));$/;"	v
+header	classes/Core/Misc/Notify.php	/^		public static function add($text = '', $header = ''){ $this->push($text, $header); }$/;"	v
+header	classes/Front/Layout/Layout.php	/^		public static $header = '';$/;"	v
+headers	classes/Core/Misc/SMail.php	/^			$headers='From: '.$title.' <'.$this->login.">\\r\\n";$/;"	v
+height	classes/Core/Misc/ImgResize.php	/^				$height = $imagick->getImageHeight();$/;"	v
+host	classes/Core/Misc/SMail.php	/^		var $host='';$/;"	v
+href	classes/Back/Feedback/Feedback.php	/^		public $href = 'feedback';$/;"	v
+href	classes/Back/FilesMin/FilesMin.php	/^		public $href = 'filesmin';$/;"	v
+href	classes/Back/FilesMin/OldFilesMin.php	/^		public $href = 'filesmin\/';$/;"	v
+href	classes/Core/Misc/Pager/Pager.php	/^		public function href($href = ''){$/;"	f
+i	classes/Back/Files/FilesModel.php	/^				$i=1;$/;"	v
+i	classes/Core/Misc/NewSort.php	/^			$i = 1;$/;"	v
+i	classes/Core/Misc/Sort.php	/^			$i = 1;$/;"	v
+icon	classes/Back/FilesMin/OldFilesMin.php	/^						$icon = 'mime_'.$item['type'].'.svg';$/;"	v
+icon	classes/Back/FilesMin/OldFilesMin.php	/^						$icon = file_exists(_ICONS.'\/'.$icon) ? 'icons\/'.$icon : 'icons\/mime_none.svg';$/;"	v
+id	classes/Back/-Catalog/Models/CatalogCats.php	/^		public $id = null;$/;"	v
+id	classes/Back/-Catalog/Models/CatalogProducts.php	/^		public $id = '';$/;"	v
+id	classes/Back/Feedback/Answer.php	/^		public $id = null;$/;"	v
+id	classes/Back/Feedback/Question.php	/^		public $id = null;$/;"	v
+id	classes/Back/Files/File.php	/^		public $id = null;$/;"	v
+id	classes/Back/Files/FilesModel.php	/^			$id = md5(uniqid());$/;"	v
+id	classes/Back/Files/Folder.php	/^		public $id = null;$/;"	v
+id	classes/Back/Orders/OrdersModel.php	/^		public $id = '';$/;"	v
+id	classes/Core/Misc/Path.php	/^			$this->id = $id;$/;"	v
+id	classes/Core/Misc/Path.php	/^		protected $id; \/**< Идентификатор конечного раздела.*\/$/;"	v
+id	classes/Front/Cart/Forms/CartForm.php	/^		public $id;$/;"	v
+ids	classes/Back/-Catalog/CatalogModel.php	/^		 * 	$ids = [45, 20, 104];$/;"	v
+ids	classes/Back/Files/FilesModel.php	/^				$ids = [];$/;"	v
+ids	classes/Back/Files/FilesModel.php	/^		 * 	$ids = [45, 20, 104];$/;"	v
+images	classes/Core/Misc/ResizeAll.php	/^			$images = array_slice(scandir($inPath), 2);$/;"	v
+imagick	classes/Core/Misc/ImgResize.php	/^				$imagick = $bg;$/;"	v
+imagick	classes/Core/Misc/ImgResize.php	/^			$imagick = new Imagick();$/;"	v
+implode	classes/Core/Db/Qb.php	/^		public function implode($separator, Array $data = []){$/;"	f
+in	classes/Back/-Catalog/Parsers/CeramicParser.php	/^			$in = array_values($CATS);$/;"	v
+in	classes/Back/-Catalog/Parsers/EmbroideryParser.php	/^			$in = array_values($CATS);$/;"	v
+in	classes/Back/-Catalog/Parsers/KnitwearParser.php	/^			$in = array_values($CATS);$/;"	v
+in	classes/Back/-Catalog/Parsers/TreeParser.php	/^			$in = array_values($CATS);$/;"	v
+in	classes/Core/Misc/NewSort.php	/^		public function in($in = null){$/;"	f
+inCart	classes/Components/Cart/Cart.php	/^		public static function inCart($id){$/;"	f
+inCart	classes/Front/Cart/CartModel.php	/^		public static function inCart($hash){$/;"	f
+inPath	classes/Core/Misc/ResizeAll.php	/^			$inPath = __DIR__.'\/..\/..\/..\/'.$inPath.'\/';$/;"	v
+incCount	classes/Components/Cart/Cart.php	/^		public static function incCount($id){$/;"	f
+incCount	classes/Front/Cart/CartModel.php	/^		public static function incCount($hash){$/;"	f
+info	classes/Core/Misc/ResizeAll.php	/^				$info = getimagesize($inPath.$picture);$/;"	v
+init	classes/Back/-Catalog/Catalog.php	/^		public function init($req, $resp, callable $next, \\Core\\Router $router) {$/;"	f
+init	classes/Back/Auth/Auth.php	/^		public function init(Array $req, $resp, callable $next, \\Core\\Router $router){$/;"	f
+init	classes/Back/Feedback/Feedback.php	/^		public function init($req, $res, $next) {$/;"	f
+init	classes/Back/Files/Files.php	/^		public function init(Array $req, $resp, callable $next) {$/;"	f
+init	classes/Back/FilesMin/FilesMin.php	/^		public function init(Array $req, $resp, callable $next) {$/;"	f
+init	classes/Back/FilesMin/OldFilesMin.php	/^		public function init(Array $req, $resp, callable $next) {$/;"	f
+init	classes/Back/Journal/Journal.php	/^		public function init(Array $req, $resp, callable $next, \\Core\\Router $router) {$/;"	f
+init	classes/Back/Layout/Layout.php	/^		public function init(Array $req, $resp, callable $next, $router){$/;"	f
+init	classes/Back/Layout/LayoutModel.php	/^		public static function init(\\Mysqli $_link){$/;"	f
+init	classes/Back/Orders/Orders.php	/^		public function init(Array $req, $resp, callable $next, \\Core\\Router $router) {$/;"	f
+init	classes/Back/Pages/Pages.php	/^		public function init(Array $req, $resp, callable $next, \\Core\\Router $router) {$/;"	f
+init	classes/Back/PagesMin/PagesMin.php	/^		public function init($req, $res, $next, $router){$/;"	f
+init	classes/Back/Settings/Settings.php	/^		public function init(Array $req, $resp, callable $next, \\Core\\Router $router) {$/;"	f
+init	classes/Back/Users/Users.php	/^		public function init(Array $req, $resp, callable $next, \\Core\\Router $router) {$/;"	f
+init	classes/Components/Cart/Cart.php	/^		public static function init($_db){$/;"	f
+init	classes/Components/Cart/CartPublic.php	/^		public function init($req, $resp, $next, $router){$/;"	f
+init	classes/Components/MainMenu/MainMenu.php	/^		public function init($req, $resp, $next, $router) {$/;"	f
+init	classes/Core/Config.php	/^		public static function init(Array $config){$/;"	f
+init	classes/Core/Misc/Menu/Menu.php	/^		public static function init($qb, $deep = null, $hidden = true) {$/;"	f
+init	classes/Core/Misc/NewPath/NewPath.php	/^		public static function init($ar = null) {$/;"	f
+init	classes/Core/Misc/NewSort.php	/^		public static function init($ar, $cidField = 'cid', $sortField = 'sort') {$/;"	f
+init	classes/Core/Misc/Notify.php	/^		public static function init(){$/;"	f
+init	classes/Core/Misc/Pager/Pager.php	/^		public static function init(){ return new self; }$/;"	f
+init	classes/Core/Module.php	/^		 * 	public function init(){}$/;"	f
+init	classes/Core/Module.php	/^		\/* public function init(); *\/$/;"	f
+init	classes/Core/Router.php	/^		public static function init($url = null){$/;"	f
+init	classes/Core/Router/Router.php	/^		public static function init($url = '') {$/;"	f
+init	classes/Core/Users.php	/^		public static function init(){$/;"	f
+init	classes/Front/Cart/Cart.php	/^		public function init($req, $resp, $next, $router) {$/;"	f
+init	classes/Front/Cart/CartModel.php	/^		public static function init(){$/;"	f
+init	classes/Front/Pages/Pages.php	/^		public function init($req){$/;"	f
+initDb	classes/Back/Files/Connection.php	/^		public function initDb(){$/;"	f
+initMeta	classes/Core/Db/ActiveRecord.php	/^		public function initMeta(){$/;"	f
+initModule	classes/Back/Layout/LayoutModel.php	/^		public static function initModule(Array &$data){$/;"	f
+initMysqlMeta	classes/Core/Db/ActiveRecord.php	/^		protected function initMysqlMeta(){$/;"	f
+initSqliteMeta	classes/Core/Db/ActiveRecord.php	/^		protected function initSqliteMeta(){$/;"	f
+inject	classes/Core/Misc/NewChpu.php	/^		public static function inject($ar, Array $aliases = []){$/;"	f
+insCss	classes/Core/Temp.php	/^		final public static function insCss($data = ''){$/;"	f
+insJs	classes/Core/Temp.php	/^		final public static function insJs($data = ''){$/;"	f
+insert	classes/Back/-Catalog/CatalogModel.php	/^				$insert = $this->link->prepare('INSERT INTO `'.$table.'` (`'.implode('`,`',array_keys($data)).'`) VALUES ('.preg_replace('\/\\,$\/','',str_repeat('?,',count($data))).')');$/;"	v
+insert	classes/Core/Db/Qb.php	/^		public function insert(Array $columns = []){$/;"	f
+insertBefore	classes/Core/Router.php	/^		private function insertBefore($before, self $router){$/;"	f
+int	classes/Core/Misc/Form.php	/^		protected function int($field, $params){$/;"	f
+int	classes/Core/Misc/Validator.php	/^		protected function int($field, $params = []){$/;"	f
+into	classes/Core/Db/Qb.php	/^		public function into($table = null){$/;"	f
+ip	classes/Back/Journal/JournalModel.php	/^			$ip = $ip ? $ip : $remoteAddr;$/;"	v
+ip	classes/Front/Feedback/Feedback.php	/^			$ip = isset($_SERVER['HTTP_X_FORWARDED_FOR'])$/;"	v
+isAjax	classes/Core/Router.php	/^		public function isAjax(callable $call) {$/;"	f
+isAllowedExt	classes/Back/Files/File.php	/^		public function isAllowedExt($field = 'ext', $params){$/;"	f
+isAllowedType	classes/Back/Files/File.php	/^		public function isAllowedType($field = 'type', $params){$/;"	f
+isArchive	classes/Back/Files/File.php	/^		public function isArchive(){$/;"	f
+isAuth	classes/Back/Auth/AuthModel.php	/^		public function isAuth(){$/;"	f
+isCurrentSession	classes/Back/Auth/AuthModel.php	/^		public function isCurrentSession(\\Core\\User $user){$/;"	f
+isDeleted	classes/Core/Db/ActiveRecord.php	/^		public function isDeleted(){ return $this->_deleted; }$/;"	f
+isDoc	classes/Back/Files/File.php	/^		public function isDoc(){$/;"	f
+isEntry	classes/Back/Auth/AuthModel.php	/^		public function isEntry(){$/;"	f
+isExit	classes/Back/Auth/AuthModel.php	/^		public function isExit(){$/;"	f
+isForgot	classes/Back/Auth/AuthModel.php	/^		public function isForgot(){$/;"	f
+isLocked	classes/Back/Auth/AuthModel.php	/^		public function isLocked(){$/;"	f
+isMimes	classes/Back/Files/FilesModel.php	/^		public function isMimes(Array $mimes){$/;"	f
+isNew	classes/Core/Db/ActiveRecord.php	/^		public function isNew(){ return $this->_new; }$/;"	f
+isNewRecord	classes/Core/Db/ActiveRecord.php	/^		public function isNewRecord(){ return $this->_new; }$/;"	f
+isPicture	classes/Back/Files/File.php	/^		public function isPicture(){$/;"	f
+isSecure	classes/Core/Misc/Form.php	/^		protected function isSecure($k = ''){$/;"	f
+isSecure	classes/Core/Misc/Validator.php	/^		protected function isSecure($k = ''){$/;"	f
+isTrue	classes/Core/Router.php	/^				$isTrue = $current->isTrue;$/;"	v
+isTrue	classes/Core/Router.php	/^				$isTrue = is_callable($isTrue) ? $isTrue($this->url, $curret) : $isTrue;$/;"	v
+isTrue	classes/Core/Router.php	/^			$this->isTrue = $data;$/;"	v
+isTrue	classes/Core/Router.php	/^		protected $isTrue = true;$/;"	v
+isTrue	classes/Core/Router.php	/^		public function isTrue($data){$/;"	f
+item	classes/Core/Misc/Pager/Pager.php	/^					'class'  => $item == $this->_active ? ' active' : '']$/;"	v
+items	classes/Core/Misc/Menu/Menu.php	/^						$items = $this->genMenu($object::find(['cid' => $object->id])->order('sort')->getAll(), is_null($deep) ? null : $deep - 1);$/;"	v
+items	classes/Core/Misc/Menu/Menu.php	/^			$items = '';$/;"	v
+items	classes/Core/Misc/NewPath/NewPath.php	/^			$items = '';$/;"	v
+items	classes/Core/Misc/Notify.php	/^		public static function pushArray(Array $items = []){$/;"	v
+items	classes/Core/Misc/Pager/Pager.php	/^			$items = '';$/;"	v
+items	classes/Core/Misc/Pager/Pager.php	/^		public function pagesQb(Qb $qb, $items = 20, $active = 1){$/;"	v
+journal	classes/Back/Auth/Auth.php	/^			$this->journal = new \\Back\\Journal\\JournalModel($_link);$/;"	v
+js	classes/Back/Feedback/Feedback.php	/^			$this->js = ['js\/feedback.js'];$/;"	v
+js	classes/Back/Files/Files.php	/^			$this->js = [$/;"	v
+js	classes/Components/Cart/CartPublic.php	/^			$this->js = ['\/js\/cart.js'];$/;"	v
+js	classes/Front/Cart/Cart.php	/^			$this->js = ['\/js\/cart.js'];$/;"	v
+js	classes/Front/Search/Search.php	/^			$this->js = [$/;"	v
+json	classes/Core/Response.php	/^		public function json($data = []){$/;"	f
+jsonp	classes/Core/Response.php	/^		public function jsonp($data = [], $callback = ''){$/;"	f
+k	classes/Back/FilesMin/OldFilesMin.php	/^			\/* 		foreach ($_FILES['file']['name'] as $k => &$file) { *\/$/;"	v
+k	classes/Core/Db/ActiveRecord.php	/^			foreach($data as $k => $v){$/;"	v
+k	classes/Core/Misc/Form.php	/^			 foreach($data as $k => $v)$/;"	v
+k	classes/Core/Misc/Validator.php	/^			 foreach($data as $k => $v) $this->$k = $v;$/;"	v
+key	classes/Back/Files/Files.php	/^				foreach ($_FILES['files']['name'] as $key => $name) {$/;"	v
+key	classes/Back/FilesMin/FilesMin.php	/^				foreach ($_FILES['files']['name'] as $key => $name) {$/;"	v
+key	classes/Back/Layout/LayoutModel.php	/^			$key = key(self::$modules);$/;"	v
+key	classes/Back/Layout/LayoutModel.php	/^			$key = mb_strtolower($name, 'UTF-8');$/;"	v
+key	classes/Back/Layout/LayoutModel.php	/^			foreach (self::$modules as $key => $value) {$/;"	v
+key	classes/Back/Settings/Settings.php	/^			foreach ($this->subModules as $key => &$moduleName) {$/;"	v
+key	classes/Back/Users/UsersModel.php	/^				foreach (\\Back\\Layout\\LayoutModel::getModules() as $key => $value) {$/;"	v
+key	classes/Components/Cart/Cart.php	/^			foreach ($_SESSION['cart'] as $key => $value) {$/;"	v
+key	classes/Core/Db/ActiveRecord.php	/^			foreach ($this->getMeta() as $key => $value)$/;"	v
+key	classes/Core/Db/Qb.php	/^				foreach($condition as $key => $value){$/;"	v
+key	classes/Core/Db/Qb.php	/^			foreach(get_class_vars(__CLASS__) as $key => $value)$/;"	v
+key	classes/Core/Misc/Form.php	/^			foreach ($this->_scenarios[$this->_scenario] as $key => $value) {$/;"	v
+key	classes/Core/Misc/MySQLDump.php	/^				foreach ($row as $key => $value) {$/;"	v
+key	classes/Core/Misc/ResizeAll.php	/^			foreach ($images as $key => $picture) {$/;"	v
+key	classes/Core/Misc/SMail.php	/^				foreach ($matches[1] as $key => $value) {$/;"	v
+key	classes/Core/Misc/SMail.php	/^			foreach ($this->to as $key => $to) {$/;"	v
+key	classes/Core/Misc/Validator.php	/^			foreach ($this->_scenarios[$this->_scenario] as $key => $value) {$/;"	v
+key	classes/Core/Router.php	/^			$key = array_search($before, $queue);$/;"	v
+key	classes/Core/Router.php	/^			$key = array_search($this, $this->parent->queue);$/;"	v
+key	classes/Core/Router.php	/^			foreach($replaces as $key => $value){$/;"	v
+key	classes/Core/Router/Pattern.php	/^			foreach($replaces as $key => $value){$/;"	v
+key	classes/Core/User.php	/^			foreach($prop as $key=>$val) $this->$key = ($key=='login') ? $this->clear($val) : $val;$/;"	v
+key	classes/Front/Cart/CartModel.php	/^			foreach ($_SESSION['cart'] as $key => $value) {$/;"	v
+keys	classes/Core/Router.php	/^			$keys = array_keys($queue);$/;"	v
+knitting	classes/Back/-Catalog/Parsers/KnitwearParser.php	/^				$knitting = trim($aSheet->getCellByColumnAndRow(self::KNITTING_COLUMN, $rowIndex)->getValue()); $/;"	v
+lastRow	classes/Back/-Catalog/Parsers/CeramicParser.php	/^			$lastRow = $aSheet->getHighestRow();$/;"	v
+lastRow	classes/Back/-Catalog/Parsers/EmbroideryParser.php	/^			$lastRow = $aSheet->getHighestRow();$/;"	v
+lastRow	classes/Back/-Catalog/Parsers/KnitwearParser.php	/^			$lastRow = $aSheet->getHighestRow();$/;"	v
+lastRow	classes/Back/-Catalog/Parsers/TreeParser.php	/^			$lastRow = $aSheet->getHighestRow();$/;"	v
+lastRowData	classes/Back/-Catalog/Parsers/CeramicParser.php	/^			$lastRowData = [$/;"	v
+lastRowData	classes/Back/-Catalog/Parsers/KnitwearParser.php	/^			$lastRowData = [$/;"	v
+lastRowData	classes/Back/-Catalog/Parsers/TreeParser.php	/^			$lastRowData = [$/;"	v
+leftItems	classes/Back/Pages/Pages.php	/^			$this->leftItems = PagesModel::find(['cid' => $this->parent])$/;"	v
+leftItems	classes/Back/Pages/Pages.php	/^		protected $leftItems = [];$/;"	v
+len	classes/Core/Misc/Form.php	/^			$len = mb_strlen($this->$field, 'UTF-8');$/;"	v
+len	classes/Core/Misc/MySQLDump.php	/^				$len = strlen($s) - 1;$/;"	v
+len	classes/Core/Misc/Validator.php	/^			$len = mb_strlen($this->$field, 'UTF-8');$/;"	v
+length	classes/Core/Misc/Form.php	/^		protected function length($field, $params){$/;"	f
+length	classes/Core/Misc/Validator.php	/^		protected function length($field, $params = []){$/;"	f
+limit	classes/Core/Db/Qb.php	/^			!is_array($limit) && $limit = [$limit];$/;"	v
+limit	classes/Core/Db/Qb.php	/^		public function limit($limit){$/;"	f
+limit	classes/Core/DbTrait.php	/^			$limit = count($limit)>2 ? array_slice($limit, 0, 2) : $limit;$/;"	v
+limit	classes/Core/DbTrait.php	/^			$limit = implode(',',$limit);$/;"	v
+limit	classes/Core/DbTrait.php	/^			$this->limit = preg_match('\/^\\d+(\\,\\d+)?$\/',$limit) ? 'LIMIT '.$limit : '';$/;"	v
+limit	classes/Core/DbTrait.php	/^		protected $limit = '';$/;"	v
+limit	classes/Core/Misc/Form.php	/^		protected function limit($field, $params){$/;"	f
+limit	classes/Core/Misc/Validator.php	/^		protected function limit($field, $params = []){$/;"	f
+link	classes/Back/-Catalog/Catalog.php	/^			$this->link = $_link;$/;"	v
+link	classes/Back/-Catalog/Catalog.php	/^		private $link;$/;"	v
+link	classes/Back/-Catalog/CatalogModel.php	/^			$this->link = $_link;$/;"	v
+link	classes/Back/-Catalog/CatalogModel.php	/^		protected $link; \/**< Mysqli объект.*\/$/;"	v
+link	classes/Back/Auth/Auth.php	/^			$this->link = $_link;$/;"	v
+link	classes/Back/Auth/Auth.php	/^		protected $link;$/;"	v
+link	classes/Back/Auth/AuthModel.php	/^			$this->link=$_link;$/;"	v
+link	classes/Back/Auth/AuthModel.php	/^		private $link;$/;"	v
+link	classes/Back/Files/Files.php	/^			$this->link = $_link;$/;"	v
+link	classes/Back/Files/Files.php	/^		private $link;$/;"	v
+link	classes/Back/FilesMin/OldFilesMin.php	/^			$this->link = $_link;$/;"	v
+link	classes/Back/FilesMin/OldFilesMin.php	/^		private $link;$/;"	v
+link	classes/Back/Journal/Journal.php	/^			$this->link = $_link;$/;"	v
+link	classes/Back/Journal/Journal.php	/^		private $link;$/;"	v
+link	classes/Back/Journal/JournalModel.php	/^		protected $link; \/**< Объект Mysqli*\/$/;"	v
+link	classes/Back/Journal/JournalModel.php	/^		public function __construct(\\Mysqli $_link) { $this->link=$_link; }$/;"	v
+link	classes/Back/Layout/Layout.php	/^			$this->link = $_link;$/;"	v
+link	classes/Back/Layout/Layout.php	/^		private $link;$/;"	v
+link	classes/Back/Layout/LayoutModel.php	/^		private static $link;$/;"	v
+link	classes/Back/Settings/Settings.php	/^			$this->link = $_link;$/;"	v
+link	classes/Back/Settings/Settings.php	/^		private $link;$/;"	v
+link	classes/Back/Users/Users.php	/^			$this->link = $_link;$/;"	v
+link	classes/Back/Users/Users.php	/^		private $link;$/;"	v
+link	classes/Core/Misc/Chpu.php	/^			$this->link = $_link;$/;"	v
+link	classes/Core/Misc/Chpu.php	/^		protected $link; \/**<Mysqli объект.*\/$/;"	v
+link	classes/Core/Misc/Path.php	/^			$this->link = $_link;$/;"	v
+link	classes/Core/Misc/Path.php	/^		protected $link; \/**< Объект Mysqli.*\/$/;"	v
+loadClass	classes/Core/Psr4AutoloaderClass.php	/^	public function loadClass($class)$/;"	f
+loadMappedFile	classes/Core/Psr4AutoloaderClass.php	/^	protected function loadMappedFile($prefix, $relative_class)$/;"	f
+loader	classes/Core/Psr4AutoloaderClass.php	/^ *	  $loader = new \\Example\\Psr4AutoloaderClass;$/;"	v
+location	classes/Core/Response.php	/^		public function location($location = '\/'){$/;"	f
+lockCheck	classes/Core/Misc/CodeValidatorManager.php	/^		public static function lockCheck(){$/;"	f
+login	classes/Back/Auth/Auth.php	/^				$login = &$_POST['login'];$/;"	v
+login	classes/Back/Auth/Auth.php	/^				$login = isset($user['login']) ? $user['login'] : '';$/;"	v
+login	classes/Back/Auth/Auth.php	/^			$login = &$_POST['login'];$/;"	v
+login	classes/Back/Auth/Auth.php	/^		public function login(){$/;"	f
+login	classes/Back/Users/Forms/UserForm.php	/^		public $login = '';$/;"	v
+login	classes/Core/Misc/SMail.php	/^		var $login='';$/;"	v
+login	classes/Core/User.php	/^		public $login='';$/;"	v
+mail	classes/Core/Misc/Mail.php	/^			$mail = new \\Core\\Misc\\SMail($to, $subject, $message, $struct);$/;"	v
+makeRules	classes/Core/Misc/Form.php	/^		public function makeRules(Array $rules = []){$/;"	f
+makeRules	classes/Core/Misc/Validator.php	/^		public function makeRules(Array $rules = []){$/;"	f
+mapped_file	classes/Core/Psr4AutoloaderClass.php	/^			$mapped_file = $this->loadMappedFile($prefix, $relative_class);$/;"	v
+match	classes/Core/Misc/Form.php	/^		protected function match($field, $params){$/;"	f
+match	classes/Core/Misc/Validator.php	/^		protected function match($field, $params = []){$/;"	f
+match	classes/Core/Router/Pattern.php	/^		public function match($path = '') {$/;"	f
+max	classes/Back/FilesMin/OldFilesMin.php	/^						$max = $this->model->getPicture($item, '1000x1000');$/;"	v
+memcach	classes/Back/Auth/Auth.php	/^			$this->memcach = new \\Memcached();$/;"	v
+memcach	classes/Back/Auth/AuthModel.php	/^			$this->memcach = new \\Memcached();$/;"	v
+memcach	classes/Back/Auth/AuthModel.php	/^		private $memcach;$/;"	v
+memcached	classes/Core/Misc/CodeValidatorManager.php	/^			$memcached = Config::get('memcached');$/;"	v
+menu	classes/Back/Layout/Layout.php	/^		public $menu = '';$/;"	v
+menu	classes/Components/MainMenu/MainMenu.php	/^			$menu = Menu::init($qb, 1, true);$/;"	v
+message	classes/Back/Journal/JournalModel.php	/^		public function add($status = '', $message = '', $title = 'Undef', $ip = '') {$/;"	v
+message	classes/Core/Misc/Form.php	/^		protected function genError($field, $message = '', $type = 'error'){$/;"	v
+message	classes/Core/Misc/Mail.php	/^		public static function send ($to='', $message='',$subject='') {$/;"	v
+message	classes/Core/Misc/Sms.php	/^		public static function send($phone='', $message='', $noFlash = false){$/;"	v
+message	classes/Core/Misc/Validator.php	/^			$message = preg_replace('\/\\$\\{field\\}\/', $field, $message);$/;"	v
+message	classes/Core/Misc/Validator.php	/^		protected function genError($field, $message = '', $type = 'error'){$/;"	v
+message	classes/Front/Feedback/Feedback.php	/^			$message = $ar->message;$/;"	v
+message	classes/Front/Feedback/Feedback.php	/^			$message = 'Новый вопрос: '.$message."\\n".'От пользователя: '.$ar->name."\\n";$/;"	v
+message	classes/Front/Feedback/Feedback.php	/^			$message = 'Сообщение: '.$ar->message."\\n";$/;"	v
+meta	classes/Back/Layout/LayoutModel.php	/^				$meta = json_decode(file_get_contents($dir.'\/meta.json'), true);$/;"	v
+meta	classes/Back/Layout/LayoutModel.php	/^				$meta = self::getMeta($name);$/;"	v
+meta	classes/Back/Layout/LayoutModel.php	/^			$meta = [];$/;"	v
+meta	classes/Back/Layout/LayoutModel.php	/^			$meta = array_merge($meta, $props);$/;"	v
+meta	classes/Back/Layout/LayoutModel.php	/^			$meta = array_merge(self::$defaults, $meta);$/;"	v
+meta	classes/Core/Db/ActiveRecord.php	/^			$meta = $query->setDb(static::getDb())->genAll();$/;"	v
+meta	classes/Core/Db/ActiveRecord.php	/^			$meta = &$this->getMeta();$/;"	v
+methodName	classes/Core/Db/ActiveRecord.php	/^			$methodName = 'get'.$methodName;$/;"	v
+methodName	classes/Core/Db/ActiveRecord.php	/^			$methodName = mb_convert_case($field, MB_CASE_TITLE, 'UTF-8');$/;"	v
+methodName	classes/Core/Db/ActiveRecord.php	/^			$methodName = preg_replace('\/\\W\/u', '', $methodName);$/;"	v
+mime	classes/Back/Files/FilesModel.php	/^		protected $mime = [$/;"	v
+min	classes/Back/FilesMin/OldFilesMin.php	/^						$min = $this->model->getPicture($item, '50x50');$/;"	v
+miniature	classes/Back/Files/FilesModel.php	/^		 * 	$miniature = $files->getPicture(['id' => 'qwerty', 'ext' => 'jpg'], '320x240');$/;"	v
+mode	classes/Core/Misc/MySQLDump.php	/^		$mode = isset($this->tables[$table]) ? $this->tables[$table] : $this->tables['*'];$/;"	v
+model	classes/Back/-Catalog/Catalog.php	/^			$this->model = new CatalogModel($_link);$/;"	v
+model	classes/Back/-Catalog/Catalog.php	/^		protected $model;$/;"	v
+model	classes/Back/Auth/Auth.php	/^			$this->model = new AuthModel($_link);$/;"	v
+model	classes/Back/Auth/Auth.php	/^		protected $model;$/;"	v
+model	classes/Back/FilesMin/OldFilesMin.php	/^			$this->model = new \\Back\\Files\\FilesModel('files.db');$/;"	v
+model	classes/Back/FilesMin/OldFilesMin.php	/^		private $model;$/;"	v
+model	classes/Back/Journal/Journal.php	/^			$this->model = new JournalModel($_link);$/;"	v
+model	classes/Back/Journal/Journal.php	/^		protected $model;$/;"	v
+model	classes/Back/Pages/Pages.php	/^		protected $model;$/;"	v
+model	classes/Back/Users/Users.php	/^			$this->model = new UsersModel($_link);$/;"	v
+model	classes/Back/Users/Users.php	/^		protected $model;$/;"	v
+module	classes/Back/Layout/Layout.php	/^					$module = LayoutModel::initModule($active);$/;"	v
+module	classes/Back/Layout/Layout.php	/^				$module = LayoutModel::initModule($active);$/;"	v
+module	classes/Back/Layout/LayoutModel.php	/^				$module = new $module(self::$link, $props);$/;"	v
+moduleName	classes/Back/Settings/Settings.php	/^				$moduleName = strtolower($moduleName);$/;"	v
+moduleName	classes/Back/Settings/Settings.php	/^			$moduleName = \\Back\\Layout\\LayoutModel::getModuleName($this);$/;"	v
+modules	classes/Back/Layout/Layout.php	/^		public $modules = '';$/;"	v
+modules	classes/Back/Layout/LayoutModel.php	/^		private static $modules = [];$/;"	v
+modules	classes/Back/Users/Forms/UserForm.php	/^		public $modules = [];$/;"	v
+modules	classes/Back/Users/UsersModel.php	/^			$modules = [];$/;"	v
+modules	classes/Core/User.php	/^		public $modules=[];$/;"	v
+mount	classes/Core/Router.php	/^		public function mount($route, self $router){$/;"	f
+mount	classes/Core/Router/Router.php	/^		public function mount($pattern = '\/', Router $router, Array $options = []) {$/;"	f
+move	classes/Core/Misc/NewSort.php	/^		public function move($pos) {$/;"	f
+move	classes/Core/Misc/Sort.php	/^		public function move($id, $pos){$/;"	f
+msg	classes/Core/Misc/SMail.php	/^			$msg='';$/;"	v
+msg	classes/Core/Misc/SMail.php	/^			$msg=@iconv("UTF-8", "KOI8-R\/\/TRANSLIT",$this->msg);$/;"	v
+msg	classes/Core/Misc/SMail.php	/^			$this->msg=$msg;$/;"	v
+msg	classes/Core/Misc/SMail.php	/^		var $msg='';$/;"	v
+multiple	classes/Back/FilesMin/OldFilesMin.php	/^			\/* 	$this->multiple = $settings['filesMultiple'] === 'true'; *\/$/;"	v
+multiple	classes/Back/FilesMin/OldFilesMin.php	/^		public $multiple = false;$/;"	v
+multiple	classes/Back/FilesMin/Options.php	/^		public $multiple = false;$/;"	v
+name	classes/Back/Layout/Layout.php	/^					$name = strtolower(LayoutModel::getCurrent()['name']);$/;"	v
+name	classes/Back/Layout/Layout.php	/^				foreach(LayoutModel::getModules() as $name => &$data) {$/;"	v
+name	classes/Back/Layout/LayoutModel.php	/^			$name = mb_strtolower($name, 'UTF-8');$/;"	v
+name	classes/Back/Layout/LayoutModel.php	/^			foreach (self::$modules as $name => $meta) {$/;"	v
+name	classes/Back/Layout/LayoutModel.php	/^			foreach(\\Core\\Users::get()->modules as $name => &$props){ self::getMeta($name, $props);	}$/;"	v
+name	classes/Core/Psr4AutoloaderClass.php	/^			\/\/ in the relative class name, append with .php$/;"	c
+name	classes/Core/Psr4AutoloaderClass.php	/^			\/\/ the rest is the relative class name$/;"	c
+name	classes/Core/Psr4AutoloaderClass.php	/^		\/\/ class name to find a mapped file name$/;"	c
+name	classes/Core/Psr4AutoloaderClass.php	/^	 * @param string $class The fully-qualified class name.$/;"	c
+name	classes/Core/Psr4AutoloaderClass.php	/^	 * @param string $relative_class The relative class name.$/;"	c
+nameSubModule	classes/Back/Settings/Settings.php	/^					$this->nameSubModule = $req['module'] ?: current($this->subModules);$/;"	v
+nameSubModule	classes/Back/Settings/Settings.php	/^		protected $nameSubModule = '';$/;"	v
+named	classes/Core/Router.php	/^		protected static $named = [];$/;"	v
+native	classes/Core/Misc/Form.php	/^		protected function native($field, $params){$/;"	f
+native	classes/Core/Misc/Validator.php	/^		protected function native($field, $params = []){$/;"	f
+newHeight	classes/Core/Misc/ImgResize.php	/^				$newHeight = $cropHeight \/ 2;$/;"	v
+newPager	classes/Back/Pages/Pages.php	/^			$newPager = Pager::init()->pagesQb($qb, 10, $this->pageNumber)$/;"	v
+newPath	classes/Back/Pages/Pages.php	/^			$newPath = NewPath::init($ar);$/;"	v
+newPath	classes/Back/Pages/Pages.php	/^			$this->newPath = $newPath->getHtml();$/;"	v
+newRecord	classes/Core/Db/ActiveRecord.php	/^		public function newRecord($status = true){$/;"	f
+newWidth	classes/Core/Misc/ImgResize.php	/^				$newWidth = $cropWidth \/ 2;$/;"	v
+no_del	classes/Back/Files/File.php	/^		public $no_del = null;$/;"	v
+normalise	classes/Core/Misc/NewSort.php	/^		public function normalise() {$/;"	f
+normalise	classes/Core/Misc/Sort.php	/^		public function normalise($cid = null){$/;"	f
+normalize	classes/Core/Router/Pattern.php	/^		protected function normalize(&$pattern) {$/;"	f
+normalizeUrl	classes/Core/Router.php	/^		public static function normalizeUrl($url = ''){$/;"	f
+normalizeUrl	classes/Core/Router/Router.php	/^		public static function normalizeUrl($url = '') {$/;"	f
+notify	classes/Components/Cart/CartPublic.php	/^				$this->notify = Misc\\Notify::shiftAll();$/;"	v
+notify	classes/Core/Temp.php	/^		public static $notify = []; \/**< Массив уведомлений.*\/$/;"	v
+notify	classes/Front/Cart/Cart.php	/^				$this->notify = Notify::shiftAll();$/;"	v
+novelty	classes/Back/-Catalog/Models/CatalogProducts.php	/^		public $novelty = false;$/;"	v
+numeric	classes/Core/Misc/Form.php	/^		protected function numeric($field, $params){$/;"	f
+numeric	classes/Core/Misc/MySQLDump.php	/^			$numeric = array();$/;"	v
+numeric	classes/Core/Misc/Validator.php	/^		protected function numeric($field, $params = []){$/;"	f
+obj	classes/Core/Misc/NewSort.php	/^			$obj = new self;$/;"	v
+objPHPExcel	classes/Back/-Catalog/Parsers/CeramicParser.php	/^			$objPHPExcel = \\PHPExcel_IOFactory::load($file);$/;"	v
+objPHPExcel	classes/Back/-Catalog/Parsers/EmbroideryParser.php	/^			$objPHPExcel = \\PHPExcel_IOFactory::load($file);$/;"	v
+objPHPExcel	classes/Back/-Catalog/Parsers/KnitwearParser.php	/^			$objPHPExcel = \\PHPExcel_IOFactory::load($file);$/;"	v
+objPHPExcel	classes/Back/-Catalog/Parsers/TreeParser.php	/^			$objPHPExcel = \\PHPExcel_IOFactory::load($file);$/;"	v
+object	classes/Core/Misc/Menu/Menu.php	/^			$object          = new self;$/;"	v
+object	classes/Core/Misc/NewPath/NewPath.php	/^			$object = new self;$/;"	v
+objects	classes/Core/Config.php	/^		protected static $objects = [];$/;"	v
+oldSort	classes/Core/Misc/NewSort.php	/^			$oldSort = $ar->$field;$/;"	v
+old_get	classes/Back/Auth/AuthModel.php	/^		public function old_get(){$/;"	f
+onchange	classes/Back/FilesMin/Options.php	/^		public $onchange = '';$/;"	v
+optional	classes/Back/FilesMin/Options.php	/^		public $optional = false;$/;"	v
+options	classes/Back/FilesMin/FilesMin.php	/^				$this->options = new Options();$/;"	v
+options	classes/Back/FilesMin/FilesMin.php	/^		public $options;$/;"	v
+options	classes/Core/Router/Pattern.php	/^		public function __construct($pattern = '\/', Array $options = []) {$/;"	v
+options	classes/Core/Router/Pattern.php	/^		public function setOptions(Array $options = []) {$/;"	v
+options	classes/Core/Router/Router.php	/^		public function mount($pattern = '\/', Router $router, Array $options = []) {$/;"	v
+options	classes/Core/Router/Router.php	/^		public function route($pattern = '\/', Array $options = []) {$/;"	v
+orWhere	classes/Core/Db/Qb.php	/^		public function orWhere($condition = null, Array $params = []){$/;"	f
+order	classes/Core/Db/Qb.php	/^		public function order($columns){$/;"	f
+orderBy	classes/Core/DbTrait.php	/^			$this->orderBy=$tmp ? 'ORDER BY '.preg_replace('\/\\,\\s?$\/','',$tmp) : '';$/;"	v
+orderBy	classes/Core/DbTrait.php	/^		protected $orderBy = '';$/;"	v
+orders	classes/Back/Orders/Orders.php	/^			$this->orders = Qb::table(OrdersModel::getTable())$/;"	v
+orders	classes/Back/Orders/Orders.php	/^		protected $orders;$/;"	v
+out	classes/Core/Misc/Pager/Pager.php	/^					$out = array_slice($tmp, $this->_active - 2, 3);$/;"	v
+out	classes/Core/Misc/Pager/Pager.php	/^					$out = array_slice($tmp, $this->_pages - 4, 4);$/;"	v
+out	classes/Core/Misc/Pager/Pager.php	/^				$this->_active <= 4 && $out = array_slice($tmp, 0, 4);$/;"	v
+out	classes/Core/Misc/Pager/Pager.php	/^			$out = [];$/;"	v
+out	classes/Core/Misc/Pager/Pager.php	/^			else $out = $tmp;$/;"	v
+outPath	classes/Core/Misc/ResizeAll.php	/^			$outPath = __DIR__.'\/..\/..\/..\/'.$outPath.'\/';$/;"	v
+outPath	classes/Core/Misc/ResizeAll.php	/^		public static function resize ($inPath = 'images', $outPath = 'images-min') {$/;"	v
+page	classes/Back/-Catalog/Catalog.php	/^				$this->page = &$_GET['page'];$/;"	v
+page	classes/Back/-Catalog/Catalog.php	/^		protected $page = 1;$/;"	v
+page	classes/Back/Files/Files.php	/^				$this->page = $req['page'] ?: 1;$/;"	v
+page	classes/Back/Files/Files.php	/^		protected $page = 1;$/;"	v
+page	classes/Back/Pages/Pages.php	/^				$this->page = $req['id'] ?: null ;$/;"	v
+page	classes/Back/Pages/Pages.php	/^		protected $page = null;$/;"	v
+pageNumber	classes/Back/Pages/Pages.php	/^				$this->pageNumber = (int)$req['page'];$/;"	v
+pageNumber	classes/Back/Pages/Pages.php	/^		protected $pageNumber = 1;$/;"	v
+page_id	classes/Components/MainMenu/MainMenu.php	/^			$this->page_id = $page_id;$/;"	v
+page_id	classes/Components/MainMenu/MainMenu.php	/^		protected $page_id;$/;"	v
+pager	classes/Back/-Catalog/Catalog.php	/^			$this->pager = Pager::init()$/;"	v
+pager	classes/Back/-Catalog/Catalog.php	/^		protected $pager = '';$/;"	v
+pager	classes/Back/Files/Files.php	/^			$this->pager = Pager::init()$/;"	v
+pager	classes/Back/Files/Files.php	/^			\/* $this->pager = Pager::init() *\/$/;"	v
+pager	classes/Back/Pages/Pages.php	/^			$this->pager = $newPager->get($pagerTemplate);$/;"	v
+pager	classes/Back/Pages/Pages.php	/^		protected $pager;$/;"	v
+pager	classes/Core/Misc/Pager/Pager.php	/^			$pager = Pager::init()$/;"	v
+pager	classes/Core/Misc/Pager/Pager.php	/^		 * 	$pager = Pager::init()$/;"	v
+pagerTemplate	classes/Back/Pages/Pages.php	/^			$pagerTemplate = [$/;"	v
+pages	classes/Back/Pages/Pages.php	/^			$this->pages = $qb->genAll();$/;"	v
+pages	classes/Back/Pages/Pages.php	/^		protected $pages = [];$/;"	v
+pages	classes/Core/Misc/Pager/Pager.php	/^		public function pages($pages){$/;"	f
+pagesQb	classes/Core/Misc/Pager/Pager.php	/^		public function pagesQb(Qb $qb, $items = 20, $active = 1){$/;"	f
+params	classes/Core/Db/ActiveRecord.php	/^		public function exist($condition = null, Array $params = []){$/;"	v
+params	classes/Core/Db/ActiveRecord.php	/^		public static function find($condition = null, Array $params = []){$/;"	v
+params	classes/Core/Db/Connection.php	/^			$params = array_merge($this->_schema, $params);$/;"	v
+params	classes/Core/Db/Qb.php	/^				$params = [];$/;"	v
+params	classes/Core/Db/Qb.php	/^		public function andWhere($condition = null, Array $params = []){$/;"	v
+params	classes/Core/Db/Qb.php	/^		public function orWhere($condition = null, Array $params = []){$/;"	v
+params	classes/Core/Db/Qb.php	/^		public function params(){ return $this->_params; }$/;"	f
+params	classes/Core/Db/Qb.php	/^		public function update($columns, Array $params = []){$/;"	v
+params	classes/Core/Db/Qb.php	/^		public function where($condition = null, Array $params = []){$/;"	v
+params	classes/Core/Db/Qb.php	/^		public static function query($sql = null, Array $params = []){$/;"	v
+params	classes/Core/Misc/Form.php	/^			$params = array_merge(['exp' => '\/\/'], $params);$/;"	v
+params	classes/Core/Misc/Form.php	/^			$params = array_merge(['min' => 0, 'max' => $len], $params);$/;"	v
+params	classes/Core/Misc/Form.php	/^			$params = array_merge(['min' => 0, 'max' => $this->$field], $params);$/;"	v
+params	classes/Core/Misc/Form.php	/^			$params = array_merge(['value' => ''], $params);$/;"	v
+params	classes/Core/Misc/Validator.php	/^			$params = array_merge(['exp' => '\/\/'], $params);$/;"	v
+params	classes/Core/Misc/Validator.php	/^			$params = array_merge(['from' => 'd.m.Y', 'to' => 'Y-m-d H:i:s'], $params);$/;"	v
+params	classes/Core/Misc/Validator.php	/^			$params = array_merge(['min' => 0, 'max' => $len], $params);$/;"	v
+params	classes/Core/Misc/Validator.php	/^			$params = array_merge(['min' => 0, 'max' => $this->$field], $params);$/;"	v
+params	classes/Core/Misc/Validator.php	/^			$params = array_merge(['value' => ''], $params);$/;"	v
+params	classes/Core/Misc/Validator.php	/^		protected function boolean($field, $params = []){$/;"	v
+params	classes/Core/Misc/Validator.php	/^		protected function compare($field, $params = []){$/;"	v
+params	classes/Core/Misc/Validator.php	/^		protected function count($field, $params = []){$/;"	v
+params	classes/Core/Misc/Validator.php	/^		protected function date($field, $params = []){$/;"	v
+params	classes/Core/Misc/Validator.php	/^		protected function email($field, $params = []){$/;"	v
+params	classes/Core/Misc/Validator.php	/^		protected function int($field, $params = []){$/;"	v
+params	classes/Core/Misc/Validator.php	/^		protected function length($field, $params = []){$/;"	v
+params	classes/Core/Misc/Validator.php	/^		protected function limit($field, $params = []){$/;"	v
+params	classes/Core/Misc/Validator.php	/^		protected function match($field, $params = []){$/;"	v
+params	classes/Core/Misc/Validator.php	/^		protected function native($field, $params = []){$/;"	v
+params	classes/Core/Misc/Validator.php	/^		protected function numeric($field, $params = []){$/;"	v
+params	classes/Core/Misc/Validator.php	/^		protected function phone($field, $params = []){$/;"	v
+params	classes/Core/Misc/Validator.php	/^		protected function required($field, $params = []){$/;"	v
+params	classes/Core/Misc/Validator.php	/^		protected function setValue($field, $params = []){$/;"	v
+params	classes/Core/Misc/Validator.php	/^		protected function stripTags($field, $params = []){$/;"	v
+params	classes/Core/Misc/Validator.php	/^		protected function striplace($field, $params = []){$/;"	v
+parent	classes/Back/-Catalog/Catalog.php	/^					$this->parent = $ar->cid;$/;"	v
+parent	classes/Back/-Catalog/Catalog.php	/^		protected $parent = null;$/;"	v
+parent	classes/Back/Files/Files.php	/^		protected $parent;$/;"	v
+parent	classes/Back/Pages/Pages.php	/^				$this->parent = PagesModel::find(['id' => $this->page])$/;"	v
+parent	classes/Back/Pages/Pages.php	/^		protected $parent = null;$/;"	v
+parent	classes/Core/Misc/NewPath/NewPath.php	/^				$parent = $ar::find(['id' => $ar->cid])->get();$/;"	v
+parent	classes/Core/Router.php	/^		protected $parent;$/;"	v
+parent	classes/Core/Router.php	/^		public function parent(){$/;"	f
+parse	classes/Back/-Catalog/Parsers/CeramicParser.php	/^		public static function parse($file = null){$/;"	f
+parse	classes/Back/-Catalog/Parsers/EmbroideryParser.php	/^		public static function parse($file){$/;"	f
+parse	classes/Back/-Catalog/Parsers/KnitwearParser.php	/^		public static function parse($file){$/;"	f
+parse	classes/Back/-Catalog/Parsers/TreeParser.php	/^		public static function parse($file) {$/;"	f
+pass	classes/Core/Misc/Form.php	/^		protected function pass(){ return true; }$/;"	f
+pass	classes/Core/Misc/SMail.php	/^		var $pass='';$/;"	v
+pass	classes/Core/Misc/Validator.php	/^		protected function pass(){ return true; }$/;"	f
+pass_1	classes/Back/Users/Forms/UserForm.php	/^		public $pass_1 = '';$/;"	v
+pass_2	classes/Back/Users/Forms/UserForm.php	/^		public $pass_2 = '';$/;"	v
+path	classes/Back/-Catalog/Catalog.php	/^				$this->path = NewPath::init($this->catalog)$/;"	v
+path	classes/Back/-Catalog/Catalog.php	/^		\/* 	$this->path = (new Misc\\Path($this->link, $this->model->catsTable, $this->cat))->get(); *\/$/;"	v
+path	classes/Back/-Catalog/Catalog.php	/^		protected $path = '';$/;"	v
+path	classes/Back/Files/Files.php	/^				$this->path = NewPath::init($this->folder)$/;"	v
+path	classes/Back/Files/Files.php	/^		protected $path;$/;"	v
+path	classes/Back/FilesMin/FilesMin.php	/^				$this->path = NewPath::init($this->folder)$/;"	v
+path	classes/Back/FilesMin/FilesMin.php	/^		public $path = '';$/;"	v
+path	classes/Back/FilesMin/OldFilesMin.php	/^		public $path = '';$/;"	v
+path	classes/Back/Pages/Pages.php	/^		protected $path;$/;"	v
+path	classes/Core/Misc/NewPath/NewPath.php	/^		 * $path = NewPath::init();$/;"	v
+path	classes/Core/Router/Router.php	/^				$path = $this->_parent->getAbsolutePath($replaces, $pretty).$path;$/;"	v
+path	classes/Core/Router/Router.php	/^				$path = $this->_parent->getAbsolutePath($replaces, $pretty);$/;"	v
+path	classes/Core/Router/Router.php	/^				$path = $this->_pattern->toPath($replaces, $pretty);$/;"	v
+path	classes/Core/Router/Router.php	/^			$path = '';$/;"	v
+pathTemplats	classes/Back/Pages/Pages.php	/^			$pathTemplats = [$/;"	v
+pattern	classes/Core/Router/Pattern.php	/^				$pattern = preg_replace('\/\\:'.$key.'\/i', $value, $pattern);$/;"	v
+pattern	classes/Core/Router/Pattern.php	/^				$pattern = preg_replace('\/^(.*?)\\\\\\*\\\/*$\/', '$1(?:\\\/(?=$))?', $pattern);$/;"	v
+pattern	classes/Core/Router/Pattern.php	/^				$pattern = preg_replace('\/^(.*?[^\\\/])$\/', '$1(?=\\\/|$)', $pattern);$/;"	v
+pattern	classes/Core/Router/Pattern.php	/^			$pattern = $this->_pattern;$/;"	v
+pattern	classes/Core/Router/Pattern.php	/^			$pattern = '\/^'.$pattern.'()\/'.$sensitive;$/;"	v
+pattern	classes/Core/Router/Pattern.php	/^			$pattern = preg_replace('\/[^\\w\\\/\\-]\/', '', $pattern);$/;"	v
+pattern	classes/Core/Router/Pattern.php	/^			$pattern = preg_replace('\/\\\/+\/', '\/', $pattern);$/;"	v
+pattern	classes/Core/Router/Pattern.php	/^			$pattern = preg_replace('\/\\\\\\*\\\/\/m', '\\\/', $pattern);$/;"	v
+pattern	classes/Core/Router/Pattern.php	/^			$pattern = preg_replace_callback('\/(?<slash>\\\/)?\\:(?<key>\\w+)(?<mod>[\\+\\*\\?]?)\/iu', $handler, $pattern);$/;"	v
+pattern	classes/Core/Router/Route.php	/^				$pattern = '\/';$/;"	v
+pattern	classes/Core/Router/Router.php	/^			$pattern = $route->_pattern;$/;"	v
+pattern	classes/Core/Router/Router.php	/^		public function add($method = 'GET', $pattern = '', $call = null, Array $options = []) {$/;"	v
+payment	classes/Back/Orders/OrdersModel.php	/^		public $payment = '';$/;"	v
+phone	classes/Back/Users/Forms/UserForm.php	/^		public $phone = '';$/;"	v
+phone	classes/Core/Misc/Form.php	/^		protected function phone($field, $params){$/;"	f
+phone	classes/Core/Misc/Validator.php	/^		protected function phone($field, $params = []){$/;"	f
+phone	classes/Front/Feedback/Feedback.php	/^			$phone = TO_PHONE;$/;"	v
+pic	classes/Back/Files/Picture.php	/^			$pic = $picture ? $files->getPicture($picture->current(), $size) : '';$/;"	v
+picture	classes/Back/-Catalog/Models/CatalogCats.php	/^		public $picture = null;$/;"	v
+picture	classes/Back/-Catalog/Models/CatalogProducts.php	/^		public $picture = null;$/;"	v
+picture	classes/Back/Files/Picture.php	/^			$picture = $files->fileExists($id) ? $files->genResult($files->getFileById($id)) : false;$/;"	v
+pop	classes/Core/Misc/Notify.php	/^		public static function pop(){$/;"	f
+popAll	classes/Core/Misc/Notify.php	/^		public static function popAll(){$/;"	f
+popular	classes/Back/-Catalog/Models/CatalogProducts.php	/^		public $popular = false;$/;"	v
+port	classes/Core/Misc/SMail.php	/^		var $port=25;$/;"	v
+pos	classes/Core/Psr4AutoloaderClass.php	/^		while (false !== $pos = strrpos($prefix, '\\\\')) {$/;"	v
+pos	classes/Core/Router.php	/^			$pos = array_search($key, $keys, true);$/;"	v
+position	classes/Core/Misc/NewPath/NewPath.php	/^			$position = 1;$/;"	v
+prefix	classes/Core/Misc/Chpu.php	/^			$this->prefix = $prefix;$/;"	v
+prefix	classes/Core/Misc/Chpu.php	/^		protected $prefix = ''; \/**< Префикс для чпу.*\/$/;"	v
+prefix	classes/Core/Misc/NewChpu.php	/^				$prefix = $category->$chpu;$/;"	v
+prefix	classes/Core/Misc/NewChpu.php	/^			else $prefix = $ar::query()$/;"	v
+prefix	classes/Core/Psr4AutoloaderClass.php	/^			$prefix = rtrim($prefix, '\\\\');   $/;"	v
+prefix	classes/Core/Psr4AutoloaderClass.php	/^			$prefix = substr($class, 0, $pos + 1);$/;"	v
+prefix	classes/Core/Psr4AutoloaderClass.php	/^		$prefix = $class;$/;"	v
+prefix	classes/Core/Psr4AutoloaderClass.php	/^		$prefix = trim($prefix, '\\\\') . '\\\\';$/;"	v
+prefixes	classes/Core/Psr4AutoloaderClass.php	/^	protected $prefixes = array();$/;"	v
+prepend	classes/Core/Psr4AutoloaderClass.php	/^	public function addNamespace($prefix, $base_dir, $prepend = false)$/;"	v
+preview	classes/Back/-Catalog/Forms/CatalogForm.php	/^		public $preview = '';$/;"	v
+preview	classes/Back/-Catalog/Models/CatalogProducts.php	/^		public $preview = '';$/;"	v
+price	classes/Back/-Catalog/Forms/CatalogForm.php	/^		public $price = 0;$/;"	v
+price	classes/Back/-Catalog/Models/CatalogProducts.php	/^		public $price = 0;$/;"	v
+price	classes/Back/-Catalog/Parsers/CeramicParser.php	/^				$price = $aSheet->getCellByColumnAndRow(self::PRICECOLUMN, $rowIndex)->getCalculatedValue(); $/;"	v
+price	classes/Back/-Catalog/Parsers/CeramicParser.php	/^				$price = (double)trim($price);$/;"	v
+price	classes/Back/-Catalog/Parsers/EmbroideryParser.php	/^				$price = (double)trim($price);$/;"	v
+price	classes/Back/-Catalog/Parsers/EmbroideryParser.php	/^				$price = trim($aSheet->getCellByColumnAndRow(self::PRICE_COLUMN, $rowIndex)->getCalculatedValue());$/;"	v
+price	classes/Back/-Catalog/Parsers/KnitwearParser.php	/^				$price = $aSheet->getCellByColumnAndRow(self::PRICE_COLUMN, $rowIndex)->getCalculatedValue(); $/;"	v
+price	classes/Back/-Catalog/Parsers/KnitwearParser.php	/^				$price = (double)trim($price);$/;"	v
+price	classes/Back/-Catalog/Parsers/TreeParser.php	/^				$price = $aSheet->getCellByColumnAndRow(self::PRICE_COLUMN, $rowIndex)->getCalculatedValue(); $/;"	v
+price	classes/Back/-Catalog/Parsers/TreeParser.php	/^				$price = (double)trim($price);$/;"	v
+priceOpt	classes/Back/-Catalog/Parsers/CeramicParser.php	/^				$priceOpt = $aSheet->getCellByColumnAndRow(self::OPTPRICECOLUMN, $rowIndex)->getCalculatedValue(); $/;"	v
+priceOpt	classes/Back/-Catalog/Parsers/CeramicParser.php	/^				$priceOpt = (double)trim($priceOpt);$/;"	v
+priceOpt	classes/Back/-Catalog/Parsers/EmbroideryParser.php	/^				$priceOpt = (double)$aSheet->getCellByColumnAndRow(self::OPT_PRICE_COLUMN, $rowIndex)->getCalculatedValue();$/;"	v
+priceOpt	classes/Back/-Catalog/Parsers/TreeParser.php	/^				$priceOpt = $aSheet->getCellByColumnAndRow(self::OPT_PRICE_COLUMN, $rowIndex)->getCalculatedValue(); $/;"	v
+priceOpt	classes/Back/-Catalog/Parsers/TreeParser.php	/^				$priceOpt = (double)trim($priceOpt);$/;"	v
+prices	classes/Back/-Catalog/Parsers/EmbroideryParser.php	/^				$prices = array_fill(0, count($sizes), ['wholesale' => $priceOpt, 'retail' => $price]);$/;"	v
+prices	classes/Back/-Catalog/Parsers/TreeParser.php	/^				$prices = array_fill(0, count($sizes), ['wholesale' => $priceOpt, 'retail' => $price]);$/;"	v
+prices	classes/Front/Cart/Cart.php	/^				$prices = $sizes[$size];$/;"	v
+product	classes/Back/-Catalog/Catalog.php	/^		protected $product;$/;"	v
+product	classes/Back/-Catalog/Parsers/CeramicParser.php	/^					$product = CatalogProducts::find(['id' => $PRODUCTS[$productHash]])->get();$/;"	v
+product	classes/Back/-Catalog/Parsers/CeramicParser.php	/^					$product = new CatalogProducts('create');$/;"	v
+product	classes/Back/-Catalog/Parsers/EmbroideryParser.php	/^						$product = CatalogProducts::find(['id' => $PRODUCTS[$productHash]])->get();$/;"	v
+product	classes/Back/-Catalog/Parsers/EmbroideryParser.php	/^						$product = new CatalogProducts('create');$/;"	v
+product	classes/Back/-Catalog/Parsers/KnitwearParser.php	/^						$product = CatalogProducts::find(['id' => $PRODUCTS[$productHash]])->get();$/;"	v
+product	classes/Back/-Catalog/Parsers/KnitwearParser.php	/^						$product = new CatalogProducts('create');$/;"	v
+product	classes/Back/-Catalog/Parsers/TreeParser.php	/^						$product = CatalogProducts::find(['id' => $PRODUCTS[$productHash]])->get();$/;"	v
+product	classes/Back/-Catalog/Parsers/TreeParser.php	/^						$product = new CatalogProducts('create');$/;"	v
+productData	classes/Back/-Catalog/Parsers/KnitwearParser.php	/^				$productData = [$/;"	v
+productHash	classes/Back/-Catalog/Parsers/CeramicParser.php	/^				$productHash = md5($title);$/;"	v
+productHash	classes/Back/-Catalog/Parsers/CeramicParser.php	/^			foreach($DATA as $productHash => &$productData){$/;"	v
+productHash	classes/Back/-Catalog/Parsers/EmbroideryParser.php	/^				$productHash = md5($title);$/;"	v
+productHash	classes/Back/-Catalog/Parsers/EmbroideryParser.php	/^				foreach($catData['sub'] as $productHash => &$productData){$/;"	v
+productHash	classes/Back/-Catalog/Parsers/KnitwearParser.php	/^				$productHash = md5($title);$/;"	v
+productHash	classes/Back/-Catalog/Parsers/KnitwearParser.php	/^				foreach($catData['sub'] as $productHash => &$productData){$/;"	v
+productHash	classes/Back/-Catalog/Parsers/TreeParser.php	/^				$productHash = md5($title);$/;"	v
+productHash	classes/Back/-Catalog/Parsers/TreeParser.php	/^				foreach($catData['sub'] as $productHash => &$productData){$/;"	v
+products	classes/Back/-Catalog/Catalog.php	/^			$products = $this->catalog->products();$/;"	v
+products	classes/Back/-Catalog/Catalog.php	/^			\/* $this->products = $this->catalog->getProducts(); *\/$/;"	v
+products	classes/Back/-Catalog/Catalog.php	/^		\/* 	$this->products = $this->model->genResult($this->model->getProducts($this->cat)); *\/$/;"	v
+products	classes/Back/-Catalog/Catalog.php	/^		protected $products = [];$/;"	v
+products	classes/Back/-Catalog/Models/CatalogCats.php	/^		public function products(){$/;"	f
+products	classes/Back/Orders/OrdersModel.php	/^		public $products = '';$/;"	v
+productsTable	classes/Back/-Catalog/CatalogModel.php	/^		public $productsTable = 'catalogProducts'; \/**< Имя таблицы содержащей только товары.*\/$/;"	v
+property	classes/Core/Misc/Form.php	/^			$property = '_'.$key;$/;"	v
+property	classes/Core/Misc/Validator.php	/^			$property = '_'.$key;$/;"	v
+props	classes/Back/Layout/LayoutModel.php	/^		protected static function getMeta($name, $props = []){$/;"	v
+props	classes/Core/Router.php	/^		public function addAjax($route = '', $call, $props = []){$/;"	v
+props	classes/Core/Router.php	/^		public function addAll($route = '', $call, Array $props = [], $allowed = true){$/;"	v
+props	classes/Core/Router.php	/^		public function addDelete($route = '', $call, $props = []){$/;"	v
+props	classes/Core/Router.php	/^		public function addGet($route = '', $call, $props = []){$/;"	v
+props	classes/Core/Router.php	/^		public function addPost($route = '', $call, $props = []){$/;"	v
+props	classes/Core/Router.php	/^		public function addPut($route = '', $call, $props = []){$/;"	v
+push	classes/Core/Misc/Notify.php	/^		public static function push($text = '', $type = ''){$/;"	f
+pushArray	classes/Core/Misc/Notify.php	/^		public static function pushArray(Array $items = []){$/;"	f
+q	classes/Back/Auth/AuthModel.php	/^			$q=$this->link->query('SELECT * FROM `forBan` WHERE `ip`="'.$this->res($_SERVER['REMOTE_ADDR']).'" AND `trys`=0 AND `banTimeEnd`>='.(int)date('U').' LIMIT 1');$/;"	v
+q	classes/Back/Auth/AuthModel.php	/^			$q=$this->link->query('SELECT * FROM `forBan` WHERE `ip`="'.$this->res($_SERVER['REMOTE_ADDR']).'" AND `trys`=0 LIMIT 1');$/;"	v
+qb	classes/Back/Pages/Pages.php	/^			$qb = PagesModel::find(['cid' => $this->page])$/;"	v
+qb	classes/Components/MainMenu/MainMenu.php	/^			$qb   = PagesModel::find(['cid' => $this->page_id]);$/;"	v
+query	classes/Back/-Catalog/CatalogModel.php	/^				$query = $this->link->prepare('SELECT '.$this->fields.' FROM `'.$table.'` WHERE `cid`=? '.$this->where.' '.$this->orderBy.' '.$this->groupBy.' '.$this->limit);$/;"	v
+query	classes/Back/-Catalog/CatalogModel.php	/^			$query = $this->link->prepare('SELECT '.$this->fields.' FROM `'.$table.'` WHERE `'.$column.'` = ? '.$this->where.' '.$this->orderBy.' '.$this->groupBy.' '.$this->limit);$/;"	v
+query	classes/Back/-Catalog/CatalogModel.php	/^			else $query = $this->link->prepare('SELECT '.$this->fields.' FROM `'.$table.'` WHERE `cid` IS NULL '.$this->where.' '.$this->orderBy.' '.$this->groupBy.' '.$this->limit);$/;"	v
+query	classes/Back/Files/FilesModel.php	/^				$query = $this->prepare('SELECT `id` FROM `'.$this->filesTable.'` WHERE `cid` IS NOT NULL AND `no_del` IS NULL');$/;"	v
+query	classes/Back/Files/FilesModel.php	/^			$query = $this->prepare('DELETE FROM `'.$this->filesTable.'` WHERE `id` = :id');$/;"	v
+query	classes/Back/Files/FilesModel.php	/^			$query = $this->prepare('DELETE FROM `'.$this->foldersTable.'` WHERE `id` = :id');$/;"	v
+query	classes/Back/Files/FilesModel.php	/^			$query = $this->prepare('INSERT INTO `'.$this->filesTable.'` (`id`,`cid`,`title`,`size`,`type`,`ext`,`date`,`text_date`,`user`,`no_del`) VALUES (:id, :cid, :title, :size, :type, :ext, :date, :text_date, :user, :no_del)');$/;"	v
+query	classes/Back/Files/FilesModel.php	/^			$query = $this->prepare('INSERT INTO `'.$this->foldersTable.'` (`id`,`cid`,`title`,`user`,`date`) VALUES (:id, :cid, :title, :user, :date)');$/;"	v
+query	classes/Back/Files/FilesModel.php	/^			$query = $this->prepare('SELECT '.$this->fields.' FROM `'.$table.'` WHERE `id`=:id '.$this->where.' LIMIT 1');$/;"	v
+query	classes/Back/Files/FilesModel.php	/^			$query = $this->prepare('SELECT '.$this->fields.' FROM `'.$this->filesTable.'` WHERE '.$where.' '.$this->where.' '.$this->orderBy.' '.$this->groupBy.' '.$this->limit);$/;"	v
+query	classes/Back/Files/FilesModel.php	/^			$query = $this->prepare('SELECT '.$this->fields.' FROM `'.$this->foldersTable.'` WHERE '.$where.' '.$this->where.' '.$this->orderBy.' '.$this->groupBy.' '.$this->limit);$/;"	v
+query	classes/Back/Files/FilesModel.php	/^			$query = $this->prepare('SELECT * FROM `'.$this->foldersTable.'` WHERE `id`= :id LIMIT 1');$/;"	v
+query	classes/Back/Files/FilesModel.php	/^			$query = $this->prepare('SELECT `ext` FROM `'.$this->filesTable.'` WHERE `id` = :id');$/;"	v
+query	classes/Back/Files/FilesModel.php	/^			$query = $this->prepare('SELECT `ext` FROM `'.$this->foldersTable.'` WHERE `id` = :id AND COUNT()');$/;"	v
+query	classes/Back/Files/FilesModel.php	/^			$query = $this->prepare('SELECT `type` FROM `'.$this->filesTable.'` WHERE `id` = :id');$/;"	v
+query	classes/Back/Journal/JournalModel.php	/^			$query = $this->link->prepare('INSERT INTO `'.$this->table.'` (`message`, `status`, `module`, `ip`) VALUES (?, ?, ?, ?)');$/;"	v
+query	classes/Back/Journal/JournalModel.php	/^			$query = $this->link->prepare('SELECT '.$this->fields.' FROM `'.$this->table.'` '.($this->where ? 'WHERE '.$this->where : '').' '.$this->orderBy.' '.$this->groupBy.' '.$this->limit);$/;"	v
+query	classes/Components/Cart/Cart.php	/^				$query = self::$_db->prepare('SELECT * FROM `catalogProducts` WHERE `id`=? LIMIT 1');$/;"	v
+query	classes/Core/Db/ActiveRecord.php	/^			$query = Qb::query('PRAGMA table_info(`'.$this->getTable().'`)');$/;"	v
+query	classes/Core/Db/ActiveRecord.php	/^			$query = Qb::query('SHOW COLUMNS FROM `'.$this->getTable().'`');$/;"	v
+query	classes/Core/Db/ActiveRecord.php	/^			$query = Qb::table(static::getTable())$/;"	v
+query	classes/Core/Db/ActiveRecord.php	/^		public static function query(){$/;"	f
+query	classes/Core/Db/Qb.php	/^			$query = $this->getDb()->prepare($this->createCommand());$/;"	v
+query	classes/Core/Db/Qb.php	/^			$query = clone $this;$/;"	v
+query	classes/Core/Db/Qb.php	/^		public static function query($sql = null, Array $params = []){$/;"	f
+query	classes/Core/Misc/Chpu.php	/^			$query = $this->link->prepare('SELECT `chpu` FROM `'.$table.'` WHERE `id`=? LIMIT 1');$/;"	v
+query	classes/Core/Misc/Path.php	/^				$query = $this->link->prepare('SELECT * FROM `'.$this->table.'` WHERE `id` IS NULL LIMIT 1');$/;"	v
+query	classes/Core/Misc/Path.php	/^				$query = $this->link->prepare('SELECT * FROM `'.$this->table.'` WHERE `id`=? LIMIT 1');$/;"	v
+query	classes/Core/Misc/Sort.php	/^				$query = $this->_link->prepare('UPDATE `'.$this->_table.'` SET `sort` = `sort` + 1 WHERE$/;"	v
+query	classes/Core/Misc/Sort.php	/^				$query = $this->_link->prepare('UPDATE `'.$this->_table.'` SET `sort` = `sort` - 1 WHERE$/;"	v
+query	classes/Core/Misc/Sort.php	/^			$query = $cid$/;"	v
+query	classes/Core/Misc/Sort.php	/^			$query = $this->_link->prepare('SELECT `sort`, `cid` FROM `'.$this->_table.'` WHERE `id` = ? LIMIT 1');$/;"	v
+query	classes/Core/Misc/Sort.php	/^			$query = $this->_link->prepare('UPDATE `'.$this->_table.'` SET `sort`= ? WHERE `id` = ?');$/;"	v
+query	classes/Front/Pages/PagesModel.php	/^			$query = $this->link->prepare('SELECT '.$this->fields.' FROM `'.$this->table.'` WHERE `chpu`=? '.$this->where.' LIMIT 1');$/;"	v
+query	classes/Front/Search/Search.php	/^			$query = $_GET ? $_GET[key($_GET)] : '';$/;"	v
+query	classes/Front/Search/Search.php	/^			$query = strip_tags(htmlspecialchars($query));$/;"	v
+queryUpdate	classes/Core/Misc/Sort.php	/^			$queryUpdate = $this->_link->prepare('UPDATE `'.$this->_table.'` SET `sort` = ? WHERE `id` = ? ');$/;"	v
+queue	classes/Core/Misc/NewPath/NewPath.php	/^			$queue = $this->getPathElement();$/;"	v
+queue	classes/Core/Misc/Notify.php	/^		protected static $queue = [];$/;"	v
+queue	classes/Core/Router.php	/^			$queue = &$before->parent->queue;$/;"	v
+queue	classes/Core/Router.php	/^		protected $queue = [];$/;"	v
+recaptcha	classes/Front/Feedback/Feedback.php	/^			$recaptcha = new ReCaptcha(self::SECRET_KEY);$/;"	v
+register	classes/Core/Psr4AutoloaderClass.php	/^	public function register()$/;"	f
+reject	classes/Core/Misc/Form.php	/^		protected function reject(){ return false; }$/;"	f
+reject	classes/Core/Misc/Validator.php	/^		protected function reject(){ return false; }$/;"	f
+relative_class	classes/Core/Psr4AutoloaderClass.php	/^			$relative_class = substr($class, $pos + 1);$/;"	v
+remoteAddr	classes/Back/Journal/JournalModel.php	/^			$remoteAddr = isset($_SERVER['X_FORWARDED_FOR'])$/;"	v
+render	classes/Core/Response.php	/^		public function render($temp = '', Array $data = []){$/;"	f
+render	classes/Core/Temp.php	/^		final public function render($filename = '', Array $data = []){$/;"	f
+renderPage	classes/Front/Layout/Layout.php	/^		public function renderPage(){$/;"	f
+replaceKeys	classes/Core/Router/Pattern.php	/^		protected function replaceKeys(&$pattern) {$/;"	f
+replaces	classes/Core/Router.php	/^		public function toUrl(Array $replaces = []){$/;"	v
+replaces	classes/Core/Router/Pattern.php	/^			$replaces = array_merge($this->_matches, $replaces);$/;"	v
+replaces	classes/Core/Router/Pattern.php	/^		public function toPath(Array $replaces = [], $pretty = false) {$/;"	v
+replaces	classes/Core/Router/Router.php	/^		public function getAbsolutePath(Array $replaces = [], $pretty = false) {$/;"	v
+replaces	classes/Core/Router/Router.php	/^		public function getBasePath(Array $replaces = [], $pretty = false) {$/;"	v
+replaces	classes/Core/Router/Router.php	/^		public function toPath(Array $replaces = [], $pretty = false) {$/;"	v
+req	classes/Core/Router/Router.php	/^			if($route->_allowed && $req = $pattern->match($this->_url)) {$/;"	v
+request	classes/Core/Router.php	/^				$request = isset($_POST['_method'])$/;"	v
+request	classes/Core/Router.php	/^			$request = isset($_POST['_method']) ? $_POST['_method'] : $_SERVER['REQUEST_METHOD'];$/;"	v
+request	classes/Core/Router/Route.php	/^				$request = isset($_POST['_method'])$/;"	v
+request	classes/Core/Router/Router.php	/^			$request = isset($_POST['_method'])$/;"	v
+requireCss	classes/Core/Temp.php	/^		final public static function requireCss($file = ''){$/;"	f
+requireFile	classes/Core/Psr4AutoloaderClass.php	/^	protected function requireFile($file)$/;"	f
+requireJs	classes/Core/Temp.php	/^		final public static function requireJs($file = ''){$/;"	f
+required	classes/Core/Misc/Form.php	/^		protected function required($field, $params){$/;"	f
+required	classes/Core/Misc/Validator.php	/^		protected function required($field, $params = []){$/;"	f
+res	classes/Back/Auth/AuthModel.php	/^		private function res($str=''){$/;"	f
+res	classes/Back/Files/File.php	/^			$res = parent::delete();$/;"	v
+res	classes/Core/Misc/MySQLDump.php	/^			$res = $this->connection->query("SELECT $sCols FROM $delTable", MYSQLI_USE_RESULT);$/;"	v
+res	classes/Core/Misc/MySQLDump.php	/^			$res = $this->connection->query("SHOW COLUMNS FROM $delTable");$/;"	v
+res	classes/Core/Misc/MySQLDump.php	/^			$res = $this->connection->query("SHOW TRIGGERS LIKE '" . $this->connection->real_escape_string($table) . "'");$/;"	v
+res	classes/Core/Misc/MySQLDump.php	/^		$res = $this->connection->query("SHOW CREATE TABLE $delTable");$/;"	v
+res	classes/Core/Misc/MySQLDump.php	/^		$res = $this->connection->query('SHOW FULL TABLES');$/;"	v
+res	classes/Core/Router.php	/^						$res = call_user_func($current->call, $req, $this->get('response'), [$current, 'start'], $current);$/;"	v
+reset	classes/Core/Db/Qb.php	/^		public function reset(){$/;"	f
+resize	classes/Core/Misc/ImgResize.php	/^		public static function resize($in, $out, $width = null, $height = null, $bestFit = true, $cropZoom = false, $fill = 'white', $blur = 0.9, $filterType = Imagick::FILTER_POINT){$/;"	f
+resize	classes/Core/Misc/ResizeAll.php	/^		public static function resize ($inPath = 'images', $outPath = 'images-min') {$/;"	f
+resolution	classes/Back/Files/FilesModel.php	/^						$resolution = explode('x', $res);$/;"	v
+resolution	classes/Back/Files/Folder.php	/^						$resolution = explode('x', $res);$/;"	v
+resolutions	classes/Back/Files/File.php	/^			$resolutions = Config::RESOLUTIONS;$/;"	v
+resolutions	classes/Back/Files/FilesModel.php	/^			$this->resolutions = $res;$/;"	v
+resolutions	classes/Back/Files/FilesModel.php	/^		protected $resolutions = [$/;"	v
+resp	classes/Back/Auth/Auth.php	/^					$resp = new \\Core\\Response;$/;"	v
+resp	classes/Front/Feedback/Feedback.php	/^			$resp = $recaptcha->verify( $_POST['g-recaptcha-response'], $ip);$/;"	v
+responseData	classes/Core/Response.php	/^		private static $responseData = [$/;"	v
+result	classes/Back/-Catalog/Catalog.php	/^				$result = Qb::table(CatalogProducts::getTable())$/;"	v
+result	classes/Back/-Catalog/Parsers/CeramicParser.php	/^			$result = $ar::query()$/;"	v
+result	classes/Back/-Catalog/Parsers/EmbroideryParser.php	/^			$result = $ar::query()$/;"	v
+result	classes/Back/-Catalog/Parsers/KnitwearParser.php	/^			$result = $ar::query()$/;"	v
+result	classes/Back/-Catalog/Parsers/TreeParser.php	/^			$result = $ar::query()$/;"	v
+result	classes/Back/Files/Files.php	/^					$result = $file->delete();$/;"	v
+result	classes/Back/Files/FilesModel.php	/^				$result = $query->execute();$/;"	v
+result	classes/Back/Files/FilesModel.php	/^			$result = $query->execute();$/;"	v
+result	classes/Back/Files/Folder.php	/^			$result = parent::delete();$/;"	v
+result	classes/Back/Orders/Orders.php	/^				$result = Qb::table(OrdersModel::getTable())$/;"	v
+result	classes/Components/Cart/Cart.php	/^				$result = $query->get_result();$/;"	v
+result	classes/Core/Db/ActiveRecord.php	/^			$result = $query->execute();$/;"	v
+result	classes/Core/Db/ActiveRecord.php	/^			$result = $this->getQuery()->execute();$/;"	v
+result	classes/Core/Db/Qb.php	/^			$result = $query->fetch(\\PDO::FETCH_ASSOC);$/;"	v
+result	classes/Core/Db/Qb.php	/^			$result = $query->select('COUNT(*) as `count`')->get();$/;"	v
+result	classes/Core/Db/Qb.php	/^			$result = [];$/;"	v
+result	classes/Core/Misc/Form.php	/^					$result = call_user_func([$this, $rule['validator']], $field, $rule['params']);$/;"	v
+result	classes/Core/Misc/NewSort.php	/^			$result = $ar::query()$/;"	v
+result	classes/Core/Misc/Path.php	/^			$result = $query->get_result();$/;"	v
+result	classes/Core/Misc/Sort.php	/^			$result = $query->get_result();$/;"	v
+result	classes/Core/Misc/Validator.php	/^						$result = call_user_func([$this, $validator], $field, $rule['params']);$/;"	v
+ret	classes/Back/FilesMin/Options.php	/^			$ret = explode(',', $this->types);$/;"	v
+ret	classes/Core/Db/ActiveRecord.php	/^			$ret = [];$/;"	v
+ret	classes/Core/Db/Qb.php	/^				$ret = $query->fetchObject($this->_class);$/;"	v
+ret	classes/Core/Db/Qb.php	/^				$ret = [];$/;"	v
+ret	classes/Core/Db/Qb.php	/^			$ret = '';$/;"	v
+ret	classes/Core/Db/Qb.php	/^			$ret = new static;$/;"	v
+ret	classes/Core/Misc/Form.php	/^			$ret = [];$/;"	v
+ret	classes/Core/Misc/Menu/Menu.php	/^			$ret   = '';$/;"	v
+ret	classes/Core/Misc/Notify.php	/^			$ret = $_SESSION['Notify'];$/;"	v
+ret	classes/Core/Misc/Notify.php	/^			$ret = array_reverse($_SESSION['Notify']);$/;"	v
+ret	classes/Core/Misc/Validator.php	/^			$ret = [];$/;"	v
+reverse	classes/Core/Router.php	/^			$this->reverse = !!$state;$/;"	v
+reverse	classes/Core/Router.php	/^		protected $reverse = false;$/;"	v
+reverse	classes/Core/Router.php	/^		public function reverse($state = true){$/;"	f
+rm	classes/Components/Cart/Cart.php	/^		public static function rm($id){$/;"	f
+rm	classes/Front/Cart/CartModel.php	/^		public static function rm($hash){$/;"	f
+rmBan	classes/Back/Auth/AuthModel.php	/^		public function rmBan(){$/;"	f
+root	classes/Back/Files/FilesModel.php	/^			$this->root = _SHARED_DATA;$/;"	v
+root	classes/Back/Files/FilesModel.php	/^		private $root='';$/;"	v
+route	classes/Core/Router.php	/^				$route = '\/^'.$route.'\/i';$/;"	v
+route	classes/Core/Router.php	/^				$route = preg_replace('\/\\:'.$key.'\/i', $value, $route);$/;"	v
+route	classes/Core/Router.php	/^			$route = $this->route;$/;"	v
+route	classes/Core/Router.php	/^			$route = '\/^'.$route.'(?=\\\/|$)\/i';$/;"	v
+route	classes/Core/Router.php	/^			$route = preg_replace('\/[\\\/]\/', '\\\/', $route);$/;"	v
+route	classes/Core/Router.php	/^			$route = preg_replace('\/\\:(\\w+)\/i', '(?<$1>[^\/]+?)', $route);$/;"	v
+route	classes/Core/Router.php	/^			$route = preg_replace('\/\\:(\\w+)\/i', '(?<$1>[^\\\/]+)', $route);$/;"	v
+route	classes/Core/Router.php	/^			$route = preg_replace('\/\\\/$\/', '', $route);$/;"	v
+route	classes/Core/Router.php	/^			$route = preg_replace('\/\\\/\\:(\\w+)\\?\/i', '(?:\/(?<$1>[^\/]+?))?', $route);$/;"	v
+route	classes/Core/Router.php	/^			$this->route = $route;$/;"	v
+route	classes/Core/Router.php	/^			if($this->reverse) $route = '\/'.$route.'()$\/i';$/;"	v
+route	classes/Core/Router.php	/^		protected $route;$/;"	v
+route	classes/Core/Router.php	/^		public function add($method = 'GET', $route = '', $call, $props = []){$/;"	v
+route	classes/Core/Router/Router.php	/^			$route = array_shift($this->_queue);$/;"	v
+route	classes/Core/Router/Router.php	/^			$route = new Route;$/;"	v
+route	classes/Core/Router/Router.php	/^		public function route($pattern = '\/', Array $options = []) {$/;"	f
+router	classes/Back/Feedback/Feedback.php	/^			$router = Router::init();$/;"	v
+router	classes/Back/Files/Files.php	/^			$router = Router::init();$/;"	v
+router	classes/Back/FilesMin/FilesMin.php	/^			$router = Router::init();$/;"	v
+router	classes/Back/FilesMin/OldFilesMin.php	/^			$router = Router::init();$/;"	v
+router	classes/Core/Router.php	/^			$router = [$router];$/;"	v
+router	classes/Core/Router.php	/^			$router = new self;$/;"	v
+router	classes/Core/Router/Router.php	/^			$router = self::$_current = new self;$/;"	v
+router	classes/Front/Feedback/Feedback.php	/^			$router = Router::group();$/;"	v
+router	classes/Front/Search/Search.php	/^			$router = new Router();$/;"	v
+row	classes/Core/Misc/MySQLDump.php	/^		$row = $res->fetch_assoc();$/;"	v
+rules	classes/Core/Misc/Form.php	/^		public function makeRules(Array $rules = []){$/;"	v
+rules	classes/Core/Misc/Validator.php	/^		public function makeRules(Array $rules = []){$/;"	v
+s	classes/Core/Misc/MySQLDump.php	/^					$s = ",\\n$s";$/;"	v
+s	classes/Core/Misc/MySQLDump.php	/^					$s = "INSERT INTO $delTable $cols VALUES\\n$s";$/;"	v
+s	classes/Core/Misc/MySQLDump.php	/^				$s = '(';$/;"	v
+sCols	classes/Core/Misc/MySQLDump.php	/^			$sCols = implode(', ', $cols);$/;"	v
+satisfyDep	classes/Back/Layout/LayoutModel.php	/^		protected static function satisfyDep(Array $dep){$/;"	f
+save	classes/Core/Db/ActiveRecord.php	/^		public function save(){$/;"	f
+save	classes/Core/Misc/MySQLDump.php	/^	public function save($file)$/;"	f
+save	classes/Core/User.php	/^		public function save($dir){$/;"	f
+scenario	classes/Core/Misc/Form.php	/^					$scenario = isset($rule['on']) ? $rule['on'] : $this->_scenario;$/;"	v
+scenario	classes/Core/Misc/Form.php	/^			$scenario = &$this->_scenarios[$this->_scenario];$/;"	v
+scenario	classes/Core/Misc/Validator.php	/^			$scenario = $scenario ?: [];$/;"	v
+scenario	classes/Core/Misc/Validator.php	/^			$scenario = &$this->_scenarios[$this->_scenario];$/;"	v
+scenario	classes/Core/Misc/Validator.php	/^		public function scenario($scenario){$/;"	f
+scenarios	classes/Core/Misc/Validator.php	/^					$scenarios = is_array($scenarios) ? $scenarios : [$scenarios]; $/;"	v
+scenarios	classes/Core/Misc/Validator.php	/^					$scenarios = isset($rule['on']) ? $rule['on'] : $this->_scenario;$/;"	v
+schema	classes/Core/Config.php	/^		protected static $schema = ['class' => null];$/;"	v
+schema	classes/Front/Cart/CartModel.php	/^		private static $schema = ['_cart_count' => 1];$/;"	v
+select	classes/Core/Db/Qb.php	/^		public function select($columns = '*'){$/;"	f
+self	classes/Front/Search/Search.php	/^			$self = new self;$/;"	v
+send	classes/Core/Misc/Mail.php	/^		public static function send ($to='', $message='',$subject='') {$/;"	f
+send	classes/Core/Misc/SMail.php	/^		public function send(){$/;"	f
+send	classes/Core/Misc/Sms.php	/^		public static function send($phone='', $message='', $noFlash = false){$/;"	f
+send	classes/Core/Response.php	/^		public function send($data = ''){ die($data); }$/;"	f
+sendAnswer	classes/Back/Feedback/Feedback.php	/^		public function sendAnswer($req) {$/;"	f
+sendAnswerWithAjax	classes/Back/Feedback/Feedback.php	/^		public function sendAnswerWithAjax($req) {$/;"	f
+sendMessage	classes/Front/Feedback/Feedback.php	/^		public function sendMessage(){$/;"	f
+sendText	classes/Core/Misc/SMail.php	/^		public function sendText(){$/;"	f
+sensitive	classes/Core/Router/Pattern.php	/^			$sensitive = $sensitive ? '' : 'i';$/;"	v
+sesion	classes/Back/Auth/AuthModel.php	/^			$sesion = $this->memcach->get($_SERVER['HTTP_HOST'].':'.$user->login);$/;"	v
+sesion	classes/Back/Auth/AuthModel.php	/^			return $sesion == session_id();$/;"	v
+set	classes/Back/Auth/AuthModel.php	/^		public function set(\\Core\\User $user){$/;"	f
+set	classes/Core/Router.php	/^		public function set($key, $data){ self::$data[$key] = $data; }$/;"	f
+set	classes/Core/User.php	/^		public function set(){$/;"	f
+set	classes/Core/Users.php	/^		public static function set(\\Core\\User $user){$/;"	f
+set	classes/Front/Layout/Layout.php	/^		public static function set($key = '', $val = ''){$/;"	f
+setActiveRecord	classes/Core/Misc/NewPath/NewPath.php	/^		public function setActiveRecord($ar) {$/;"	f
+setAliases	classes/Core/Misc/NewPath/NewPath.php	/^		public function setAliases(Array $aliases) {$/;"	f
+setBan	classes/Back/Auth/AuthModel.php	/^		public function setBan(){$/;"	f
+setCount	classes/Back/Files/FilesModel.php	/^		public function setCount($count = 0){$this->count=$count;}$/;"	f
+setCount	classes/Components/Cart/Cart.php	/^		public static function setCount($id, $cnt = 1){$/;"	f
+setCount	classes/Front/Cart/CartModel.php	/^		public static function setCount($hash, $cnt = 1){$/;"	f
+setCurentSession	classes/Back/Auth/AuthModel.php	/^		public function setCurentSession(\\Core\\User $user){$/;"	f
+setData	classes/Core/Misc/NewPath/NewPath.php	/^		public function setData(Array $data){$/;"	f
+setDb	classes/Core/Db/Qb.php	/^		public function setDb($_db){$/;"	f
+setEnding	classes/Core/Router/Pattern.php	/^		protected function setEnding(&$pattern) {$/;"	f
+setExpForKeys	classes/Core/Router/Pattern.php	/^		public function setExpForKeys(Array $data) {$/;"	f
+setFields	classes/Core/DbTrait.php	/^		public function setFields(Array $fields){$/;"	f
+setGroupBy	classes/Core/DbTrait.php	/^		public function setGroupBy(Array $groupBy){$/;"	f
+setLimit	classes/Core/DbTrait.php	/^		public function setLimit(Array $limit){$/;"	f
+setLink	classes/Core/Response.php	/^		public function setLink($key, &$data){ self::$responseData[$key] = &$data; }$/;"	f
+setName	classes/Core/Router.php	/^		public function setName($name){$/;"	f
+setName	classes/Core/Router/Route.php	/^		public function setName($name) {$/;"	f
+setOptions	classes/Core/Router/Pattern.php	/^		public function setOptions(Array $options = []) {$/;"	f
+setOrderBy	classes/Core/DbTrait.php	/^		public function setOrderBy(Array $orderBy){$/;"	f
+setPrefix	classes/Core/Misc/Chpu.php	/^		public function setPrefix($prefix){$/;"	f
+setResolutions	classes/Back/Files/FilesModel.php	/^		public function setResolutions(Array $res){$/;"	f
+setRoute	classes/Core/Router.php	/^		public function setRoute($route){$/;"	f
+setTable	classes/Core/Db/Qb.php	/^		public function setTable($table = null){$/;"	f
+setTemplates	classes/Core/Misc/Menu/Menu.php	/^		public function setTemplates(Array $templates) {$/;"	f
+setTemplates	classes/Core/Misc/NewPath/NewPath.php	/^		public function setTemplates(Array $templates) {$/;"	f
+setTitle	classes/Core/Misc/Chpu.php	/^		public function setTitle($title){$/;"	f
+setTypes	classes/Back/FilesMin/OldFilesMin.php	/^		public function setTypes(Array $types) {$/;"	f
+setUrl	classes/Core/Router/Router.php	/^		public function setUrl($url = '') {$/;"	f
+setValue	classes/Core/Misc/Form.php	/^		protected function setValue($field, $params){$/;"	f
+setValue	classes/Core/Misc/Validator.php	/^		protected function setValue($field, $params = []){$/;"	f
+setWhere	classes/Core/DbTrait.php	/^		public function setWhere($method='', $where=''){$/;"	f
+settings	classes/Back/FilesMin/OldFilesMin.php	/^			\/* 	$settings = &$_POST['settings']; *\/$/;"	v
+settings	classes/Back/FilesMin/OldFilesMin.php	/^			\/* 	$settings = [ *\/$/;"	v
+shift	classes/Core/Misc/Notify.php	/^		public static function shift(){$/;"	f
+shiftAll	classes/Core/Misc/Notify.php	/^		public static function shiftAll(){$/;"	f
+show	classes/Back/Feedback/Feedback.php	/^		public function show($req) {$/;"	f
+showAnswerAdmin	classes/Back/Feedback/Feedback.php	/^		public function showAnswerAdmin($req) {$/;"	f
+showMessageAdminWithAjax	classes/Back/Feedback/Feedback.php	/^		public function showMessageAdminWithAjax($req) {$/;"	f
+showQuestionWithAjax	classes/Back/Feedback/Feedback.php	/^		public function showQuestionWithAjax($req) {$/;"	f
+size	classes/Back/-Catalog/Parsers/KnitwearParser.php	/^				$size = trim($aSheet->getCellByColumnAndRow(self::SIZES_COLUMN, $rowIndex)->getValue());$/;"	v
+size	classes/Back/Files/FilesModel.php	/^			$size = filesize($file);$/;"	v
+size	classes/Back/Files/Picture.php	/^		public static function get($id = '', $size = '150x150', $folder = '\/data\/') {$/;"	v
+size	classes/Core/Misc/MySQLDump.php	/^					$size = 0;$/;"	v
+size	classes/Core/Misc/MySQLDump.php	/^			$size = 0;$/;"	v
+size	classes/Front/Cart/Cart.php	/^			$size = $data['_cart_size'];$/;"	v
+size	classes/Front/Cart/Forms/CartForm.php	/^		public $size;$/;"	v
+sizes	classes/Back/-Catalog/Models/CatalogProducts.php	/^		public $sizes = '';$/;"	v
+sizes	classes/Back/-Catalog/Parsers/EmbroideryParser.php	/^				$sizes = explode(',', $sizes);$/;"	v
+sizes	classes/Back/-Catalog/Parsers/EmbroideryParser.php	/^				$sizes = serialize(array_combine($sizes, $prices));$/;"	v
+sizes	classes/Back/-Catalog/Parsers/EmbroideryParser.php	/^				$sizes = trim($aSheet->getCellByColumnAndRow(self::SIZES_COLUMN, $rowIndex)->getValue());$/;"	v
+sizes	classes/Back/-Catalog/Parsers/TreeParser.php	/^				$sizes = array_slice($sizes, 0, 1);$/;"	v
+sizes	classes/Back/-Catalog/Parsers/TreeParser.php	/^				$sizes = explode(',', $sizes);$/;"	v
+sizes	classes/Back/-Catalog/Parsers/TreeParser.php	/^				$sizes = serialize(array_combine($sizes, $prices));$/;"	v
+sizes	classes/Back/-Catalog/Parsers/TreeParser.php	/^				$sizes = trim($aSheet->getCellByColumnAndRow(self::SIZES_COLUMN, $rowIndex)->getValue());$/;"	v
+sizes	classes/Front/Cart/Cart.php	/^			$sizes = unserialize($data['sizes']);$/;"	v
+sizesOld	classes/Back/-Catalog/Parsers/EmbroideryParser.php	/^				$sizesOld = $sizes = $sizes ? $sizes : $sizesOld;$/;"	v
+socketRecv	classes/Core/Misc/SMail.php	/^		private function socketRecv($s){$/;"	f
+socketSend	classes/Core/Misc/SMail.php	/^		private function socketSend($s,$cmd){$/;"	f
+sort	classes/Back/-Catalog/Catalog.php	/^					$sort = NewSort::init($ar);$/;"	v
+sort	classes/Back/-Catalog/Forms/CatalogForm.php	/^		public $sort = 0;$/;"	v
+sort	classes/Back/-Catalog/Models/CatalogCats.php	/^		public $sort = 0;$/;"	v
+sort	classes/Back/-Catalog/Models/CatalogProducts.php	/^		public $sort = 0;$/;"	v
+sort	classes/Back/Pages/Forms/PageForm.php	/^		public $sort = 0;$/;"	v
+sort	classes/Back/Pages/Pages.php	/^				$sort = NewSort::init($ar);$/;"	v
+sort	classes/Core/Misc/Sort.php	/^		 * 	$sort = new Sort($_link, 'pages');$/;"	v
+start	classes/Core/Router.php	/^		public function start(){$/;"	f
+start	classes/Core/Router/Router.php	/^		public function start() {$/;"	f
+static	classes/Back/Pages/PagesModel.php	/^		public $static = 0;$/;"	v
+static	classes/Back/Users/UsersModel.php	/^		public function create($form = [], $static = false) {$/;"	v
+static	classes/Back/Users/UsersModel.php	/^		public function update($form = [], $static = false) {$/;"	v
+status	classes/Back/Orders/OrdersModel.php	/^		public $status = '';$/;"	v
+status	classes/Core/Db/Qb.php	/^			$status = $query->execute($this->params());$/;"	v
+step	classes/Front/Cart/Cart.php	/^		protected $step = '';$/;"	v
+str	classes/Back/FilesMin/OldFilesMin.php	/^			$str = preg_replace('\/[^\\w\\s\\-\\_\\.]\/u', '', $str);$/;"	v
+str	classes/Back/FilesMin/OldFilesMin.php	/^			$str = trim($str);$/;"	v
+str	classes/Core/User.php	/^			$str = preg_replace('\/[^\\w\\s\\-\\_\\.]\/u', '', $str);$/;"	v
+str	classes/Core/User.php	/^			$str = trim($str);$/;"	v
+strict	classes/Core/Db/ActiveRecord.php	/^		public function strict($state = true){$/;"	f
+string	classes/Core/Misc/Cyr2Lat.php	/^		 * 	$string = $cyr2lat->get();$/;"	v
+string	classes/Core/Misc/Cyr2Lat.php	/^		 * 	$string = \\Core\\Misc\\Cyr2Lat::conv('Привет мир!');$/;"	v
+stripTags	classes/Core/Misc/Validator.php	/^		protected function stripTags($field, $params = []){$/;"	f
+striplace	classes/Core/Misc/Form.php	/^		protected function striplace($field, $params){$/;"	f
+striplace	classes/Core/Misc/Validator.php	/^		protected function striplace($field, $params = []){$/;"	f
+struct	classes/Back/-Catalog/CatalogModel.php	/^		 * 	$struct = [$/;"	v
+struct	classes/Back/-Catalog/CatalogModel.php	/^		protected function update(Array $struct = [], Array $ids = [], $table = ''){$/;"	v
+struct	classes/Back/Files/FilesModel.php	/^		 * $struct = [$/;"	v
+struct	classes/Back/Files/FilesModel.php	/^		public function updateFiles(Array $struct = [], Array $ids = []){$/;"	v
+struct	classes/Back/Files/FilesModel.php	/^		public function updateFolders(Array $struct = [], Array $ids = []){$/;"	v
+struct	classes/Core/Misc/Mail.php	/^			$struct=array($/;"	v
+subCats	classes/Back/-Catalog/Models/CatalogCats.php	/^		public function subCats(){$/;"	f
+subModule	classes/Back/Settings/Settings.php	/^						$subModule = \\Back\\Layout\\LayoutModel::initModule($data);$/;"	v
+subModules	classes/Back/Settings/Settings.php	/^			$this->subModules = &\\Back\\Layout\\LayoutModel::getModuleByName($moduleName)['dependencies'];$/;"	v
+subModules	classes/Back/Settings/Settings.php	/^		protected $subModules = [];$/;"	v
+subject	classes/Core/Misc/Mail.php	/^			$subject = !$subject ? 'Новая заявка с сайта '.$_SERVER['HTTP_HOST'] : $subject;$/;"	v
+subject	classes/Core/Misc/SMail.php	/^			$subject='=?koi8-r?B?'.@base64_encode(@iconv('UTF-8', 'KOI8-R\/\/TRANSLIT', $this->subject)).'?=';$/;"	v
+subject	classes/Core/Misc/SMail.php	/^			$this->subject=$subject;$/;"	v
+subject	classes/Core/Misc/SMail.php	/^		var $subject='';$/;"	v
+subject	classes/Front/Feedback/Feedback.php	/^			$subject = 'Новый вопрос с сайта '.$_SERVER['HOST_NAME'];$/;"	v
+summ	classes/Back/Orders/OrdersModel.php	/^		public $summ = 0;$/;"	v
+summ	classes/Components/Cart/Cart.php	/^					$summ = $summ + ((double)$data['price'] * (double)$data['_cart_count']);$/;"	v
+summ	classes/Components/Cart/Cart.php	/^				$summ = 0;$/;"	v
+summ	classes/Front/Cart/CartModel.php	/^					$summ = $summ + ((double)$data[$field] * (double)$data['_cart_count']);$/;"	v
+summ	classes/Front/Cart/CartModel.php	/^				$summ = 0;$/;"	v
+swapPrice	classes/Front/Cart/Cart.php	/^		public function swapPrice($hash){$/;"	f
+systemMenu	classes/Back/Layout/Layout.php	/^		public $systemMenu = '';$/;"	v
+table	classes/Back/-Catalog/CatalogModel.php	/^		protected function delete(Array $ids, $table = ''){$/;"	v
+table	classes/Back/-Catalog/CatalogModel.php	/^		protected function get($cid = '', $table = ''){$/;"	v
+table	classes/Back/-Catalog/CatalogModel.php	/^		protected function getByColumn($find = '', $table = '', $column = 'id'){$/;"	v
+table	classes/Back/-Catalog/Models/CatalogCats.php	/^		public static $table = 'catalogCats';$/;"	v
+table	classes/Back/-Catalog/Models/CatalogProducts.php	/^		public static $table = 'catalogProducts';$/;"	v
+table	classes/Back/-Catalog/NewCatalogModel.php	/^		public static $table = ''$/;"	v
+table	classes/Back/Journal/JournalModel.php	/^		public $table = 'journal'; \/**< Название таблицы в базе данных.*\/$/;"	v
+table	classes/Back/Orders/OrdersModel.php	/^		public static $table = 'orders';$/;"	v
+table	classes/Back/Pages/PagesModel.php	/^		public static $table = 'pages';$/;"	v
+table	classes/Core/Db/ActiveRecord.php	/^		public static $table = null;$/;"	v
+table	classes/Core/Db/Qb.php	/^				!preg_match('\/^`.+`$\/', $table) && $table = '`'.$table.'`';$/;"	v
+table	classes/Core/Db/Qb.php	/^		public static function table($table = null){$/;"	f
+table	classes/Core/Misc/Path.php	/^			$this->table = $table;$/;"	v
+table	classes/Core/Misc/Path.php	/^		protected $table; \/**< Таблица для выборки.*\/$/;"	v
+table	classes/Core/Misc/Sort.php	/^		public function __construct(\\Mysqli $link, $table = ""){$/;"	v
+tables	classes/Core/Misc/MySQLDump.php	/^		$tables = $views = array();$/;"	v
+tables	classes/Core/Misc/MySQLDump.php	/^		$tables = array_merge($tables, $views); \/\/ views must be last$/;"	v
+tables	classes/Core/Misc/MySQLDump.php	/^	public $tables = array($/;"	v
+temp	classes/Back/-Catalog/Parsers/CeramicParser.php	/^					$temp = [$/;"	v
+template	classes/Core/Misc/Pager/Pager.php	/^			$template = array_merge($this->_templates, $template);$/;"	v
+template	classes/Core/Misc/Pager/Pager.php	/^		public function get(Array $template = [], $arrow = true){$/;"	v
+template	classes/Core/Misc/Pager/Pager.php	/^		public function getPager(Array $pages, Array $template = [], $arrow = 1) {$/;"	v
+templates	classes/Back/Files/Files.php	/^				$templates = [$/;"	v
+templates	classes/Components/MainMenu/MainMenu.php	/^			$templates = [$/;"	v
+templates	classes/Core/Misc/NewPath/NewPath.php	/^		 * $templates = [$/;"	v
+text	classes/Back/Pages/Forms/PageForm.php	/^		public $text = '';$/;"	v
+text	classes/Core/Misc/StringF.php	/^			$text = htmlspecialchars(strip_tags($text));$/;"	v
+text	classes/Core/Misc/StringF.php	/^			$text = implode(' ', $wordsarr);$/;"	v
+text	classes/Core/Misc/StringF.php	/^			$text = preg_replace('\/(&[\\w\\;]{3,}\\;|\\n|\\t)\/', ' ', $text);$/;"	v
+text	classes/Core/Misc/StringF.php	/^			$text = preg_replace('\/\\s{2,}\/', ' ', $text);$/;"	v
+textDate	classes/Back/Files/FilesModel.php	/^			$textDate = date('Y-m-d H:i:s');$/;"	v
+this	classes/Core/Router/Route.php	/^			return $this === $route;$/;"	v
+timeToLock	classes/Core/Misc/CodeValidatorManager.php	/^		public static function timeToLock(){$/;"	f
+title	classes/Back/-Catalog/Catalog.php	/^		protected $title = 'Каталог';$/;"	v
+title	classes/Back/-Catalog/Forms/CatalogForm.php	/^		public $title = '';$/;"	v
+title	classes/Back/-Catalog/Models/CatalogCats.php	/^		public $title = 'Новый каталог';$/;"	v
+title	classes/Back/-Catalog/Models/CatalogProducts.php	/^		public $title = 'Новый товар';$/;"	v
+title	classes/Back/-Catalog/Parsers/CeramicParser.php	/^				$title = ($cat.' '.$art);$/;"	v
+title	classes/Back/-Catalog/Parsers/CeramicParser.php	/^				\/* $title = htmlspecialchars($cat.' '.$art); *\/$/;"	v
+title	classes/Back/-Catalog/Parsers/EmbroideryParser.php	/^				$title = $cat.' '.$art;$/;"	v
+title	classes/Back/-Catalog/Parsers/KnitwearParser.php	/^				$title = ($cat.' '.$art);$/;"	v
+title	classes/Back/-Catalog/Parsers/TreeParser.php	/^					$title = $cat.' '.$art.' '.trim($sizes[0]);$/;"	v
+title	classes/Back/-Catalog/Parsers/TreeParser.php	/^					$title = $cat.' '.$art.' '.trim(implode(',',(array_slice($sizes, 1))));$/;"	v
+title	classes/Back/-Catalog/Parsers/TreeParser.php	/^				\/* $title = htmlspecialchars($title); *\/$/;"	v
+title	classes/Back/-Catalog/Parsers/TreeParser.php	/^				else $title = $cat.' '.$art;$/;"	v
+title	classes/Back/Files/File.php	/^		public $title = 'Без имени';$/;"	v
+title	classes/Back/Files/Files.php	/^		protected $title = 'Файлы';$/;"	v
+title	classes/Back/Files/FilesModel.php	/^			$title = $match[1];$/;"	v
+title	classes/Back/Files/FilesModel.php	/^			$title = $title ? $title : $id;$/;"	v
+title	classes/Back/Files/FilesModel.php	/^		public function createDir($cid = '', $title = ''){$/;"	v
+title	classes/Back/Files/FilesModel.php	/^		public function createFile($cid = '', $title = '', $file = ''){$/;"	v
+title	classes/Back/Files/Folder.php	/^		public $title = 'Без имени';$/;"	v
+title	classes/Back/Files/Folder.php	/^		public function createFile($src, $title = 'Без имени'){$/;"	v
+title	classes/Back/Files/Forms/FilesForm.php	/^		public $title = '';$/;"	v
+title	classes/Back/FilesMin/FilesMin.php	/^		public $title = 'Корень';$/;"	v
+title	classes/Back/FilesMin/OldFilesMin.php	/^					$this->title = $item['title'];$/;"	v
+title	classes/Back/FilesMin/OldFilesMin.php	/^		public $title = 'Корень';$/;"	v
+title	classes/Back/Journal/Journal.php	/^		protected $title = 'Журнал';$/;"	v
+title	classes/Back/Orders/Orders.php	/^		protected $title = 'Заказы';$/;"	v
+title	classes/Back/Pages/Forms/PageForm.php	/^		public $title = '';$/;"	v
+title	classes/Back/Pages/Pages.php	/^		protected $title = 'Страницы';$/;"	v
+title	classes/Back/Settings/Settings.php	/^		protected $title = 'Настройки';$/;"	v
+title	classes/Back/Users/Users.php	/^		protected $title = 'Журнал';$/;"	v
+title	classes/Core/Misc/Chpu.php	/^			$this->title = $title;$/;"	v
+title	classes/Core/Misc/Chpu.php	/^		protected $title = ''; \/**< наименование раздела.*\/$/;"	v
+title	classes/Core/Misc/Chpu.php	/^		public function __construct(\\Mysqli $_link, $title = ''){$/;"	v
+title	classes/Core/Misc/NewChpu.php	/^		 * 	$ar->cat = '123'; \/\/ раздел с $title = 'Корень';$/;"	v
+title	classes/Core/Misc/NewChpu.php	/^		 * 	$ar->cid = '123'; \/\/ раздел с $title = 'Корень';$/;"	v
+title	classes/Core/Misc/SMail.php	/^			$title='=?koi8-r?B?'.@base64_encode(@iconv("UTF-8", "KOI8-R\/\/TRANSLIT",$this->title)).'=?=';$/;"	v
+title	classes/Core/Misc/SMail.php	/^		var $title='New Mail';$/;"	v
+tmp	classes/Back/Files/FilesModel.php	/^				$tmp = $this->genResult($this->getFileById($id));$/;"	v
+tmp	classes/Back/FilesMin/OldFilesMin.php	/^			\/* 			$tmp = &$_FILES['file']['tmp_name'][$k]; *\/$/;"	v
+tmp	classes/Core/Db/Qb.php	/^			$tmp = [];$/;"	v
+tmp	classes/Core/DbTrait.php	/^			$tmp='';$/;"	v
+tmp	classes/Core/Misc/Pager/Pager.php	/^			$tmp = range(1, $this->_pages);$/;"	v
+to	classes/Core/Misc/SMail.php	/^		var $to=[];$/;"	v
+to	classes/Front/Feedback/Feedback.php	/^			$to = 'Администратор<'.TO_EMAIL.'>';$/;"	v
+toPath	classes/Core/Router/Pattern.php	/^		public function toPath(Array $replaces = [], $pretty = false) {$/;"	f
+toPath	classes/Core/Router/Router.php	/^		public function toPath(Array $replaces = [], $pretty = false) {$/;"	f
+toRegExp	classes/Core/Router/Pattern.php	/^		public function toRegExp() {$/;"	f
+toUrl	classes/Core/Router.php	/^		public function toUrl(Array $replaces = []){$/;"	f
+topForm	classes/Back/-Catalog/Catalog.php	/^					$this->topForm = $this->render(__DIR__.'\/temp\/catInfo.tpl', $data);$/;"	v
+topForm	classes/Back/-Catalog/Catalog.php	/^					$this->topForm = $this->render(__DIR__.'\/temp\/productEdit.tpl', $data);$/;"	v
+topForm	classes/Back/-Catalog/Catalog.php	/^				$this->topForm = $this->render(__DIR__.'\/temp\/catEdit.tpl', $data);$/;"	v
+topForm	classes/Back/-Catalog/Catalog.php	/^				$this->topForm = $this->render(__DIR__.'\/temp\/productNew.tpl');$/;"	v
+topForm	classes/Back/-Catalog/Catalog.php	/^		protected $topForm;$/;"	v
+translit	classes/Core/Misc/Cyr2Lat.php	/^		private static $translit = [$/;"	v
+type	classes/Back/Files/FilesModel.php	/^			$type = $finfo->file($file);$/;"	v
+type	classes/Back/Files/FilesModel.php	/^			$type = isset($this->mime[$type]) ? $this->mime[$type] : false;$/;"	v
+type	classes/Core/Db/Connection.php	/^		public function type(){$/;"	f
+type	classes/Core/Misc/Notify.php	/^		public static function push($text = '', $type = ''){$/;"	v
+typeOf	classes/Back/Files/FilesModel.php	/^		public function typeOf($id = '', $types = []){$/;"	f
+types	classes/Back/-Catalog/CatalogModel.php	/^					$types='';$/;"	v
+types	classes/Back/-Catalog/CatalogModel.php	/^				$types = '';$/;"	v
+types	classes/Back/-Catalog/CatalogModel.php	/^			$types = '';$/;"	v
+types	classes/Back/Files/FilesModel.php	/^			$types=[$/;"	v
+types	classes/Back/Files/FilesModel.php	/^		public function typeOf($id = '', $types = []){$/;"	v
+types	classes/Back/FilesMin/OldFilesMin.php	/^			$this->types = $types;$/;"	v
+types	classes/Back/FilesMin/OldFilesMin.php	/^			\/* 	$this->types = isset($settings['filesTypes']) *\/$/;"	v
+types	classes/Back/FilesMin/OldFilesMin.php	/^		public $types = [];$/;"	v
+types	classes/Back/FilesMin/Options.php	/^		public $types = '';$/;"	v
+uniqid	classes/Back/FilesMin/FilesMin.php	/^			$this->uniqid = uniqid();$/;"	v
+uniqid	classes/Back/FilesMin/FilesMin.php	/^		public $uniqid = '';$/;"	v
+uniqid	classes/Back/FilesMin/OldFilesMin.php	/^			$this->uniqid = uniqid();$/;"	v
+uniqid	classes/Back/FilesMin/OldFilesMin.php	/^		public $uniqid = '';$/;"	v
+update	classes/Back/-Catalog/CatalogModel.php	/^			$update=$this->link->prepare('UPDATE `'.$table.'` SET '.implode('=?,',array_keys($struct)).'=? WHERE `id` IN ('.implode(',', array_fill(0, count($ids), '?')).') '.$this->where.' '.$this->limit);$/;"	v
+update	classes/Back/-Catalog/CatalogModel.php	/^		protected function update(Array $struct = [], Array $ids = [], $table = ''){$/;"	f
+update	classes/Back/Files/FilesModel.php	/^			$update=$this->prepare('UPDATE `'.$table.'` SET `'.implode('`=?,',array_keys($struct)).'`=? WHERE `id` IN ('.preg_replace('\/\\,$\/','',str_repeat('?,',count($ids))).') '.$this->where.' '.$this->limit);$/;"	v
+update	classes/Back/Files/FilesModel.php	/^		private function update(&$table='', Array &$struct = [],Array &$ids = []){$/;"	f
+update	classes/Back/Pages/Pages.php	/^				$this->update = $req['id'];$/;"	v
+update	classes/Back/Pages/Pages.php	/^		protected $update;$/;"	v
+update	classes/Back/Users/Users.php	/^				$this->update = $req['user'];$/;"	v
+update	classes/Back/Users/Users.php	/^		protected $update = '';$/;"	v
+update	classes/Back/Users/UsersModel.php	/^		public function update($form = [], $static = false) {$/;"	f
+update	classes/Core/Db/Qb.php	/^		public function update($columns, Array $params = []){$/;"	f
+update	classes/Core/Misc/NewSort.php	/^				$update = '`'.$field.'` = `'.$field.'` + 1';$/;"	v
+update	classes/Core/Misc/NewSort.php	/^				$update = '`'.$field.'` = `'.$field.'` - 1';$/;"	v
+updateCats	classes/Back/-Catalog/CatalogModel.php	/^		public function updateCats(Array $struct, Array $ids){$/;"	f
+updateFiles	classes/Back/Files/FilesModel.php	/^		public function updateFiles(Array $struct = [], Array $ids = []){$/;"	f
+updateFolders	classes/Back/Files/FilesModel.php	/^		public function updateFolders(Array $struct = [], Array $ids = []){$/;"	f
+updateProduct	classes/Back/-Catalog/Catalog.php	/^				$this->updateProduct = $req['id'];$/;"	v
+updateProduct	classes/Back/-Catalog/Catalog.php	/^		protected $updateProduct;$/;"	v
+updateProducts	classes/Back/-Catalog/CatalogModel.php	/^		public function updateProducts(Array $struct, Array $ids){$/;"	f
+url	classes/Back/-Catalog/Catalog.php	/^			$url = !$this->catalog->isNew() ? 'cat-'.$this->catalog->id : '';$/;"	v
+url	classes/Back/-Catalog/Catalog.php	/^		protected $url = 'catalog';$/;"	v
+url	classes/Back/Files/Files.php	/^		protected $url = 'files';$/;"	v
+url	classes/Back/Journal/Journal.php	/^		protected $url = 'settings\/journal';$/;"	v
+url	classes/Back/Orders/Orders.php	/^		protected $url = 'orders';$/;"	v
+url	classes/Back/Pages/Pages.php	/^		protected $url = 'pages';$/;"	v
+url	classes/Back/Settings/Settings.php	/^		protected $url = 'settings';$/;"	v
+url	classes/Back/Users/Users.php	/^		protected $url = 'settings\/users';$/;"	v
+url	classes/Core/Router.php	/^			!preg_match('\/^\\\/\/', $url) && $url = '\/'.$url;$/;"	v
+url	classes/Core/Router.php	/^			$url = $matches[1];$/;"	v
+url	classes/Core/Router.php	/^		protected $url;$/;"	v
+url	classes/Core/Router/Router.php	/^			$url = preg_replace('\/(\\?|\\#).*$\/', '', $url);$/;"	v
+url	classes/Core/Router/Router.php	/^			$url = preg_replace('\/\\\\\\+\/', '\/', $url);$/;"	v
+url	classes/Core/Router/Router.php	/^			$url = preg_replace('\/^\\\/*(.*)$\/', '\/$1', $url);$/;"	v
+url	classes/Core/Router/Router.php	/^			$url = rawurldecode($url);$/;"	v
+url	classes/Front/Cart/Cart.php	/^			$this->url = $req[1];$/;"	v
+url	classes/Front/Cart/Cart.php	/^		protected $url;$/;"	v
+user	classes/Back/Auth/Auth.php	/^				$user = &$this->model->get();$/;"	v
+user	classes/Back/Auth/Auth.php	/^				$user = \\Core\\Users::get();$/;"	v
+user	classes/Back/Auth/Auth.php	/^			$user = \\Core\\Users::get();$/;"	v
+user	classes/Back/Files/Folder.php	/^			$user = Users::get();$/;"	v
+user	classes/Back/Orders/OrdersModel.php	/^		public $user = '';$/;"	v
+user	classes/Back/Users/UsersModel.php	/^			$user = new \\Core\\User($data);$/;"	v
+user	classes/Core/Users.php	/^				$user = include _PL.'\/'.$file;$/;"	v
+val	classes/Front/Layout/Layout.php	/^		public static function set($key = '', $val = ''){$/;"	v
+validate	classes/Core/Misc/Form.php	/^		public function validate(){$/;"	f
+validate	classes/Core/Misc/Validator.php	/^		public function validate(){$/;"	f
+value	classes/Core/Router/Pattern.php	/^				$value = $pretty ? $value : urlencode($value);$/;"	v
+var	classes/Core/Router.php	/^				$var = preg_quote($var);$/;"	v
+var	classes/Core/Router.php	/^			foreach ($vars as $var => $exp) {$/;"	v
+var.data.callback	classes/Components/Cart/js/cart.js	/^		dst: '\/cart\/add-to-cart',$/;"	m
+var.data.callback	classes/Front/Cart/js/cart.js	/^		dst: '\/cart\/add-to-cart',$/;"	m
+var.data.dst	classes/Components/Cart/js/cart.js	/^	var data = {$/;"	p
+var.data.dst	classes/Front/Cart/js/cart.js	/^	var data = {$/;"	p
+vars	classes/Core/Router.php	/^			!is_array($vars) && $vars = [$vars => $exp];$/;"	v
+vars	classes/Core/Router/Router.php	/^			!is_array($vars) && $vars = [$vars => $exp];$/;"	v
+verifyCaptcha	classes/Front/Feedback/Feedback.php	/^		public function verifyCaptcha($req, $res, $next){$/;"	f
+verifyGood	classes/Components/Cart/Cart.php	/^		private static function verifyGood($id = ''){$/;"	f
+verifyGood	classes/Front/Cart/CartModel.php	/^		private static function verifyGood($id = ''){$/;"	f
+via	classes/Core/Router.php	/^		public function via($method = 'GET'){$/;"	f
+via	classes/Core/Router/Route.php	/^		public function via($method = 'GET') {$/;"	f
+view	classes/Core/Misc/MySQLDump.php	/^		$view = isset($row['Create View']);$/;"	v
+visible	classes/Back/-Catalog/Models/CatalogCats.php	/^		public $visible = true;$/;"	v
+visible	classes/Back/-Catalog/Models/CatalogProducts.php	/^		public $visible = true;$/;"	v
+where	classes/Back/Files/FilesModel.php	/^			$where = $cid ? '`cid` = :cid' : '`cid` IS NULL';$/;"	v
+where	classes/Core/Db/Qb.php	/^		public function where($condition = null, Array $params = []){$/;"	f
+where	classes/Core/DbTrait.php	/^			$this->where=preg_match('\/^\\s*((AND|OR)\\s)?.{5,}$\/i',$where) ? $where : '';$/;"	v
+where	classes/Core/DbTrait.php	/^			$where=$method.' '.$where;$/;"	v
+where	classes/Core/DbTrait.php	/^		protected $where = '';$/;"	v
+where	classes/Core/DbTrait.php	/^		public function setWhere($method='', $where=''){$/;"	v
+where	classes/Core/Misc/NewSort.php	/^				$where = '`'.$field.'` <= :pos AND `'.$field.'` >= :sort';$/;"	v
+where	classes/Core/Misc/NewSort.php	/^				$where = '`'.$field.'` >= :pos AND `'.$field.'` <= :sort';$/;"	v
+where	classes/Core/Router.php	/^		public function where($vars, $exp = null){$/;"	f
+where	classes/Core/Router/Router.php	/^		public function where($vars, $exp = null) {$/;"	f
+whereCid	classes/Core/Misc/Sort.php	/^			$whereCid = $cid$/;"	v
+width	classes/Core/Misc/ImgResize.php	/^				$width = $imagick->getImageWidth();$/;"	v
+width	classes/Core/Misc/ImgResize.php	/^		public static function resize($in, $out, $width = null, $height = null, $bestFit = true, $cropZoom = false, $fill = 'white', $blur = 0.9, $filterType = Imagick::FILTER_POINT){$/;"	v
+withAjax	classes/Core/Router.php	/^		public function withAjax(){$/;"	f
+withAjax	classes/Core/Router/Route.php	/^		public function withAjax() {$/;"	f
+wordsarr	classes/Core/Misc/StringF.php	/^			$wordsarr = array_slice($arr[0], 0, $count);$/;"	v
+write	classes/Core/Misc/MySQLDump.php	/^	public function write($handle = NULL)$/;"	f

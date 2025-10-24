@@ -1,0 +1,7 @@
+{
+	"title": "Мини-страницы",
+	"icon": "icons/pages_icon.svg",
+	"hidden": true,
+	"system": false,
+	"dependencies": ["Pages"]
+}
